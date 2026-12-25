@@ -8,6 +8,7 @@ Everything here was made on public corpora or on rows written for the purpose. N
 |---|---|---|
 | [`scale-word-pairs`](scale-word-pairs/) | 654 scale-word forms (thousand, million, lakh, 万, 억 …) in 50 source languages, each with a right and a wrong Vietnamese amount, plus 102 look-alike words | https://faslocalize.com/data/scale-word-pairs |
 | [`vietnamese-dates`](vietnamese-dates/) | How published Vietnamese writes the day and the month of a date: with or without a leading zero. Counts on ten public English–Vietnamese corpora, and the script that made them | https://faslocalize.com/data/vietnamese-date-leading-zero |
+| [`term-check-public-documents`](term-check-public-documents/) | A terminology check on 270 rows of three public US documents translated into Vietnamese: the 27 places where an agreed term was missing from the row, what stood there instead, and the one row that changed | https://faslocalize.com/data/term-check-public-documents |
 
 ## scale-word-pairs
 
@@ -43,6 +44,26 @@ node vietnamese-dates/count-vi-dates.mjs <folder with one folder per corpus> > v
 Corpora and versions used: ALT v20191206, ELRC-wikipedia_health v1, ELRC_2922 v1, GNOME v1, KDE4 v2, TED2020 v1, Tatoeba v2026-07-08, Wikipedia v1.0, translatewiki v2026-07-01, wikimedia v20260327. The corpora themselves are not in this repository; each keeps its own licence.
 
 Limits: one corpus (wikimedia, translated encyclopedia articles) holds 60,507 of the dates, and all ten corpora are translations from English. The count says what writers do, not what a style guide asks for: a document that follows Decree 30/2020/NĐ-CP writes the zero in its date line.
+
+## term-check-public-documents
+
+Three public documents of the US government (bankruptcy law, patent applications, patient information; seven pages, 270 rows, 12,817 English words) were translated into Vietnamese by the FAS Vietnamese API on 2026-12-25. After translation, a check looked at every term the translation had settled on a Vietnamese name for and used at least twice, 136 terms, and listed the places where the English term stands in a row and its Vietnamese name does not.
+
+- `term-check-public-documents.csv`: one row per place, 27 rows. Columns: `document`, `row` (row number in the document, from 1), `english_term`, `settled_vietnamese_name`, `in_the_row` (what the Vietnamese row has instead), `kind`, `sent_to_review` (`yes` or `no`), `outcome` (`changed` or `kept`), `source_row`, `vietnamese_row`, `vietnamese_row_before_the_change`.
+- `term-check-public-documents.json`: the same places with the counts per document, the source pages and the date they were fetched.
+
+`kind` is our reading of each place, by one reader:
+
+- `short` (15): the row carries the agreed name in a shorter form, such as "bằng sáng chế" for "bằng độc quyền sáng chế".
+- `other-name` (4): the row uses another Vietnamese name for the same thing.
+- `reworded` (6): the sentence was rebuilt and the term is carried by other words.
+- `other-sense` (2): the English words are used in another sense in that row.
+
+Result: 27 places in 24 rows. 5 places went to a second review, 1 row was changed ("kế hoạch thanh toán" became "kế hoạch trả nợ" for "payment plan"). Three rows keep "huyết áp cao" where the agreed name is "tăng huyết áp": the review left them, and the file shows them as they are.
+
+Limits: three documents, one run, one reader for the `kind` column. The count says what this check found in these rows, not how often translations change a term in general, and not whether the agreed name itself is the best one. The check only sees terms used at least twice.
+
+Source pages (works of the US government, public domain in the United States): uscourts.gov "Chapter 7 - Bankruptcy Basics" and "Chapter 13 - Bankruptcy Basics"; uspto.gov "How to apply for a patent" and "Nonprovisional (Utility) Patent Application Filing Guide"; cancer.gov "Are Clinical Trials Safe?"; nhlbi.nih.gov "What Is Atrial Fibrillation?" and "High Blood Pressure: Treatment". The addresses are in the JSON file. Fetched on 2026-12-24. The Vietnamese rows are machine translations made for this count, not official translations of those agencies.
 
 ## Licence
 
