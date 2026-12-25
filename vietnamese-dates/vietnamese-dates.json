@@ -1,0 +1,435 @@
+{
+ "measured": "2026-12-25",
+ "unit": "distinct Vietnamese lines: once per corpus in `corpora`, once over all corpora in `total`",
+ "corpora": {
+  "ALT": {
+   "lines": 18084,
+   "written": {
+    "dates": 158,
+    "withYear": 55,
+    "dayUnder10": {
+     "zero": 0,
+     "noZero": 62
+    },
+    "monthUnder10": {
+     "zero": 0,
+     "noZero": 118
+    },
+    "month1or2": {
+     "zero": 0,
+     "noZero": 28
+    },
+    "month3to9": {
+     "zero": 0,
+     "noZero": 90
+    },
+    "canTakeZero": {
+     "some": 0,
+     "none": 129
+    }
+   },
+   "numeric": {
+    "dates": 0,
+    "dayUnder10": {
+     "zero": 0,
+     "noZero": 0
+    },
+    "monthUnder10": {
+     "zero": 0,
+     "noZero": 0
+    },
+    "dayOver12": 0
+   }
+  },
+  "ELRC-wikipedia_health": {
+   "lines": 4263,
+   "written": {
+    "dates": 1207,
+    "withYear": 313,
+    "dayUnder10": {
+     "zero": 0,
+     "noZero": 339
+    },
+    "monthUnder10": {
+     "zero": 0,
+     "noZero": 1188
+    },
+    "month1or2": {
+     "zero": 0,
+     "noZero": 428
+    },
+    "month3to9": {
+     "zero": 0,
+     "noZero": 760
+    },
+    "canTakeZero": {
+     "some": 0,
+     "none": 1190
+    }
+   },
+   "numeric": {
+    "dates": 1,
+    "dayUnder10": {
+     "zero": 0,
+     "noZero": 0
+    },
+    "monthUnder10": {
+     "zero": 0,
+     "noZero": 1
+    },
+    "dayOver12": 1
+   }
+  },
+  "ELRC_2922": {
+   "lines": 4263,
+   "written": {
+    "dates": 1207,
+    "withYear": 313,
+    "dayUnder10": {
+     "zero": 0,
+     "noZero": 339
+    },
+    "monthUnder10": {
+     "zero": 0,
+     "noZero": 1188
+    },
+    "month1or2": {
+     "zero": 0,
+     "noZero": 428
+    },
+    "month3to9": {
+     "zero": 0,
+     "noZero": 760
+    },
+    "canTakeZero": {
+     "some": 0,
+     "none": 1190
+    }
+   },
+   "numeric": {
+    "dates": 1,
+    "dayUnder10": {
+     "zero": 0,
+     "noZero": 0
+    },
+    "monthUnder10": {
+     "zero": 0,
+     "noZero": 1
+    },
+    "dayOver12": 1
+   }
+  },
+  "GNOME": {
+   "lines": 144,
+   "written": {
+    "dates": 0,
+    "withYear": 0,
+    "dayUnder10": {
+     "zero": 0,
+     "noZero": 0
+    },
+    "monthUnder10": {
+     "zero": 0,
+     "noZero": 0
+    },
+    "month1or2": {
+     "zero": 0,
+     "noZero": 0
+    },
+    "month3to9": {
+     "zero": 0,
+     "noZero": 0
+    },
+    "canTakeZero": {
+     "some": 0,
+     "none": 0
+    }
+   },
+   "numeric": {
+    "dates": 0,
+    "dayUnder10": {
+     "zero": 0,
+     "noZero": 0
+    },
+    "monthUnder10": {
+     "zero": 0,
+     "noZero": 0
+    },
+    "dayOver12": 0
+   }
+  },
+  "KDE4": {
+   "lines": 29549,
+   "written": {
+    "dates": 0,
+    "withYear": 0,
+    "dayUnder10": {
+     "zero": 0,
+     "noZero": 0
+    },
+    "monthUnder10": {
+     "zero": 0,
+     "noZero": 0
+    },
+    "month1or2": {
+     "zero": 0,
+     "noZero": 0
+    },
+    "month3to9": {
+     "zero": 0,
+     "noZero": 0
+    },
+    "canTakeZero": {
+     "some": 0,
+     "none": 0
+    }
+   },
+   "numeric": {
+    "dates": 0,
+    "dayUnder10": {
+     "zero": 0,
+     "noZero": 0
+    },
+    "monthUnder10": {
+     "zero": 0,
+     "noZero": 0
+    },
+    "dayOver12": 0
+   }
+  },
+  "TED2020": {
+   "lines": 317938,
+   "written": {
+    "dates": 220,
+    "withYear": 87,
+    "dayUnder10": {
+     "zero": 0,
+     "noZero": 63
+    },
+    "monthUnder10": {
+     "zero": 5,
+     "noZero": 169
+    },
+    "month1or2": {
+     "zero": 1,
+     "noZero": 36
+    },
+    "month3to9": {
+     "zero": 4,
+     "noZero": 133
+    },
+    "canTakeZero": {
+     "some": 5,
+     "none": 192
+    }
+   },
+   "numeric": {
+    "dates": 38,
+    "dayUnder10": {
+     "zero": 2,
+     "noZero": 12
+    },
+    "monthUnder10": {
+     "zero": 6,
+     "noZero": 18
+    },
+    "dayOver12": 21
+   }
+  },
+  "Tatoeba": {
+   "lines": 9770,
+   "written": {
+    "dates": 2,
+    "withYear": 1,
+    "dayUnder10": {
+     "zero": 0,
+     "noZero": 1
+    },
+    "monthUnder10": {
+     "zero": 0,
+     "noZero": 1
+    },
+    "month1or2": {
+     "zero": 0,
+     "noZero": 0
+    },
+    "month3to9": {
+     "zero": 0,
+     "noZero": 1
+    },
+    "canTakeZero": {
+     "some": 0,
+     "none": 2
+    }
+   },
+   "numeric": {
+    "dates": 0,
+    "dayUnder10": {
+     "zero": 0,
+     "noZero": 0
+    },
+    "monthUnder10": {
+     "zero": 0,
+     "noZero": 0
+    },
+    "dayOver12": 0
+   }
+  },
+  "Wikipedia": {
+   "lines": 36223,
+   "written": {
+    "dates": 44,
+    "withYear": 42,
+    "dayUnder10": {
+     "zero": 0,
+     "noZero": 15
+    },
+    "monthUnder10": {
+     "zero": 0,
+     "noZero": 29
+    },
+    "month1or2": {
+     "zero": 0,
+     "noZero": 2
+    },
+    "month3to9": {
+     "zero": 0,
+     "noZero": 27
+    },
+    "canTakeZero": {
+     "some": 0,
+     "none": 33
+    }
+   },
+   "numeric": {
+    "dates": 7,
+    "dayUnder10": {
+     "zero": 0,
+     "noZero": 1
+    },
+    "monthUnder10": {
+     "zero": 0,
+     "noZero": 4
+    },
+    "dayOver12": 5
+   }
+  },
+  "translatewiki": {
+   "lines": 38218,
+   "written": {
+    "dates": 4,
+    "withYear": 4,
+    "dayUnder10": {
+     "zero": 0,
+     "noZero": 1
+    },
+    "monthUnder10": {
+     "zero": 0,
+     "noZero": 4
+    },
+    "month1or2": {
+     "zero": 0,
+     "noZero": 1
+    },
+    "month3to9": {
+     "zero": 0,
+     "noZero": 3
+    },
+    "canTakeZero": {
+     "some": 0,
+     "none": 4
+    }
+   },
+   "numeric": {
+    "dates": 1,
+    "dayUnder10": {
+     "zero": 0,
+     "noZero": 0
+    },
+    "monthUnder10": {
+     "zero": 0,
+     "noZero": 0
+    },
+    "dayOver12": 1
+   }
+  },
+  "wikimedia": {
+   "lines": 685843,
+   "written": {
+    "dates": 60507,
+    "withYear": 52738,
+    "dayUnder10": {
+     "zero": 257,
+     "noZero": 18320
+    },
+    "monthUnder10": {
+     "zero": 207,
+     "noZero": 45052
+    },
+    "month1or2": {
+     "zero": 54,
+     "noZero": 9630
+    },
+    "month3to9": {
+     "zero": 153,
+     "noZero": 35422
+    },
+    "canTakeZero": {
+     "some": 395,
+     "none": 49505
+    }
+   },
+   "numeric": {
+    "dates": 2274,
+    "dayUnder10": {
+     "zero": 139,
+     "noZero": 608
+    },
+    "monthUnder10": {
+     "zero": 397,
+     "noZero": 1298
+    },
+    "dayOver12": 1322
+   }
+  }
+ },
+ "total": {
+  "lines": 1137712,
+  "written": {
+   "dates": 62030,
+   "withYear": 53221,
+   "dayUnder10": {
+    "zero": 257,
+    "noZero": 18769
+   },
+   "monthUnder10": {
+    "zero": 212,
+    "noZero": 46451
+   },
+   "month1or2": {
+    "zero": 55,
+    "noZero": 10096
+   },
+   "month3to9": {
+    "zero": 157,
+    "noZero": 36355
+   },
+   "canTakeZero": {
+    "some": 400,
+    "none": 50945
+   }
+  },
+  "numeric": {
+   "dates": 2321,
+   "dayUnder10": {
+    "zero": 141,
+    "noZero": 621
+   },
+   "monthUnder10": {
+    "zero": 403,
+    "noZero": 1321
+   },
+   "dayOver12": 1350
+  }
+ }
+}

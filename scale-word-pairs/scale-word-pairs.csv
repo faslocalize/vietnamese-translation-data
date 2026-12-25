@@ -1,0 +1,655 @@
+﻿lang,word,power,source,right,wrong,digit_check_on_right,digit_check_on_wrong,fas_check_on_right,fas_check_on_wrong
+fr,"millier",3,"5 millier","5 nghìn","5 triệu",pass,pass,pass,flag
+fr,"mille",3,"5 mille","5 nghìn","5 triệu",pass,pass,pass,flag
+fr,"k",3,"5 k","5 nghìn","5 triệu",pass,pass,pass,silent
+fr,"milliers",3,"5 milliers","5 nghìn","5 triệu",pass,pass,pass,flag
+fr,"millions",6,"5 millions","5 triệu","5 tỷ",pass,pass,pass,flag
+fr,"million",6,"5 million","5 triệu","5 tỷ",pass,pass,pass,flag
+fr,"M",6,"5 M","5 triệu","5 tỷ",pass,pass,pass,silent
+fr,"milliards",9,"5 milliards","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+fr,"milliard",9,"5 milliard","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+fr,"Md",9,"5 Md","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+fr,"Mds",9,"5 Mds","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+fr,"mille millions",9,"5 mille millions","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+fr,"billions",12,"5 billions","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+fr,"billion",12,"5 billion","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+fr,"Bn",12,"5 Bn","5 nghìn tỷ","5 tỷ",pass,pass,pass,silent
+fr,"mille milliards",12,"5 mille milliards","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+de,"Tausend",3,"5 Tausend","5 nghìn","5 triệu",pass,pass,pass,flag
+de,"tausend",3,"5 tausend","5 nghìn","5 triệu",pass,pass,pass,flag
+de,"Tsd.",3,"5 Tsd.","5 nghìn","5 triệu",pass,pass,pass,flag
+de,"Millionen",6,"5 Millionen","5 triệu","5 tỷ",pass,pass,pass,flag
+de,"Million",6,"5 Million","5 triệu","5 tỷ",pass,pass,pass,flag
+de,"Mio.",6,"5 Mio.","5 triệu","5 tỷ",pass,pass,pass,flag
+de,"Mill.",6,"5 Mill.","5 triệu","5 tỷ",pass,pass,pass,flag
+de,"Milliarden",9,"5 Milliarden","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+de,"Milliarde",9,"5 Milliarde","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+de,"Mrd.",9,"5 Mrd.","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+de,"Billionen",12,"5 Billionen","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+de,"Billion",12,"5 Billion","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+de,"Bio.",12,"5 Bio.","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+es,"mil",3,"5 mil","5 nghìn","5 triệu",pass,pass,pass,flag
+es,"millones",6,"5 millones","5 triệu","5 tỷ",pass,pass,pass,flag
+es,"millón",6,"5 millón","5 triệu","5 tỷ",pass,pass,pass,flag
+es,"M",6,"5 M","5 triệu","5 tỷ",pass,pass,pass,silent
+es,"millon",6,"5 millon","5 triệu","5 tỷ",pass,pass,pass,flag
+es,"mil millones",9,"5 mil millones","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+es,"mil M",9,"5 mil M","5 tỷ","5 nghìn tỷ",pass,pass,pass,silent
+es,"millardos",9,"5 millardos","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+es,"billones",12,"5 billones","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+es,"billón",12,"5 billón","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+es,"B",12,"5 B","5 nghìn tỷ","5 tỷ",pass,pass,pass,silent
+pt,"mil",3,"5 mil","5 nghìn","5 triệu",pass,pass,pass,flag
+pt,"milhões",6,"5 milhões","5 triệu","5 tỷ",pass,pass,pass,flag
+pt,"milhão",6,"5 milhão","5 triệu","5 tỷ",pass,pass,pass,flag
+pt,"mi",6,"5 mi","5 triệu","5 tỷ",pass,pass,pass,silent
+pt,"milhoes",6,"5 milhoes","5 triệu","5 tỷ",pass,pass,pass,flag
+pt,"bilhões",9,"5 bilhões","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+pt,"bilhão",9,"5 bilhão","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+pt,"bi",9,"5 bi","5 tỷ","5 nghìn tỷ",pass,pass,pass,silent
+pt,"mil milhões",9,"5 mil milhões","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+pt,"trilhões",12,"5 trilhões","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+pt,"trilhão",12,"5 trilhão","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+pt,"tri",12,"5 tri","5 nghìn tỷ","5 tỷ",pass,pass,pass,silent
+pt,"biliões",12,"5 biliões","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+it,"mila",3,"5 mila","5 nghìn","5 triệu",pass,pass,pass,flag
+it,"K",3,"5K","5 nghìn","5 triệu",pass,pass,pass,flag
+it,"migliaia",3,"5 migliaia","5 nghìn","5 triệu",pass,pass,pass,flag
+it,"milioni",6,"5 milioni","5 triệu","5 tỷ",pass,pass,pass,flag
+it,"milione",6,"5 milione","5 triệu","5 tỷ",pass,pass,pass,flag
+it,"Mln",6,"5 Mln","5 triệu","5 tỷ",pass,pass,pass,flag
+it,"miliardi",9,"5 miliardi","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+it,"miliardo",9,"5 miliardo","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+it,"Mld",9,"5 Mld","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+it,"mrd",9,"5 mrd","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+it,"mila miliardi",12,"5 mila miliardi","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+it,"mille miliardi",12,"5 mille miliardi","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+it,"Bln",12,"5 Bln","5 nghìn tỷ","5 tỷ",pass,pass,pass,silent
+nl,"duizend",3,"5 duizend","5 nghìn","5 triệu",pass,pass,pass,flag
+nl,"K",3,"5K","5 nghìn","5 triệu",pass,pass,pass,flag
+nl,"miljoen",6,"5 miljoen","5 triệu","5 tỷ",pass,pass,pass,flag
+nl,"mln.",6,"5 mln.","5 triệu","5 tỷ",pass,pass,pass,flag
+nl,"miljoenen",6,"5 miljoenen","5 triệu","5 tỷ",pass,pass,pass,flag
+nl,"miljard",9,"5 miljard","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+nl,"mld.",9,"5 mld.","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+nl,"miljarden",9,"5 miljarden","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+nl,"biljoen",12,"5 biljoen","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+nl,"bln.",12,"5 bln.","5 nghìn tỷ","5 tỷ",pass,pass,pass,silent
+ru,"тысячи",3,"5 тысячи","5 nghìn","5 triệu",pass,pass,pass,flag
+ru,"тысяч",3,"5 тысяч","5 nghìn","5 triệu",pass,pass,pass,flag
+ru,"тысяча",3,"5 тысяча","5 nghìn","5 triệu",pass,pass,pass,flag
+ru,"тыс.",3,"5 тыс.","5 nghìn","5 triệu",pass,pass,pass,flag
+ru,"тысячам",3,"5 тысячам","5 nghìn","5 triệu",pass,pass,pass,flag
+ru,"тыс",3,"5 тыс","5 nghìn","5 triệu",pass,pass,pass,flag
+ru,"миллиона",6,"5 миллиона","5 triệu","5 tỷ",pass,pass,pass,flag
+ru,"миллионов",6,"5 миллионов","5 triệu","5 tỷ",pass,pass,pass,flag
+ru,"миллион",6,"5 миллион","5 triệu","5 tỷ",pass,pass,pass,flag
+ru,"млн",6,"5 млн","5 triệu","5 tỷ",pass,pass,pass,flag
+ru,"миллионами",6,"5 миллионами","5 triệu","5 tỷ",pass,pass,pass,flag
+ru,"млн.",6,"5 млн.","5 triệu","5 tỷ",pass,pass,pass,flag
+ru,"миллиарда",9,"5 миллиарда","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+ru,"миллиардов",9,"5 миллиардов","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+ru,"миллиард",9,"5 миллиард","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+ru,"млрд",9,"5 млрд","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+ru,"миллиардам",9,"5 миллиардам","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+ru,"триллиона",12,"5 триллиона","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+ru,"триллионов",12,"5 триллионов","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+ru,"триллион",12,"5 триллион","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+ru,"трлн",12,"5 трлн","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+uk,"тисячі",3,"5 тисячі","5 nghìn","5 triệu",pass,pass,pass,flag
+uk,"тисяч",3,"5 тисяч","5 nghìn","5 triệu",pass,pass,pass,flag
+uk,"тисяча",3,"5 тисяча","5 nghìn","5 triệu",pass,pass,pass,flag
+uk,"тис.",3,"5 тис.","5 nghìn","5 triệu",pass,pass,pass,flag
+uk,"тисячам",3,"5 тисячам","5 nghìn","5 triệu",pass,pass,pass,flag
+uk,"мільйони",6,"5 мільйони","5 triệu","5 tỷ",pass,pass,pass,flag
+uk,"мільйона",6,"5 мільйона","5 triệu","5 tỷ",pass,pass,pass,flag
+uk,"мільйонів",6,"5 мільйонів","5 triệu","5 tỷ",pass,pass,pass,flag
+uk,"мільйон",6,"5 мільйон","5 triệu","5 tỷ",pass,pass,pass,flag
+uk,"млн",6,"5 млн","5 triệu","5 tỷ",pass,pass,pass,flag
+uk,"мільйонами",6,"5 мільйонами","5 triệu","5 tỷ",pass,pass,pass,flag
+uk,"мільярди",9,"5 мільярди","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+uk,"мільярда",9,"5 мільярда","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+uk,"мільярдів",9,"5 мільярдів","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+uk,"мільярд",9,"5 мільярд","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+uk,"млрд",9,"5 млрд","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+uk,"трильйони",12,"5 трильйони","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+uk,"трильйона",12,"5 трильйона","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+uk,"трильйонів",12,"5 трильйонів","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+uk,"трильйон",12,"5 трильйон","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+uk,"трлн",12,"5 трлн","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+pl,"tysiąca",3,"5 tysiąca","5 nghìn","5 triệu",pass,pass,pass,flag
+pl,"tysięcy",3,"5 tysięcy","5 nghìn","5 triệu",pass,pass,pass,flag
+pl,"tysiąc",3,"5 tysiąc","5 nghìn","5 triệu",pass,pass,pass,flag
+pl,"tysiące",3,"5 tysiące","5 nghìn","5 triệu",pass,pass,pass,flag
+pl,"tys.",3,"5 tys.","5 nghìn","5 triệu",pass,pass,pass,flag
+pl,"tysiącom",3,"5 tysiącom","5 nghìn","5 triệu",pass,pass,pass,flag
+pl,"miliony",6,"5 miliony","5 triệu","5 tỷ",pass,pass,pass,flag
+pl,"miliona",6,"5 miliona","5 triệu","5 tỷ",pass,pass,pass,flag
+pl,"milionów",6,"5 milionów","5 triệu","5 tỷ",pass,pass,pass,flag
+pl,"milion",6,"5 milion","5 triệu","5 tỷ",pass,pass,pass,flag
+pl,"mln",6,"5 mln","5 triệu","5 tỷ",pass,pass,pass,flag
+pl,"milionami",6,"5 milionami","5 triệu","5 tỷ",pass,pass,pass,flag
+pl,"miliardy",9,"5 miliardy","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+pl,"miliarda",9,"5 miliarda","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+pl,"miliardów",9,"5 miliardów","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+pl,"miliard",9,"5 miliard","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+pl,"mld",9,"5 mld","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+pl,"biliony",12,"5 biliony","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+pl,"biliona",12,"5 biliona","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+pl,"bilionów",12,"5 bilionów","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+pl,"bilion",12,"5 bilion","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+pl,"bln",12,"5 bln","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+cs,"tisíce",3,"5 tisíce","5 nghìn","5 triệu",pass,pass,pass,flag
+cs,"tisíc",3,"5 tisíc","5 nghìn","5 triệu",pass,pass,pass,flag
+cs,"tis.",3,"5 tis.","5 nghìn","5 triệu",pass,pass,pass,flag
+cs,"miliony",6,"5 miliony","5 triệu","5 tỷ",pass,pass,pass,flag
+cs,"milionu",6,"5 milionu","5 triệu","5 tỷ",pass,pass,pass,flag
+cs,"milionů",6,"5 milionů","5 triệu","5 tỷ",pass,pass,pass,flag
+cs,"milion",6,"5 milion","5 triệu","5 tỷ",pass,pass,pass,flag
+cs,"mil.",6,"5 mil.","5 triệu","5 tỷ",pass,pass,pass,flag
+cs,"milionech",6,"5 milionech","5 triệu","5 tỷ",pass,pass,pass,flag
+cs,"miliardy",9,"5 miliardy","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+cs,"miliard",9,"5 miliard","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+cs,"miliarda",9,"5 miliarda","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+cs,"mld.",9,"5 mld.","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+cs,"biliony",12,"5 biliony","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+cs,"bilionu",12,"5 bilionu","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+cs,"bilionů",12,"5 bilionů","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+cs,"bilion",12,"5 bilion","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+cs,"bil.",12,"5 bil.","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+hu,"ezer",3,"5 ezer","5 nghìn","5 triệu",pass,pass,pass,flag
+hu,"E",3,"5 E","5 nghìn","5 triệu",pass,pass,pass,silent
+hu,"ezret",3,"5 ezret","5 nghìn","5 triệu",pass,pass,pass,flag
+hu,"ezerrel",3,"5 ezerrel","5 nghìn","5 triệu",pass,pass,pass,flag
+hu,"millió",6,"5 millió","5 triệu","5 tỷ",pass,pass,pass,flag
+hu,"M",6,"5 M","5 triệu","5 tỷ",pass,pass,pass,silent
+hu,"milliót",6,"5 milliót","5 triệu","5 tỷ",pass,pass,pass,flag
+hu,"milliárd",9,"5 milliárd","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+hu,"Mrd",9,"5 Mrd","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+hu,"milliárdos",9,"5 milliárdos","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+hu,"billió",12,"5 billió","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+hu,"B",12,"5 B","5 nghìn tỷ","5 tỷ",pass,pass,pass,silent
+ro,"mii",3,"5 mii","5 nghìn","5 triệu",pass,pass,pass,flag
+ro,"de mii",3,"5 de mii","5 nghìn","5 triệu",pass,pass,pass,flag
+ro,"mie",3,"5 mie","5 nghìn","5 triệu",pass,pass,pass,flag
+ro,"K",3,"5 K","5 nghìn","5 triệu",pass,pass,pass,silent
+ro,"mii de",3,"5 mii de","5 nghìn","5 triệu",pass,pass,pass,flag
+ro,"milioane",6,"5 milioane","5 triệu","5 tỷ",pass,pass,pass,flag
+ro,"de milioane",6,"5 de milioane","5 triệu","5 tỷ",pass,pass,pass,flag
+ro,"milion",6,"5 milion","5 triệu","5 tỷ",pass,pass,pass,flag
+ro,"mil.",6,"5 mil.","5 triệu","5 tỷ",pass,pass,pass,flag
+ro,"miliarde",9,"5 miliarde","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+ro,"de miliarde",9,"5 de miliarde","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+ro,"miliard",9,"5 miliard","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+ro,"mld.",9,"5 mld.","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+ro,"trilioane",12,"5 trilioane","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+ro,"de trilioane",12,"5 de trilioane","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+ro,"trilion",12,"5 trilion","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+ro,"tril.",12,"5 tril.","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+el,"χιλιάδες",3,"5 χιλιάδες","5 nghìn","5 triệu",pass,pass,pass,flag
+el,"χιλιάδα",3,"5 χιλιάδα","5 nghìn","5 triệu",pass,pass,pass,flag
+el,"χιλ.",3,"5 χιλ.","5 nghìn","5 triệu",pass,pass,pass,flag
+el,"εκατομμύρια",6,"5 εκατομμύρια","5 triệu","5 tỷ",pass,pass,pass,flag
+el,"εκατομμύριο",6,"5 εκατομμύριο","5 triệu","5 tỷ",pass,pass,pass,flag
+el,"εκ.",6,"5 εκ.","5 triệu","5 tỷ",pass,pass,pass,silent
+el,"εκατομμυρίων",6,"5 εκατομμυρίων","5 triệu","5 tỷ",pass,pass,pass,flag
+el,"εκατ.",6,"5 εκατ.","5 triệu","5 tỷ",pass,pass,pass,flag
+el,"δισεκατομμύρια",9,"5 δισεκατομμύρια","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+el,"δισεκατομμύριο",9,"5 δισεκατομμύριο","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+el,"δισ.",9,"5 δισ.","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+el,"δισεκατομμυρίων",9,"5 δισεκατομμυρίων","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+el,"τρισεκατομμύρια",12,"5 τρισεκατομμύρια","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+el,"τρισεκατομμύριο",12,"5 τρισεκατομμύριο","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+el,"τρισ.",12,"5 τρισ.","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+tr,"bin",3,"5 bin","5 nghìn","5 triệu",pass,pass,pass,flag
+tr,"B",3,"5 B","5 nghìn","5 triệu",pass,pass,pass,silent
+tr,"bini",3,"5 bini","5 nghìn","5 triệu",pass,pass,pass,flag
+tr,"binlik",3,"5 binlik","5 nghìn","5 triệu",pass,pass,pass,flag
+tr,"milyon",6,"5 milyon","5 triệu","5 tỷ",pass,pass,pass,flag
+tr,"Mn",6,"5 Mn","5 triệu","5 tỷ",pass,pass,pass,flag
+tr,"milyonu",6,"5 milyonu","5 triệu","5 tỷ",pass,pass,pass,flag
+tr,"milyonluk",6,"5 milyonluk","5 triệu","5 tỷ",pass,pass,pass,flag
+tr,"milyar",9,"5 milyar","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+tr,"Mr",9,"5 Mr","5 tỷ","5 nghìn tỷ",pass,pass,pass,silent
+tr,"milyarlık",9,"5 milyarlık","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+tr,"trilyon",12,"5 trilyon","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+tr,"Tn",12,"5 Tn","5 nghìn tỷ","5 tỷ",pass,pass,pass,silent
+sv,"tusen",3,"5 tusen","5 nghìn","5 triệu",pass,pass,pass,flag
+sv,"tn",3,"5 tn","5 nghìn","5 triệu",pass,pass,pass,silent
+sv,"tusentals",3,"5 tusentals","5 nghìn","5 triệu",pass,pass,pass,flag
+sv,"miljoner",6,"5 miljoner","5 triệu","5 tỷ",pass,pass,pass,flag
+sv,"miljon",6,"5 miljon","5 triệu","5 tỷ",pass,pass,pass,flag
+sv,"mn",6,"5 mn","5 triệu","5 tỷ",pass,pass,pass,flag
+sv,"mkr",6,"5 mkr","5 triệu","5 tỷ",pass,pass,pass,flag
+sv,"milj.",6,"5 milj.","5 triệu","5 tỷ",pass,pass,pass,flag
+sv,"miljarder",9,"5 miljarder","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+sv,"miljard",9,"5 miljard","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+sv,"md",9,"5 md","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+sv,"mdkr",9,"5 mdkr","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+sv,"biljoner",12,"5 biljoner","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+sv,"biljon",12,"5 biljon","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+sv,"bn",12,"5 bn","5 nghìn tỷ","5 tỷ",pass,pass,pass,silent
+da,"tusind",3,"5 tusind","5 nghìn","5 triệu",pass,pass,pass,flag
+da,"t",3,"5 t","5 nghìn","5 triệu",pass,pass,pass,silent
+da,"millioner",6,"5 millioner","5 triệu","5 tỷ",pass,pass,pass,flag
+da,"million",6,"5 million","5 triệu","5 tỷ",pass,pass,pass,flag
+da,"mio.",6,"5 mio.","5 triệu","5 tỷ",pass,pass,pass,flag
+da,"milliarder",9,"5 milliarder","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+da,"milliard",9,"5 milliard","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+da,"mia.",9,"5 mia.","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+da,"billioner",12,"5 billioner","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+da,"billion",12,"5 billion","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+da,"bio.",12,"5 bio.","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+no,"tusen",3,"5 tusen","5 nghìn","5 triệu",pass,pass,pass,flag
+no,"k",3,"5k","5 nghìn","5 triệu",pass,pass,pass,flag
+no,"millioner",6,"5 millioner","5 triệu","5 tỷ",pass,pass,pass,flag
+no,"million",6,"5 million","5 triệu","5 tỷ",pass,pass,pass,flag
+no,"mill.",6,"5 mill.","5 triệu","5 tỷ",pass,pass,pass,flag
+no,"milliarder",9,"5 milliarder","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+no,"milliard",9,"5 milliard","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+no,"mrd.",9,"5 mrd.","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+no,"billioner",12,"5 billioner","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+no,"billion",12,"5 billion","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+no,"bill.",12,"5 bill.","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+fi,"tuhatta",3,"5 tuhatta","5 nghìn","5 triệu",pass,pass,pass,flag
+fi,"tuhat",3,"5 tuhat","5 nghìn","5 triệu",pass,pass,pass,flag
+fi,"t.",3,"5 t.","5 nghìn","5 triệu",pass,pass,pass,silent
+fi,"tuhannen",3,"5 tuhannen","5 nghìn","5 triệu",pass,pass,pass,flag
+fi,"miljoonaa",6,"5 miljoonaa","5 triệu","5 tỷ",pass,pass,pass,flag
+fi,"miljoona",6,"5 miljoona","5 triệu","5 tỷ",pass,pass,pass,flag
+fi,"milj.",6,"5 milj.","5 triệu","5 tỷ",pass,pass,pass,flag
+fi,"miljoonan",6,"5 miljoonan","5 triệu","5 tỷ",pass,pass,pass,flag
+fi,"miljardia",9,"5 miljardia","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+fi,"miljardi",9,"5 miljardi","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+fi,"mrd.",9,"5 mrd.","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+fi,"miljardin",9,"5 miljardin","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+fi,"biljoonaa",12,"5 biljoonaa","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+fi,"biljoona",12,"5 biljoona","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+fi,"bilj.",12,"5 bilj.","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+ar,"ألف",3,"5 ألف","5 nghìn","5 triệu",pass,pass,pass,flag
+ar,"آلاف",3,"5 آلاف","5 nghìn","5 triệu",pass,pass,pass,flag
+ar,"ألفا",3,"5 ألفا","5 nghìn","5 triệu",pass,pass,pass,flag
+ar,"مليون",6,"5 مليون","5 triệu","5 tỷ",pass,pass,pass,flag
+ar,"ملايين",6,"5 ملايين","5 triệu","5 tỷ",pass,pass,pass,flag
+ar,"مليونا",6,"5 مليونا","5 triệu","5 tỷ",pass,pass,pass,flag
+ar,"مليوني",6,"5 مليوني","5 triệu","5 tỷ",pass,pass,pass,flag
+ar,"مليار",9,"5 مليار","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+ar,"بليون",9,"5 بليون","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+ar,"مليارات",9,"5 مليارات","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+ar,"ترليون",12,"5 ترليون","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+he,"אלף",3,"5 אלף","5 nghìn","5 triệu",pass,pass,pass,flag
+he,"K",3,"5K","5 nghìn","5 triệu",pass,pass,pass,flag
+he,"אלפים",3,"5 אלפים","5 nghìn","5 triệu",pass,pass,pass,flag
+he,"מיליון",6,"5 מיליון","5 triệu","5 tỷ",pass,pass,pass,flag
+he,"M",6,"5M","5 triệu","5 tỷ",pass,pass,pass,flag
+he,"מליון",6,"5 מליון","5 triệu","5 tỷ",pass,pass,pass,flag
+he,"מיליוני",6,"5 מיליוני","5 triệu","5 tỷ",pass,pass,pass,flag
+he,"מיליארד",9,"5 מיליארד","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+he,"B",9,"5B","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+he,"מיליארדי",9,"5 מיליארדי","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+he,"טריליון",12,"5 טריליון","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+he,"T",12,"5T","5 nghìn tỷ","5 tỷ",pass,pass,pass,silent
+hi,"सौ",2,"5 सौ","500","5 nghìn",flag,pass,pass,flag
+hi,"हज़ार",3,"5 हज़ार","5 nghìn","5 triệu",pass,pass,pass,flag
+hi,"हजार",3,"5 हजार","5 nghìn","5 triệu",pass,pass,pass,flag
+hi,"लाख",5,"5 लाख","500 nghìn","5 triệu",flag,pass,pass,flag
+hi,"मिलियन",6,"5 मिलियन","5 triệu","5 tỷ",pass,pass,pass,flag
+hi,"करोड़",7,"5 करोड़","50 triệu","5 tỷ",flag,pass,pass,flag
+hi,"क॰",7,"5 क॰","50 triệu","5 tỷ",flag,pass,pass,silent
+hi,"करोड",7,"5 करोड","50 triệu","5 tỷ",flag,pass,pass,flag
+hi,"अरब",9,"5 अरब","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+hi,"अ॰",9,"5 अ॰","5 tỷ","5 nghìn tỷ",pass,pass,pass,silent
+hi,"बिलियन",9,"5 बिलियन","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+hi,"हज़ार करोड़",10,"5 हज़ार करोड़","50 tỷ","5 nghìn tỷ",flag,pass,pass,flag
+hi,"खरब",11,"5 खरब","500 tỷ","5 nghìn tỷ",flag,pass,pass,flag
+hi,"ख॰",11,"5 ख॰","500 tỷ","5 nghìn tỷ",flag,pass,pass,silent
+hi,"लाख करोड़",12,"5 लाख करोड़","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+bn,"শত",2,"5 শত","500","5 nghìn",flag,pass,pass,flag
+bn,"হাজার",3,"5 হাজার","5 nghìn","5 triệu",pass,pass,pass,flag
+bn,"হা",3,"5 হা","5 nghìn","5 triệu",pass,pass,pass,silent
+bn,"হাজারের",3,"5 হাজারের","5 nghìn","5 triệu",pass,pass,pass,flag
+bn,"লাখ",5,"5 লাখ","500 nghìn","5 triệu",flag,pass,pass,flag
+bn,"লা",5,"5 লা","500 nghìn","5 triệu",flag,pass,pass,silent
+bn,"লক্ষ",5,"5 লক্ষ","500 nghìn","5 triệu",flag,pass,pass,flag
+bn,"মিলিয়ন",6,"5 মিলিয়ন","5 triệu","5 tỷ",pass,pass,pass,flag
+bn,"কোটি",7,"5 কোটি","50 triệu","5 tỷ",flag,pass,pass,flag
+bn,"কো",7,"5 কো","50 triệu","5 tỷ",flag,pass,pass,silent
+bn,"কোটিরও",7,"5 কোটিরও","50 triệu","5 tỷ",flag,pass,pass,flag
+bn,"লাখ কোটি",12,"5 লাখ কোটি","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+bn,"লা.কো.",12,"5 লা.কো.","5 nghìn tỷ","5 tỷ",pass,pass,pass,silent
+th,"ร้อย",2,"5 ร้อย","500","5 nghìn",flag,pass,pass,flag
+th,"พัน",3,"5 พัน","5 nghìn","5 triệu",pass,pass,pass,flag
+th,"K",3,"5K","5 nghìn","5 triệu",pass,pass,pass,flag
+th,"หมื่น",4,"5 หมื่น","50 nghìn","5 triệu",flag,pass,pass,flag
+th,"แสน",5,"5 แสน","500 nghìn","5 triệu",flag,pass,pass,flag
+th,"ล้าน",6,"5 ล้าน","5 triệu","5 tỷ",pass,pass,pass,flag
+th,"M",6,"5M","5 triệu","5 tỷ",pass,pass,pass,flag
+th,"พันล้าน",9,"5 พันล้าน","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+th,"B",9,"5B","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+th,"หมื่นล้าน",10,"5 หมื่นล้าน","50 tỷ","5 nghìn tỷ",flag,pass,pass,flag
+th,"แสนล้าน",11,"5 แสนล้าน","500 tỷ","5 nghìn tỷ",flag,pass,pass,flag
+th,"ล้านล้าน",12,"5 ล้านล้าน","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+th,"T",12,"5T","5 nghìn tỷ","5 tỷ",pass,pass,pass,silent
+lo,"ຮ້ອຍ",2,"5 ຮ້ອຍ","500","5 nghìn",flag,pass,pass,flag
+lo,"ພັນ",3,"5 ພັນ","5 nghìn","5 triệu",pass,pass,pass,flag
+lo,"ໝື່ນ",4,"5 ໝື່ນ","50 nghìn","5 triệu",flag,pass,pass,flag
+lo,"ຫມື່ນ",4,"5 ຫມື່ນ","50 nghìn","5 triệu",flag,pass,pass,flag
+lo,"ແສນ",5,"5 ແສນ","500 nghìn","5 triệu",flag,pass,pass,flag
+lo,"ລ້ານ",6,"5 ລ້ານ","5 triệu","5 tỷ",pass,pass,pass,flag
+lo,"ຕື້",9,"5 ຕື້","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+lo,"ພັນລ້ານ",9,"5 ພັນລ້ານ","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+lo,"ລ້ານລ້ານ",12,"5 ລ້ານລ້ານ","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+lo,"ລລ",12,"5 ລລ","5 nghìn tỷ","5 tỷ",pass,pass,pass,silent
+km,"រយ",2,"5 រយ","500","5 nghìn",flag,pass,pass,flag
+km,"ពាន់",3,"5 ពាន់","5 nghìn","5 triệu",pass,pass,pass,flag
+km,"ម៉ឺន",4,"5 ម៉ឺន","50 nghìn","5 triệu",flag,pass,pass,flag
+km,"សែន",5,"5 សែន","500 nghìn","5 triệu",flag,pass,pass,flag
+km,"លាន",6,"5 លាន","5 triệu","5 tỷ",pass,pass,pass,flag
+km,"ប៊ីលាន",9,"5 ប៊ីលាន","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+km,"ពាន់លាន",9,"5 ពាន់លាន","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+km,"ទ្រីលាន",12,"5 ទ្រីលាន","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+my,"ရာ",2,"5 ရာ","500","5 nghìn",flag,pass,pass,flag
+my,"ထောင်",3,"5 ထောင်","5 nghìn","5 triệu",pass,pass,pass,flag
+my,"သောင်း",4,"5 သောင်း","50 nghìn","5 triệu",flag,pass,pass,flag
+my,"သိန်း",5,"5 သိန်း","500 nghìn","5 triệu",flag,pass,pass,flag
+my,"သိန်း",5,"သိန်း 5","500 nghìn","5 triệu",flag,pass,pass,flag
+my,"သန်း",6,"5 သန်း","5 triệu","5 tỷ",pass,pass,pass,flag
+my,"သန်း",6,"သန်း 5","5 triệu","5 tỷ",pass,pass,pass,flag
+my,"ကုဋေ",7,"5 ကုဋေ","50 triệu","5 tỷ",flag,pass,pass,flag
+my,"ဋေ",7,"5 ဋေ","50 triệu","5 tỷ",flag,pass,pass,silent
+my,"ကုဋေ",7,"ကုဋေ 5","50 triệu","5 tỷ",flag,pass,pass,flag
+my,"သိန်းကုဋေ",12,"5 သိန်းကုဋေ","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+id,"ribu",3,"5 ribu","5 nghìn","5 triệu",pass,pass,pass,flag
+id,"rb",3,"5 rb","5 nghìn","5 triệu",pass,pass,pass,flag
+id,"juta",6,"5 juta","5 triệu","5 tỷ",pass,pass,pass,flag
+id,"jt",6,"5 jt","5 triệu","5 tỷ",pass,pass,pass,flag
+id,"miliar",9,"5 miliar","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+id,"M",9,"5 M","5 tỷ","5 nghìn tỷ",pass,pass,pass,silent
+id,"milyar",9,"5 milyar","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+id,"triliun",12,"5 triliun","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+id,"T",12,"5 T","5 nghìn tỷ","5 tỷ",pass,pass,pass,silent
+id,"trilyun",12,"5 trilyun","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+ms,"ribu",3,"5 ribu","5 nghìn","5 triệu",pass,pass,pass,flag
+ms,"K",3,"5K","5 nghìn","5 triệu",pass,pass,pass,flag
+ms,"juta",6,"5 juta","5 triệu","5 tỷ",pass,pass,pass,flag
+ms,"J",6,"5 J","5 triệu","5 tỷ",pass,pass,pass,silent
+ms,"bilion",9,"5 bilion","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+ms,"B",9,"5B","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+ms,"trilion",12,"5 trilion","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+ms,"T",12,"5T","5 nghìn tỷ","5 tỷ",pass,pass,pass,silent
+fil,"libo",3,"5 libo","5 nghìn","5 triệu",pass,pass,pass,flag
+fil,"K",3,"5K","5 nghìn","5 triệu",pass,pass,pass,flag
+fil,"na libo",3,"5 na libo","5 nghìn","5 triệu",pass,pass,pass,flag
+fil,"libong",3,"5 libong","5 nghìn","5 triệu",pass,pass,pass,flag
+fil,"milyon",6,"5 milyon","5 triệu","5 tỷ",pass,pass,pass,flag
+fil,"M",6,"5M","5 triệu","5 tỷ",pass,pass,pass,flag
+fil,"na milyong",6,"5 na milyong","5 triệu","5 tỷ",pass,pass,pass,flag
+fil,"bilyon",9,"5 bilyon","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+fil,"B",9,"5B","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+fil,"trilyon",12,"5 trilyon","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+fil,"T",12,"5T","5 nghìn tỷ","5 tỷ",pass,pass,pass,silent
+bg,"хиляди",3,"5 хиляди","5 nghìn","5 triệu",pass,pass,pass,flag
+bg,"хил.",3,"5 хил.","5 nghìn","5 triệu",pass,pass,pass,flag
+bg,"хиляда",3,"5 хиляда","5 nghìn","5 triệu",pass,pass,pass,flag
+bg,"милиона",6,"5 милиона","5 triệu","5 tỷ",pass,pass,pass,flag
+bg,"милион",6,"5 милион","5 triệu","5 tỷ",pass,pass,pass,flag
+bg,"млн.",6,"5 млн.","5 triệu","5 tỷ",pass,pass,pass,flag
+bg,"милиарда",9,"5 милиарда","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+bg,"милиард",9,"5 милиард","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+bg,"млрд.",9,"5 млрд.","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+bg,"трилиона",12,"5 трилиона","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+bg,"трилион",12,"5 трилион","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+bg,"трлн.",12,"5 трлн.","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+ca,"milers",3,"5 milers","5 nghìn","5 triệu",pass,pass,pass,flag
+ca,"miler",3,"5 miler","5 nghìn","5 triệu",pass,pass,pass,flag
+ca,"k",3,"5 k","5 nghìn","5 triệu",pass,pass,pass,silent
+ca,"mil",3,"5 mil","5 nghìn","5 triệu",pass,pass,pass,flag
+ca,"milions",6,"5 milions","5 triệu","5 tỷ",pass,pass,pass,flag
+ca,"milió",6,"5 milió","5 triệu","5 tỷ",pass,pass,pass,flag
+ca,"M",6,"5 M","5 triệu","5 tỷ",pass,pass,pass,silent
+ca,"milers de milions",9,"5 milers de milions","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+ca,"miler de milions",9,"5 miler de milions","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+ca,"kM",9,"5 kM","5 tỷ","5 nghìn tỷ",pass,pass,pass,silent
+ca,"bilions",12,"5 bilions","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+ca,"bilió",12,"5 bilió","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+ca,"B",12,"5 B","5 nghìn tỷ","5 tỷ",pass,pass,pass,silent
+hr,"tisuće",3,"5 tisuće","5 nghìn","5 triệu",pass,pass,pass,flag
+hr,"tisuća",3,"5 tisuća","5 nghìn","5 triệu",pass,pass,pass,flag
+hr,"tis.",3,"5 tis.","5 nghìn","5 triệu",pass,pass,pass,flag
+hr,"milijuna",6,"5 milijuna","5 triệu","5 tỷ",pass,pass,pass,flag
+hr,"milijun",6,"5 milijun","5 triệu","5 tỷ",pass,pass,pass,flag
+hr,"mil.",6,"5 mil.","5 triệu","5 tỷ",pass,pass,pass,flag
+hr,"milijunima",6,"5 milijunima","5 triệu","5 tỷ",pass,pass,pass,flag
+hr,"miliona",6,"5 miliona","5 triệu","5 tỷ",pass,pass,pass,flag
+hr,"milijarde",9,"5 milijarde","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+hr,"milijardi",9,"5 milijardi","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+hr,"milijarda",9,"5 milijarda","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+hr,"mlr.",9,"5 mlr.","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+hr,"bilijuna",12,"5 bilijuna","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+hr,"bilijun",12,"5 bilijun","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+hr,"bil.",12,"5 bil.","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+sr,"хиљаде",3,"5 хиљаде","5 nghìn","5 triệu",pass,pass,pass,flag
+sr,"хиљада",3,"5 хиљада","5 nghìn","5 triệu",pass,pass,pass,flag
+sr,"хиљ.",3,"5 хиљ.","5 nghìn","5 triệu",pass,pass,pass,flag
+sr,"hiljada",3,"5 hiljada","5 nghìn","5 triệu",pass,pass,pass,flag
+sr,"милиона",6,"5 милиона","5 triệu","5 tỷ",pass,pass,pass,flag
+sr,"милион",6,"5 милион","5 triệu","5 tỷ",pass,pass,pass,flag
+sr,"мил.",6,"5 мил.","5 triệu","5 tỷ",pass,pass,pass,flag
+sr,"miliona",6,"5 miliona","5 triệu","5 tỷ",pass,pass,pass,flag
+sr,"милијарде",9,"5 милијарде","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+sr,"милијарди",9,"5 милијарди","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+sr,"милијарда",9,"5 милијарда","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+sr,"млрд.",9,"5 млрд.","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+sr,"milijardi",9,"5 milijardi","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+sr,"билиона",12,"5 билиона","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+sr,"билион",12,"5 билион","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+sr,"бил.",12,"5 бил.","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+sk,"tisíca",3,"5 tisíca","5 nghìn","5 triệu",pass,pass,pass,flag
+sk,"tisíc",3,"5 tisíc","5 nghìn","5 triệu",pass,pass,pass,flag
+sk,"tisíce",3,"5 tisíce","5 nghìn","5 triệu",pass,pass,pass,flag
+sk,"tis.",3,"5 tis.","5 nghìn","5 triệu",pass,pass,pass,flag
+sk,"milióny",6,"5 milióny","5 triệu","5 tỷ",pass,pass,pass,flag
+sk,"milióna",6,"5 milióna","5 triệu","5 tỷ",pass,pass,pass,flag
+sk,"miliónov",6,"5 miliónov","5 triệu","5 tỷ",pass,pass,pass,flag
+sk,"milión",6,"5 milión","5 triệu","5 tỷ",pass,pass,pass,flag
+sk,"mil.",6,"5 mil.","5 triệu","5 tỷ",pass,pass,pass,flag
+sk,"miliónmi",6,"5 miliónmi","5 triệu","5 tỷ",pass,pass,pass,flag
+sk,"miliardy",9,"5 miliardy","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+sk,"miliárd",9,"5 miliárd","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+sk,"miliarda",9,"5 miliarda","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+sk,"mld.",9,"5 mld.","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+sk,"bilióny",12,"5 bilióny","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+sk,"bilióna",12,"5 bilióna","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+sk,"biliónov",12,"5 biliónov","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+sk,"bilión",12,"5 bilión","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+sk,"bil.",12,"5 bil.","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+sl,"tisoč",3,"5 tisoč","5 nghìn","5 triệu",pass,pass,pass,flag
+sl,"tis.",3,"5 tis.","5 nghìn","5 triệu",pass,pass,pass,flag
+sl,"milijona",6,"5 milijona","5 triệu","5 tỷ",pass,pass,pass,flag
+sl,"milijoni",6,"5 milijoni","5 triệu","5 tỷ",pass,pass,pass,flag
+sl,"milijonov",6,"5 milijonov","5 triệu","5 tỷ",pass,pass,pass,flag
+sl,"milijon",6,"5 milijon","5 triệu","5 tỷ",pass,pass,pass,flag
+sl,"mio.",6,"5 mio.","5 triệu","5 tỷ",pass,pass,pass,flag
+sl,"milijardi",9,"5 milijardi","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+sl,"milijarde",9,"5 milijarde","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+sl,"milijard",9,"5 milijard","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+sl,"milijarda",9,"5 milijarda","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+sl,"mrd.",9,"5 mrd.","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+sl,"bilijona",12,"5 bilijona","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+sl,"bilijoni",12,"5 bilijoni","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+sl,"bilijonov",12,"5 bilijonov","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+sl,"bilijon",12,"5 bilijon","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+sl,"bil.",12,"5 bil.","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+lt,"tūkstančio",3,"5 tūkstančio","5 nghìn","5 triệu",pass,pass,pass,flag
+lt,"tūkstančių",3,"5 tūkstančių","5 nghìn","5 triệu",pass,pass,pass,flag
+lt,"tūkstantis",3,"5 tūkstantis","5 nghìn","5 triệu",pass,pass,pass,flag
+lt,"tūkstančiai",3,"5 tūkstančiai","5 nghìn","5 triệu",pass,pass,pass,flag
+lt,"tūkst.",3,"5 tūkst.","5 nghìn","5 triệu",pass,pass,pass,flag
+lt,"tūkstančiams",3,"5 tūkstančiams","5 nghìn","5 triệu",pass,pass,pass,flag
+lt,"milijonai",6,"5 milijonai","5 triệu","5 tỷ",pass,pass,pass,flag
+lt,"milijono",6,"5 milijono","5 triệu","5 tỷ",pass,pass,pass,flag
+lt,"milijonų",6,"5 milijonų","5 triệu","5 tỷ",pass,pass,pass,flag
+lt,"milijonas",6,"5 milijonas","5 triệu","5 tỷ",pass,pass,pass,flag
+lt,"mln.",6,"5 mln.","5 triệu","5 tỷ",pass,pass,pass,flag
+lt,"milijonams",6,"5 milijonams","5 triệu","5 tỷ",pass,pass,pass,flag
+lt,"milijardai",9,"5 milijardai","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+lt,"milijardo",9,"5 milijardo","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+lt,"milijardų",9,"5 milijardų","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+lt,"milijardas",9,"5 milijardas","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+lt,"mlrd.",9,"5 mlrd.","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+lt,"trilijonai",12,"5 trilijonai","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+lt,"trilijono",12,"5 trilijono","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+lt,"trilijonų",12,"5 trilijonų","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+lt,"trilijonas",12,"5 trilijonas","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+lt,"trln.",12,"5 trln.","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+lv,"tūkstoši",3,"5 tūkstoši","5 nghìn","5 triệu",pass,pass,pass,flag
+lv,"tūkstotis",3,"5 tūkstotis","5 nghìn","5 triệu",pass,pass,pass,flag
+lv,"tūkst.",3,"5 tūkst.","5 nghìn","5 triệu",pass,pass,pass,flag
+lv,"tūkstošiem",3,"5 tūkstošiem","5 nghìn","5 triệu",pass,pass,pass,flag
+lv,"miljoni",6,"5 miljoni","5 triệu","5 tỷ",pass,pass,pass,flag
+lv,"miljons",6,"5 miljons","5 triệu","5 tỷ",pass,pass,pass,flag
+lv,"milj.",6,"5 milj.","5 triệu","5 tỷ",pass,pass,pass,flag
+lv,"miljoniem",6,"5 miljoniem","5 triệu","5 tỷ",pass,pass,pass,flag
+lv,"miljardi",9,"5 miljardi","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+lv,"miljards",9,"5 miljards","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+lv,"mljrd.",9,"5 mljrd.","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+lv,"miljardu",9,"5 miljardu","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+lv,"triljoni",12,"5 triljoni","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+lv,"triljons",12,"5 triljons","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+lv,"trilj.",12,"5 trilj.","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+et,"tuhat",3,"5 tuhat","5 nghìn","5 triệu",pass,pass,pass,flag
+et,"tuh",3,"5 tuh","5 nghìn","5 triệu",pass,pass,pass,flag
+et,"tuhande",3,"5 tuhande","5 nghìn","5 triệu",pass,pass,pass,flag
+et,"miljonit",6,"5 miljonit","5 triệu","5 tỷ",pass,pass,pass,flag
+et,"miljon",6,"5 miljon","5 triệu","5 tỷ",pass,pass,pass,flag
+et,"mln",6,"5 mln","5 triệu","5 tỷ",pass,pass,pass,flag
+et,"miljoni",6,"5 miljoni","5 triệu","5 tỷ",pass,pass,pass,flag
+et,"miljardit",9,"5 miljardit","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+et,"miljard",9,"5 miljard","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+et,"mld",9,"5 mld","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+et,"triljonit",12,"5 triljonit","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+et,"triljon",12,"5 triljon","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+et,"trln",12,"5 trln","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+is,"þúsund",3,"5 þúsund","5 nghìn","5 triệu",pass,pass,pass,flag
+is,"þ.",3,"5 þ.","5 nghìn","5 triệu",pass,pass,pass,silent
+is,"þúsundir",3,"5 þúsundir","5 nghìn","5 triệu",pass,pass,pass,flag
+is,"milljónir",6,"5 milljónir","5 triệu","5 tỷ",pass,pass,pass,flag
+is,"milljón",6,"5 milljón","5 triệu","5 tỷ",pass,pass,pass,flag
+is,"m.",6,"5 m.","5 triệu","5 tỷ",pass,pass,pass,silent
+is,"milljónum",6,"5 milljónum","5 triệu","5 tỷ",pass,pass,pass,flag
+is,"milljarðar",9,"5 milljarðar","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+is,"milljarður",9,"5 milljarður","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+is,"ma.",9,"5 ma.","5 tỷ","5 nghìn tỷ",pass,pass,pass,silent
+is,"milljörðum",9,"5 milljörðum","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+is,"billjónir",12,"5 billjónir","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+is,"billjón",12,"5 billjón","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+is,"bn",12,"5 bn","5 nghìn tỷ","5 tỷ",pass,pass,pass,silent
+fa,"هزار",3,"5 هزار","5 nghìn","5 triệu",pass,pass,pass,flag
+fa,"میلیون",6,"5 میلیون","5 triệu","5 tỷ",pass,pass,pass,flag
+fa,"ميليون",6,"5 ميليون","5 triệu","5 tỷ",pass,pass,pass,flag
+fa,"میلیارد",9,"5 میلیارد","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+fa,"ميليارد",9,"5 ميليارد","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+fa,"هزارمیلیارد",12,"5 هزارمیلیارد","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+fa,"تریلیون",12,"5 تریلیون","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+ur,"سو",2,"5 سو","500","5 nghìn",flag,pass,pass,flag
+ur,"ہزار",3,"5 ہزار","5 nghìn","5 triệu",pass,pass,pass,flag
+ur,"لاکھ",5,"5 لاکھ","500 nghìn","5 triệu",flag,pass,pass,flag
+ur,"ملین",6,"5 ملین","5 triệu","5 tỷ",pass,pass,pass,flag
+ur,"کروڑ",7,"5 کروڑ","50 triệu","5 tỷ",flag,pass,pass,flag
+ur,"ارب",9,"5 ارب","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+ur,"بلین",9,"5 بلین","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+ur,"کھرب",11,"5 کھرب","500 tỷ","5 nghìn tỷ",flag,pass,pass,flag
+ur,"ٹریلین",12,"5 ٹریلین","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+ta,"ஆயிரம்",3,"5 ஆயிரம்","5 nghìn","5 triệu",pass,pass,pass,flag
+ta,"ஆ",3,"5 ஆ","5 nghìn","5 triệu",pass,pass,pass,silent
+ta,"ஆயிரத்து",3,"5 ஆயிரத்து","5 nghìn","5 triệu",pass,pass,pass,flag
+ta,"லட்சம்",5,"5 லட்சம்","500 nghìn","5 triệu",flag,pass,pass,flag
+ta,"இலட்சம்",5,"5 இலட்சம்","500 nghìn","5 triệu",flag,pass,pass,flag
+ta,"மில்லியன்",6,"5 மில்லியன்","5 triệu","5 tỷ",pass,pass,pass,flag
+ta,"மி",6,"5 மி","5 triệu","5 tỷ",pass,pass,pass,silent
+ta,"கோடி",7,"5 கோடி","50 triệu","5 tỷ",flag,pass,pass,flag
+ta,"கோடிக்கும்",7,"5 கோடிக்கும்","50 triệu","5 tỷ",flag,pass,pass,flag
+ta,"பில்லியன்",9,"5 பில்லியன்","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+ta,"பி",9,"5 பி","5 tỷ","5 nghìn tỷ",pass,pass,pass,silent
+ta,"டிரில்லியன்",12,"5 டிரில்லியன்","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+ta,"டி",12,"5 டி","5 nghìn tỷ","5 tỷ",pass,pass,pass,silent
+te,"వేలు",3,"5 వేలు","5 nghìn","5 triệu",pass,pass,pass,flag
+te,"వేయి",3,"5 వేయి","5 nghìn","5 triệu",pass,pass,pass,flag
+te,"వే",3,"5 వే","5 nghìn","5 triệu",pass,pass,pass,silent
+te,"వేల",3,"5 వేల","5 nghìn","5 triệu",pass,pass,pass,flag
+te,"లక్షల",5,"5 లక్షల","500 nghìn","5 triệu",flag,pass,pass,flag
+te,"లక్షలు",5,"5 లక్షలు","500 nghìn","5 triệu",flag,pass,pass,flag
+te,"మిలియన్లు",6,"5 మిలియన్లు","5 triệu","5 tỷ",pass,pass,pass,flag
+te,"మిలియన్",6,"5 మిలియన్","5 triệu","5 tỷ",pass,pass,pass,flag
+te,"మి",6,"5 మి","5 triệu","5 tỷ",pass,pass,pass,silent
+te,"కోట్ల",7,"5 కోట్ల","50 triệu","5 tỷ",flag,pass,pass,flag
+te,"కోటి",7,"5 కోటి","50 triệu","5 tỷ",flag,pass,pass,flag
+te,"బిలియన్లు",9,"5 బిలియన్లు","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+te,"బిలియన్",9,"5 బిలియన్","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+te,"బి",9,"5 బి","5 tỷ","5 nghìn tỷ",pass,pass,pass,silent
+te,"ట్రిలియన్లు",12,"5 ట్రిలియన్లు","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+te,"ట్రిలియన్",12,"5 ట్రిలియన్","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+te,"ట్రి",12,"5 ట్రి","5 nghìn tỷ","5 tỷ",pass,pass,pass,silent
+mr,"हजार",3,"5 हजार","5 nghìn","5 triệu",pass,pass,pass,flag
+mr,"ह",3,"5 ह","5 nghìn","5 triệu",pass,pass,pass,silent
+mr,"हजारांहून",3,"5 हजारांहून","5 nghìn","5 triệu",pass,pass,pass,flag
+mr,"लाख",5,"5 लाख","500 nghìn","5 triệu",flag,pass,pass,flag
+mr,"लाखांपेक्षा",5,"5 लाखांपेक्षा","500 nghìn","5 triệu",flag,pass,pass,flag
+mr,"लक्ष",5,"5 लक्ष","500 nghìn","5 triệu",flag,pass,pass,flag
+mr,"दशलक्ष",6,"5 दशलक्ष","5 triệu","5 tỷ",pass,pass,pass,flag
+mr,"कोटी",7,"5 कोटी","50 triệu","5 tỷ",flag,pass,pass,flag
+mr,"कोटींची",7,"5 कोटींची","50 triệu","5 tỷ",flag,pass,pass,flag
+mr,"अब्ज",9,"5 अब्ज","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+mr,"खर्व",11,"5 खर्व","500 tỷ","5 nghìn tỷ",flag,pass,pass,silent
+ne,"सय",2,"5 सय","500","5 nghìn",flag,pass,pass,flag
+ne,"हजार",3,"5 हजार","5 nghìn","5 triệu",pass,pass,pass,flag
+ne,"हजारको",3,"5 हजारको","5 nghìn","5 triệu",pass,pass,pass,flag
+ne,"लाख",5,"5 लाख","500 nghìn","5 triệu",flag,pass,pass,flag
+ne,"लाखभन्दा",5,"5 लाखभन्दा","500 nghìn","5 triệu",flag,pass,pass,flag
+ne,"करोड",7,"5 करोड","50 triệu","5 tỷ",flag,pass,pass,flag
+ne,"अरब",9,"5 अरब","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+ne,"अर्ब",9,"5 अर्ब","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+ne,"खरब",11,"5 खरब","500 tỷ","5 nghìn tỷ",flag,pass,pass,flag
+si,"දහස",3,"දහස 5","5 nghìn","5 triệu",pass,pass,pass,flag
+si,"ද",3,"ද 5","5 nghìn","5 triệu",pass,pass,pass,silent
+si,"දාහ",3,"5 දාහ","5 nghìn","5 triệu",pass,pass,pass,flag
+si,"ලක්ෂ",5,"ලක්ෂ 5","500 nghìn","5 triệu",flag,pass,pass,flag
+si,"ලක්ෂයක්",5,"5 ලක්ෂයක්","500 nghìn","5 triệu",flag,pass,pass,flag
+si,"මිලියන",6,"මිලියන 5","5 triệu","5 tỷ",pass,pass,pass,flag
+si,"මි",6,"මි 5","5 triệu","5 tỷ",pass,pass,pass,silent
+si,"කෝටි",7,"කෝටි 5","50 triệu","5 tỷ",flag,pass,pass,flag
+si,"බිලියන",9,"බිලියන 5","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+si,"බි",9,"බි 5","5 tỷ","5 nghìn tỷ",pass,pass,pass,silent
+si,"ට්‍රිලියන",12,"ට්‍රිලියන 5","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+si,"ට්‍රි",12,"ට්‍රි 5","5 nghìn tỷ","5 tỷ",pass,pass,pass,silent
+sw,"mia",2,"mia 5","500","5 nghìn",flag,pass,pass,flag
+sw,"elfu",3,"elfu 5","5 nghìn","5 triệu",pass,pass,pass,flag
+sw,"laki",5,"laki 5","500 nghìn","5 triệu",flag,pass,pass,flag
+sw,"milioni",6,"milioni 5","5 triệu","5 tỷ",pass,pass,pass,flag
+sw,"M",6,"5M","5 triệu","5 tỷ",pass,pass,pass,flag
+sw,"milioni",6,"5 milioni","5 triệu","5 tỷ",pass,pass,pass,flag
+sw,"millioni",6,"millioni 5","5 triệu","5 tỷ",pass,pass,pass,flag
+sw,"bilioni",9,"bilioni 5","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+sw,"B",9,"5B","5 tỷ","5 nghìn tỷ",pass,pass,pass,flag
+sw,"trilioni",12,"trilioni 5","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+sw,"T",12,"5T","5 nghìn tỷ","5 tỷ",pass,pass,pass,silent
+zh,"千",3,"5千","5 nghìn","5 triệu",pass,pass,pass,flag
+zh,"万",4,"5万","50 nghìn","5 triệu",flag,pass,pass,flag
+zh,"萬",4,"5萬","50 nghìn","5 triệu",flag,pass,pass,flag
+zh,"百万",6,"5百万","5 triệu","5 tỷ",pass,pass,pass,flag
+zh,"千万",7,"5千万","50 triệu","5 tỷ",flag,pass,pass,flag
+zh,"亿",8,"5亿","500 triệu","5 tỷ",flag,pass,pass,flag
+zh,"億",8,"5億","500 triệu","5 tỷ",flag,pass,pass,flag
+zh,"万亿",12,"5万亿","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+ja,"千",3,"5千","5 nghìn","5 triệu",pass,pass,pass,flag
+ja,"万",4,"5万","50 nghìn","5 triệu",flag,pass,pass,flag
+ja,"百万",6,"5百万","5 triệu","5 tỷ",pass,pass,pass,flag
+ja,"千万",7,"5千万","50 triệu","5 tỷ",flag,pass,pass,flag
+ja,"億",8,"5億","500 triệu","5 tỷ",flag,pass,pass,flag
+ja,"兆",12,"5兆","5 nghìn tỷ","5 tỷ",pass,pass,pass,flag
+ko,"천",3,"5천","5 nghìn","5 triệu",pass,pass,pass,flag
+ko,"만",4,"5만","50 nghìn","5 triệu",flag,pass,pass,flag
+ko,"백만",6,"5백만","5 triệu","5 tỷ",pass,pass,pass,flag
+ko,"천만",7,"5천만","50 triệu","5 tỷ",flag,pass,pass,flag
+ko,"억",8,"5억","500 triệu","5 tỷ",flag,pass,pass,flag
+ko,"조",12,"5조","5 nghìn tỷ","5 tỷ",pass,pass,pass,silent
