@@ -1,0 +1,149 @@
+{
+  "measured": "2026-12-27",
+  "basis": "List prices in US dollars before tax, read on each vendor's own page. 1,000 words are counted as 6,000 characters, spaces included.",
+  "charactersPer1000Words": 6000,
+  "offers": [
+    {
+      "id": "microsoft",
+      "company": "Microsoft",
+      "product": "Azure Translator",
+      "plan": "S1, pay as you go",
+      "perMillionCharacters": 10,
+      "monthlyFee": 0,
+      "charactersInFee": 0,
+      "freeCharactersPerMonth": 2000000,
+      "free": "2 million characters a month on the separate F0 tier",
+      "source": "https://azure.microsoft.com/en-us/pricing/details/translator/"
+    },
+    {
+      "id": "amazon",
+      "company": "Amazon",
+      "product": "Amazon Translate",
+      "plan": "Standard, pay as you go",
+      "perMillionCharacters": 15,
+      "monthlyFee": 0,
+      "charactersInFee": 0,
+      "freeCharactersPerMonth": 0,
+      "free": "2 million characters a month for the first 12 months",
+      "source": "https://aws.amazon.com/translate/pricing/"
+    },
+    {
+      "id": "google",
+      "company": "Google",
+      "product": "Cloud Translation",
+      "plan": "Standard model (NMT), pay as you go",
+      "perMillionCharacters": 20,
+      "monthlyFee": 0,
+      "charactersInFee": 0,
+      "freeCharactersPerMonth": 500000,
+      "free": "500,000 characters a month",
+      "source": "https://cloud.google.com/products/translate/pricing"
+    },
+    {
+      "id": "lara-team",
+      "company": "Lara",
+      "product": "Lara Translate",
+      "plan": "Team",
+      "perMillionCharacters": 19.99,
+      "monthlyFee": 29.99,
+      "charactersInFee": 0,
+      "freeCharactersPerMonth": 0,
+      "free": "10,000 characters a month on the free plan",
+      "source": "https://laratranslate.com/pricing"
+    },
+    {
+      "id": "lara-pro",
+      "company": "Lara",
+      "product": "Lara Translate",
+      "plan": "Pro",
+      "perMillionCharacters": 24.99,
+      "monthlyFee": 9.99,
+      "charactersInFee": 0,
+      "freeCharactersPerMonth": 0,
+      "free": "10,000 characters a month on the free plan",
+      "source": "https://laratranslate.com/pricing"
+    },
+    {
+      "id": "deepl-yearly",
+      "company": "DeepL",
+      "product": "DeepL API",
+      "plan": "Growth, paid by the year",
+      "perMillionCharacters": 27.5,
+      "monthlyFee": 26,
+      "charactersInFee": 1000000,
+      "freeCharactersPerMonth": 0,
+      "free": "1 million characters, once",
+      "source": "https://www.deepl.com/en/pro#api"
+    },
+    {
+      "id": "deepl-monthly",
+      "company": "DeepL",
+      "product": "DeepL API",
+      "plan": "Growth, paid by the month",
+      "perMillionCharacters": 27.5,
+      "monthlyFee": 32.5,
+      "charactersInFee": 1000000,
+      "freeCharactersPerMonth": 0,
+      "free": "1 million characters, once",
+      "source": "https://www.deepl.com/en/pro#api"
+    },
+    {
+      "id": "fas-starter",
+      "company": "FAS",
+      "product": "FAS Vietnamese API",
+      "plan": "Starter",
+      "perMillionCharacters": null,
+      "monthlyFee": 49,
+      "charactersInFee": 300000,
+      "freeCharactersPerMonth": 0,
+      "free": "checks of 5,000 words a month, no translation",
+      "source": "https://faslocalize.com/pricing"
+    },
+    {
+      "id": "fas-growth",
+      "company": "FAS",
+      "product": "FAS Vietnamese API",
+      "plan": "Growth",
+      "perMillionCharacters": null,
+      "monthlyFee": 99,
+      "charactersInFee": 1500000,
+      "freeCharactersPerMonth": 0,
+      "free": "checks of 5,000 words a month, no translation",
+      "source": "https://faslocalize.com/pricing"
+    },
+    {
+      "id": "fas-scale",
+      "company": "FAS",
+      "product": "FAS Vietnamese API",
+      "plan": "Scale",
+      "perMillionCharacters": null,
+      "monthlyFee": 349,
+      "charactersInFee": 6000000,
+      "freeCharactersPerMonth": 0,
+      "free": "checks of 5,000 words a month, no translation",
+      "source": "https://faslocalize.com/pricing"
+    }
+  ],
+  "documents": [
+    { "company": "Microsoft", "price": "$15 for 1 million characters", "note": "Word, PDF and other files", "source": "https://azure.microsoft.com/en-us/pricing/details/translator/" },
+    { "company": "Amazon", "price": "$15 for 1 million characters in text and HTML files, $30 in Word files", "note": "single files; batches of files cost $15", "source": "https://aws.amazon.com/translate/pricing/" },
+    { "company": "Google", "price": "$0.08 a page", "note": "Word, PowerPoint and PDF files with the standard model", "source": "https://cloud.google.com/products/translate/pricing" },
+    { "company": "Lara", "price": "the price of text", "note": "at least 20,000 characters are charged for a document", "source": "https://laratranslate.com/pricing" },
+    { "company": "DeepL", "price": "the price of text", "note": "at least 50,000 characters are charged for a Word, PowerPoint, Excel or PDF file; plain formats such as JSON, HTML and XLIFF by their exact count", "source": "https://developers.deepl.com/docs/resources/usage-limits" }
+  ],
+  "answers": [
+    { "company": "Microsoft", "answer": "The translation, the source language it detected, and the characters counted", "source": "https://learn.microsoft.com/en-us/azure/ai-services/translator/text-translation/2026-06-06/translate-api", "verdict": "No, its own documentation says so", "verdictSource": "https://learn.microsoft.com/en-us/azure/foundry/responsible-ai/translator/transparency-note" },
+    { "company": "Amazon", "answer": "The translation and the terms applied from your list", "source": "https://docs.aws.amazon.com/translate/latest/APIReference/API_TranslateText.html", "verdict": "None documented", "verdictSource": "https://docs.aws.amazon.com/translate/latest/APIReference/API_TranslateText.html" },
+    { "company": "Google", "answer": "The translation, and a second one with your glossary when you send one", "source": "https://docs.cloud.google.com/translate/docs/reference/rest/v3/TranslateTextResponse", "verdict": "Not in this API, another Google service scores translations", "verdictSource": "https://docs.cloud.google.com/translate/docs/advanced/translation-model-evaluation" },
+    { "company": "Lara", "answer": "The translation and the memories it used", "source": "https://developers.laratranslate.com/docs/translate-text", "verdict": "In a second call with its own price, 100 to 1,000 euros for 1 million characters", "verdictSource": "https://developers.laratranslate.com/docs/evaluate" },
+    { "company": "DeepL", "answer": "The translation, the source language it detected and, on request, the characters counted", "source": "https://developers.deepl.com/api-reference/translate/request-translation", "verdict": "For documents only: in beta, for selected customers, not for Vietnamese", "verdictSource": "https://developers.deepl.com/api-reference/quality-evaluations/poll" },
+    { "company": "FAS", "answer": "The translation, and for each line a mark, a score and the reasons", "source": "https://faslocalize.com/docs/reference/translate", "verdict": "Yes, on every line and in the price", "verdictSource": "https://faslocalize.com/docs/reference/translate" }
+  ],
+  "counting": [
+    { "company": "Google", "rule": "every character sent, spaces and tags included", "source": "https://cloud.google.com/products/translate/pricing" },
+    { "company": "Microsoft", "rule": "every Unicode code point, spaces, punctuation and markup included, once for each target language", "source": "https://learn.microsoft.com/en-us/azure/ai-services/translator/faq" },
+    { "company": "Amazon", "rule": "every character of the text, white space included", "source": "https://aws.amazon.com/translate/pricing/" },
+    { "company": "DeepL", "rule": "the characters of the source text; tags and context are free", "source": "https://developers.deepl.com/docs/best-practices/estimating-character-usage" },
+    { "company": "FAS", "rule": "words of the source text, 6 characters to a word; a Chinese or Japanese character counts as 3, a Korean one as 2; a call that translates counts at least 200 characters", "source": "https://faslocalize.com/docs/limits" }
+  ]
+}

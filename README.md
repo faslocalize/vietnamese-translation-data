@@ -1,14 +1,15 @@
 # Vietnamese translation data
 
-Counts and test sets about Vietnamese in translated text, published by [FAS Localize](https://faslocalize.com).
+Counts and test sets about Vietnamese in translated text, and the list prices of translation APIs, published by [FAS Localize](https://faslocalize.com).
 Each set has a page that explains the question, the numbers, the method and what the set does not show.
-Everything here was made on public corpora or on rows written for the purpose. Nothing comes from a customer's text.
+Everything here was made on public corpora, on rows written for the purpose, or read from public price pages. Nothing comes from a customer's text.
 
 | Set | What it is | Page |
 |---|---|---|
 | [`scale-word-pairs`](scale-word-pairs/) | 654 scale-word forms (thousand, million, lakh, 万, 억 …) in 50 source languages, each with a right and a wrong Vietnamese amount, plus 102 look-alike words | https://faslocalize.com/data/scale-word-pairs |
 | [`vietnamese-dates`](vietnamese-dates/) | How published Vietnamese writes the day and the month of a date: with or without a leading zero. Counts on ten public English–Vietnamese corpora, and the script that made them | https://faslocalize.com/data/vietnamese-date-leading-zero |
 | [`term-check-public-documents`](term-check-public-documents/) | A terminology check on 270 rows of three public US documents translated into Vietnamese: the 27 places where an agreed term was missing from the row, what stood there instead, and the one row that changed | https://faslocalize.com/data/term-check-public-documents |
+| [`translation-api-prices`](translation-api-prices/) | List prices of six translation APIs (Google, DeepL, Microsoft, Amazon, Lara, FAS) in one unit, what a file costs, what each API sends back, and the page every line was read on | https://faslocalize.com/data/translation-api-prices |
 
 ## scale-word-pairs
 
@@ -64,6 +65,17 @@ Result: 27 places in 24 rows. 5 places went to a second review, 1 row was change
 Limits: three documents, one run, one reader for the `kind` column. The count says what this check found in these rows, not how often translations change a term in general, and not whether the agreed name itself is the best one. The check only sees terms used at least twice.
 
 Source pages (works of the US government, public domain in the United States): uscourts.gov "Chapter 7 - Bankruptcy Basics" and "Chapter 13 - Bankruptcy Basics"; uspto.gov "How to apply for a patent" and "Nonprovisional (Utility) Patent Application Filing Guide"; cancer.gov "Are Clinical Trials Safe?"; nhlbi.nih.gov "What Is Atrial Fibrillation?" and "High Blood Pressure: Treatment". The addresses are in the JSON file. Fetched on 2026-12-24. The Vietnamese rows are machine translations made for this count, not official translations of those agencies.
+
+## translation-api-prices
+
+List prices in US dollars before tax, read on each vendor's own page on 2026-12-27. 1,000 words are counted as 6,000 characters, spaces included.
+
+- `translation-api-prices.csv`: one row per plan, 10 rows. Columns: `company`, `product`, `plan`, `usd_per_million_characters` (empty where a plan has no price per character), `monthly_fee_usd`, `characters_in_the_fee`, `free`, `usd_per_1000_words`, `source`, `read_on`.
+- `translation-api-prices.json`: the same plans, plus `documents` (what each vendor asks for a whole file), `answers` (what each API sends back with a translation, and whether it says which lines need a person) and `counting` (what counts as a character). Every entry has the address it was read on.
+
+`usd_per_1000_words`: where the monthly fee includes characters (DeepL, FAS) it is the fee divided by those characters, so it holds when they are used up, and a month with less text costs more per word. Everywhere else it is the price per character. Lara's monthly fee includes none and comes on top of it.
+
+Limits: list prices only, without volume discounts, taxes or regional prices. DeepL shows different prices by country: these are the ones for the United States. Vendors change prices without notice, so follow the source before you decide. FAS is one of the six and sells the most expensive of them per word: its price includes the check of every line.
 
 ## Licence
 
