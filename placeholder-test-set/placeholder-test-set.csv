@@ -1,0 +1,101 @@
+id,kind,english,keep,right,wrong,fault
+braces-1,braces,"Welcome back, {name}!",{name},Chào mừng {name} trở lại!,Chào mừng {tên} trở lại!,The name inside was translated
+braces-2,braces,{user} shared a folder with you.,{user},{user} đã chia sẻ một thư mục với bạn.,Người dùng đã chia sẻ một thư mục với bạn.,The mark is gone
+braces-3,braces,Your order {orderId} arrives on {date}.,{orderId}  {date},Đơn hàng {orderId} của bạn sẽ đến vào ngày {date}.,Đơn hàng {orderID} của bạn sẽ đến vào ngày {date}.,"A letter, a digit or the case changed"
+braces-4,braces,Pay {total} before {deadline}.,{total}  {deadline},Hãy thanh toán {total} trước {deadline}.,Hãy thanh toán trước {deadline}.,The mark is gone
+braces-5,braces,{author}'s photos,{author},Ảnh của {author},Ảnh của (author),A bracket or a sign was lost or changed
+braces-6,braces,{count} of {total} files copied,{count}  {total},Đã sao chép {count}/{total} tệp,Đã sao chép {total}/{count} tệp,Two marks changed places
+braces-7,braces,Invite {guest} to {event},{guest}  {event},Mời {guest} tham gia {event},Mời {guest} tham gia {guest},One mark stands in the place of another
+braces-8,braces,{price} per {unit},{price}  {unit},{price} mỗi {unit},{price} mỗi {đơn vị},The name inside was translated
+double-1,double,You have {{count}} new messages.,{{count}},Bạn có {{count}} tin nhắn mới.,Bạn có {count} tin nhắn mới.,A bracket or a sign was lost or changed
+double-2,double,Signed in as {{email}},{{email}},Đã đăng nhập bằng {{email}},Đã đăng nhập bằng {{thư điện tử}},The name inside was translated
+double-3,double,{{sender}} mentioned you in {{channel}},{{sender}}  {{channel}},{{sender}} đã nhắc đến bạn trong {{channel}},{{sender}} đã nhắc đến bạn trong { {channel} },"A space got inside, or one is missing"
+double-4,double,Trial ends in {{days}} days,{{days}},Thời gian dùng thử còn {{days}} ngày,Thời gian dùng thử còn {{ngày}} ngày,The name inside was translated
+double-5,double,"Hi {{firstName}}, your code is {{code}}.",{{firstName}}  {{code}},"Chào {{firstName}}, mã của bạn là {{code}}.","Chào {{firstname}}, mã của bạn là {{code}}.","A letter, a digit or the case changed"
+double-6,double,You save {{amount}},{{amount}},Bạn tiết kiệm được {{amount}},Bạn tiết kiệm được {{amount},A bracket or a sign was lost or changed
+index-1,index,Page {0} of {1},{0}  {1},Trang {0}/{1},Trang 0/{1},A bracket or a sign was lost or changed
+index-2,index,{0} invited {1} to the team.,{0}  {1},{0} đã mời {1} vào nhóm.,{0} đã mời {2} vào nhóm.,"A letter, a digit or the case changed"
+index-3,index,Deleted {0} files and freed {1}.,{0}  {1},Đã xóa {0} tệp và giải phóng {1}.,Đã xóa {0} tệp và giải phóng dung lượng.,The mark is gone
+index-4,index,"Last sign-in: {0,date,long}","{0,date,long}","Lần đăng nhập gần nhất: {0,date,long}","Lần đăng nhập gần nhất: {0,ngày,dài}",A keyword of the format was translated
+index-5,index,Total: {0:N2},{0:N2},Tổng cộng: {0:N2},Tổng cộng: {0: N2},"A space got inside, or one is missing"
+printf-1,printf,%d files selected,%d,Đã chọn %d tệp,Đã chọn tệp,The mark is gone
+printf-2,printf,Hello %s,%s,Xin chào %s,Xin chào % s,"A space got inside, or one is missing"
+printf-3,printf,Copied %s to %s,%s  %s,Đã sao chép %s vào %s,Đã sao chép %s,The mark is gone
+printf-4,printf,%s sent you %d photos,%s  %d,%s đã gửi cho bạn %d ảnh,Bạn nhận được %d ảnh từ %s,Two marks changed places
+printf-5,printf,%.1f GB free,%.1f,Còn trống %.1f GB,"Còn trống %,1f GB","A letter, a digit or the case changed"
+printf-6,printf,Version %s is out,%s,Đã có phiên bản %s,Đã có phiên bản s%,A bracket or a sign was lost or changed
+percent-1,percent,%d%% complete,%d  %%,Đã hoàn thành %d%%,Đã hoàn thành %d%,The escape was undone
+percent-2,percent,Save 20%% until %s,%%  %s,Giảm 20%% đến hết %s,Giảm 20% đến hết %s,The escape was undone
+percent-3,percent,Battery at %d%%,%d  %%,Pin còn %d%%,Pin còn %%,The mark is gone
+numbered-1,numbered,%1$s moved %2$s to the trash,%1$s  %2$s,%1$s đã chuyển %2$s vào thùng rác,%1$s đã chuyển %2s vào thùng rác,A bracket or a sign was lost or changed
+numbered-2,numbered,%1$s's %2$s,%1$s  %2$s,%2$s của %1$s,%1$s của %2$s,Two marks changed places
+numbered-3,numbered,%1$d of %2$d steps done,%1$d  %2$d,Đã xong %1$d/%2$d bước,Đã xong %1$d/%1$d bước,One mark stands in the place of another
+numbered-4,numbered,Reply to %1$s,%1$s,Trả lời %1$s,Trả lời %1 $s,"A space got inside, or one is missing"
+numbered-5,numbered,Uploaded %1$d photos to %2$s,%1$d  %2$s,Đã tải %1$d ảnh lên %2$s,Đã tải %2$d ảnh lên %1$s,Two marks changed places
+apple-1,apple,%@ wants to connect,%@,%@ muốn kết nối,@% muốn kết nối,A bracket or a sign was lost or changed
+apple-2,apple,%1$@ and %2$@ are typing,%1$@  %2$@,%1$@ và %2$@ đang nhập,%1$@ và %2$ đang nhập,A bracket or a sign was lost or changed
+apple-3,apple,%ld items,%ld,%ld mục,%1d mục,"A letter, a digit or the case changed"
+apple-4,apple,Delete “%@”?,%@,Xóa “%@”?,Xóa mục này?,The mark is gone
+python-1,python,%(count)d results,%(count)d,%(count)d kết quả,%(số lượng)d kết quả,The name inside was translated
+python-2,python,"Hello %(name)s,",%(name)s,"Xin chào %(name)s,","Xin chào %(name),",A bracket or a sign was lost or changed
+python-3,python,Balance: {amount:.2f} USD,{amount:.2f},Số dư: {amount:.2f} USD,"Số dư: {amount:,2f} USD","A letter, a digit or the case changed"
+python-4,python,Due on {due:%d/%m/%Y},{due:%d/%m/%Y},Đến hạn ngày {due:%d/%m/%Y},Đến hạn ngày {due:%n/%t/%N},A keyword of the format was translated
+ruby-1,ruby,%{count} comments,%{count},%{count} bình luận,{count} bình luận,A bracket or a sign was lost or changed
+ruby-2,ruby,%{name} left the group,%{name},%{name} đã rời nhóm,%{tên} đã rời nhóm,The name inside was translated
+ruby-3,ruby,Posted by %{author} on %{date},%{author}  %{date},%{author} đăng ngày %{date},%{author} đăng ngày % {date},"A space got inside, or one is missing"
+template-1,template,Total: ${total},${total},Tổng cộng: ${total},Tổng cộng: {total} $,A bracket or a sign was lost or changed
+template-2,template,"${user}, your order has shipped.",${user},"${user}, đơn hàng của bạn đã được gửi đi.","$ {user}, đơn hàng của bạn đã được gửi đi.","A space got inside, or one is missing"
+template-3,template,"Dear <%= customer.name %>,",<%= customer.name %>,"Kính gửi <%= customer.name %>,","Kính gửi <%= khách hàng.tên %>,",The name inside was translated
+template-4,template,{% if paid %}Paid{% else %}Unpaid{% endif %},{% if paid %}  {% else %}  {% endif %},{% if paid %}Đã thanh toán{% else %}Chưa thanh toán{% endif %},{% nếu paid %}Đã thanh toán{% khác %}Chưa thanh toán{% hết %},A keyword of the format was translated
+template-5,template,Hello {{ user.first_name|title }},{{ user.first_name|title }},Xin chào {{ user.first_name|title }},Xin chào {{ user.first_name|tiêu đề }},A keyword of the format was translated
+template-6,template,"*|FNAME|*, your ticket is ready",*|FNAME|*,"*|FNAME|*, vé của bạn đã sẵn sàng","*|TÊN|*, vé của bạn đã sẵn sàng",The name inside was translated
+colon-1,colon,:count items in your cart,:count,Giỏ hàng có :count sản phẩm,Giỏ hàng có: count sản phẩm,"A space got inside, or one is missing"
+colon-2,colon,The :attribute field is required.,:attribute,Trường :attribute là bắt buộc.,Trường :thuộc tính là bắt buộc.,The name inside was translated
+colon-3,colon,"Good morning, :name",:name,"Chào buổi sáng, :name","Chào buổi sáng, name",A bracket or a sign was lost or changed
+colon-4,colon,Must be between :min and :max.,:min  :max,Phải từ :min đến :max.,Phải từ :min đến :min.,One mark stands in the place of another
+at-1,at,@count new comments,@count,@count bình luận mới,@số bình luận mới,The name inside was translated
+at-2,at,Posted in %category by @author,%category  @author,@author đăng trong %category,Đăng trong %category bởi tác giả,The mark is gone
+bracket-1,bracket,"Dear [NAME],",[NAME],"Kính gửi [NAME],","Kính gửi [TÊN],",The name inside was translated
+bracket-2,bracket,"[[first_name]], your trial has started.",[[first_name]],"[[first_name]], thời gian dùng thử của bạn đã bắt đầu.","[[tên]], thời gian dùng thử của bạn đã bắt đầu.",The name inside was translated
+bracket-3,bracket,[button]Open an account[/button],[button]  [/button],[button]Mở tài khoản[/button],[nút]Mở tài khoản[/nút],The name inside was translated
+bracket-4,bracket,"Photos: [gallery ids=""12,15""]","[gallery ids=""12,15""]","Ảnh: [gallery ids=""12,15""]","Ảnh: [gallery ids=“12,15”]",An address or attribute changed
+html-1,html,Read the <b>terms</b> first.,<b>  </b>,Hãy đọc <b>điều khoản</b> trước.,Hãy đọc <b>điều khoản trước.,The closing part is missing
+html-2,html,"You agree to our <a href=""/terms"">terms</a>.","<a href=""/terms"">  </a>","Bạn đồng ý với <a href=""/terms"">điều khoản</a> của chúng tôi.","Bạn đồng ý với <a href=""/dieu-khoan"">điều khoản</a> của chúng tôi.",An address or attribute changed
+html-3,html,Step 1<br>Open the box,<br>,Bước 1<br>Mở hộp,Bước 1 Mở hộp,The mark is gone
+html-4,html,<strong>Free</strong> delivery,<strong>  </strong>,Giao hàng <strong>miễn phí</strong>,<strong>Giao hàng</strong> miễn phí,The tags stand around the wrong words
+html-5,html,"<span class=""price"">{price}</span> a month","<span class=""price"">  {price}  </span>","<span class=""price"">{price}</span> mỗi tháng","<span class=""giá"">{price}</span> mỗi tháng",An address or attribute changed
+html-6,html,"<img src=""map.png"" alt=""Map of the city"">","<img src=""map.png""","<img src=""map.png"" alt=""Bản đồ thành phố"">","<img src=""bản đồ.png"" alt=""Bản đồ thành phố"">",An address or attribute changed
+html-7,html,"<a href=""mailto:help@example.com"">Write to us</a>","<a href=""mailto:help@example.com"">  </a>","<a href=""mailto:help@example.com"">Viết cho chúng tôi</a>","<a href=""mailto:help@example.com"">Viết cho chúng tôi",The closing part is missing
+html-8,html,<i>New</i>: dark mode,<i>  </i>,<i>Mới</i>: chế độ tối,< i >Mới< / i >: chế độ tối,"A space got inside, or one is missing"
+html-9,html,"<a href=""https://example.com/help"" target=""_blank"">Help</a>","<a href=""https://example.com/help"" target=""_blank"">  </a>","<a href=""https://example.com/help"" target=""_blank"">Trợ giúp</a>",<a href=“https://example.com/help” target=“_blank”>Trợ giúp</a>,An address or attribute changed
+tag-1,tag,Read our <0>privacy policy</0>.,<0>  </0>,Hãy đọc <0>chính sách quyền riêng tư</0> của chúng tôi.,Hãy đọc <0>chính sách quyền riêng tư<0> của chúng tôi.,The closing part is missing
+tag-2,tag,<0>Sign in</0> or <1>create an account</1>,<0>  </0>  <1>  </1>,<0>Đăng nhập</0> hoặc <1>tạo tài khoản</1>,<0>Đăng nhập</0> hoặc <0>tạo tài khoản</0>,One mark stands in the place of another
+tag-3,tag,Need help? <link>Chat with us</link>,<link>  </link>,Bạn cần trợ giúp? <link>Trò chuyện với chúng tôi</link>,Bạn cần trợ giúp? <liên kết>Trò chuyện với chúng tôi</liên kết>,The name inside was translated
+tag-4,tag,Press <1/> to save,<1/>,Nhấn <1/> để lưu,Nhấn để lưu,The mark is gone
+entity-1,entity,Terms &amp; conditions,&amp;,Điều khoản &amp; điều kiện,Điều khoản & điều kiện,The escape was undone
+entity-2,entity,Weight: 10&nbsp;kg,&nbsp;,Trọng lượng: 10&nbsp;kg,Trọng lượng: 10 kg,The mark is gone
+entity-3,entity,Enter a value &lt; 100,&lt;,Nhập giá trị &lt; 100,Nhập giá trị < 100,The escape was undone
+entity-4,entity,Copyright &copy; {year},&copy;  {year},Bản quyền &copy; {year},Bản quyền &sao chép; {year},A keyword of the format was translated
+markdown-1,markdown,**Important:** back up your files.,**  **,**Quan trọng:** hãy sao lưu tệp của bạn.,**Quan trọng: hãy sao lưu tệp của bạn.,The closing part is missing
+markdown-2,markdown,See the [guide](https://example.com/guide).,](https://example.com/guide),Xem [hướng dẫn](https://example.com/guide).,Xem [hướng dẫn] (https://example.com/guide).,"A space got inside, or one is missing"
+markdown-3,markdown,Run `npm install` first.,`npm install`,"Trước tiên, hãy chạy `npm install`.","Trước tiên, hãy chạy `npm cài đặt`.",The name inside was translated
+markdown-4,markdown,![Blue chair](chair-blue.jpg),](chair-blue.jpg),![Ghế xanh dương](chair-blue.jpg),![Ghế xanh dương](ghe-xanh.jpg),An address or attribute changed
+markdown-5,markdown,# Getting started,# ,# Bắt đầu,#Bắt đầu,"A space got inside, or one is missing"
+icu-1,icu,"{count, plural, one {# file} other {# files}}","{count, plural,  other {","{count, plural, other {# tệp}}","{count, số nhiều, other {# tệp}}",A keyword of the format was translated
+icu-2,icu,"{count, plural, one {# day left} other {# days left}}","{count, plural,  other {  #","{count, plural, other {Còn # ngày}}","{count, plural, khác {Còn # ngày}}",A keyword of the format was translated
+icu-3,icu,"{n, plural, =0 {No guests} one {# guest} other {# guests}}","{n, plural,  =0 {  other {  #","{n, plural, =0 {Chưa có khách} other {# khách}}","{n, plural, =0 {Chưa có khách} other {khách}}",The mark is gone
+icu-4,icu,"{gender, select, female {She replied} male {He replied} other {They replied}}","{gender, select,  female {   male {  other {","{gender, select, female {Cô ấy đã trả lời} male {Anh ấy đã trả lời} other {Họ đã trả lời}}","{gender, select, nữ {Cô ấy đã trả lời} nam {Anh ấy đã trả lời} other {Họ đã trả lời}}",A keyword of the format was translated
+icu-5,icu,"Total: {total, number, ::currency/USD}","{total, number, ::currency/USD}","Tổng cộng: {total, number, ::currency/USD}","Tổng cộng: {total, number, ::tiền tệ/USD}",A keyword of the format was translated
+icu-6,icu,"Due: {due, date, medium}","{due, date, medium}","Hạn chót: {due, date, medium}","Hạn chót: {due, ngày, medium}",A keyword of the format was translated
+icu-7,icu,"{count, plural, one {# new reply} other {# new replies}} from {name}","{count, plural,  other {  }}  {name}","{count, plural, other {# trả lời mới}} từ {name}","{count, plural, other {# trả lời mới} từ {name}",The closing part is missing
+escape-1,escape,Thank you!\nSee you soon.,\n,Cảm ơn bạn!\nHẹn gặp lại.,Cảm ơn bạn!\ nHẹn gặp lại.,"A space got inside, or one is missing"
+escape-2,escape,Line 1: name\nLine 2: address,\n,Dòng 1: tên\nDòng 2: địa chỉ,Dòng 1: tên. Dòng 2: địa chỉ,The mark is gone
+escape-3,escape,Name\tPrice,\t,Tên\tGiá,Tên Giá,The mark is gone
+escape-4,escape,"Open \""Settings\""","\""  \""","Mở \""Cài đặt\""","Mở ""Cài đặt""",The escape was undone
+literal-1,literal,Get help at https://example.com/support,https://example.com/support,Nhận trợ giúp tại https://example.com/support,Nhận trợ giúp tại https://example.com/ho-tro,The name inside was translated
+literal-2,literal,Write to billing@example.com,billing@example.com,Gửi thư đến billing@example.com,Gửi thư đến thanhtoan@example.com,The name inside was translated
+literal-3,literal,Edit config.yaml and restart.,config.yaml,Sửa config.yaml rồi khởi động lại.,Sửa cấu hình.yaml rồi khởi động lại.,The name inside was translated
+literal-4,literal,Use --force to overwrite,--force,Dùng --force để ghi đè,Dùng –force để ghi đè,"A letter, a digit or the case changed"
+literal-5,literal,Press Ctrl+S to save,Ctrl+S,Nhấn Ctrl+S để lưu,Nhấn Ctrl+L để lưu,"A letter, a digit or the case changed"
+literal-6,literal,Set MAX_SIZE to 10,MAX_SIZE,Đặt MAX_SIZE thành 10,Đặt KICH_THUOC_TOI_DA thành 10,The name inside was translated
+literal-7,literal,Scan the code or enter ABCD-1234,ABCD-1234,Quét mã hoặc nhập ABCD-1234,Quét mã hoặc nhập ABCD 1234,"A letter, a digit or the case changed"

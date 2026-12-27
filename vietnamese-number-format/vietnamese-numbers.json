@@ -1,0 +1,412 @@
+{
+ "measured": "2026-12-27",
+ "unit": "amounts in the English line, by how the Vietnamese line of the same pair writes them; distinct pairs, once per corpus in `corpora`, once over all corpora in `total`",
+ "corpora": {
+  "ALT": {
+   "pairs": 18084,
+   "decimals": {
+    "found": 350,
+    "comma": 297,
+    "point": 47,
+    "other": 6,
+    "pointAndThreeDigits": 1,
+    "kinds": {
+     "scale": {
+      "found": 133,
+      "comma": 116,
+      "point": 14,
+      "other": 3
+     },
+     "percent": {
+      "found": 111,
+      "comma": 94,
+      "point": 17,
+      "other": 0
+     },
+     "money": {
+      "found": 28,
+      "comma": 21,
+      "point": 4,
+      "other": 3
+     },
+     "measure": {
+      "found": 78,
+      "comma": 66,
+      "point": 12,
+      "other": 0
+     }
+    }
+   },
+   "thousands": {
+    "found": 601,
+    "dot": 476,
+    "comma": 116,
+    "noMark": 7,
+    "space": 0,
+    "word": 0,
+    "other": 2
+   },
+   "percent": {
+    "found": 358,
+    "closed": 355,
+    "spaced": 3
+   },
+   "dollars": {
+    "found": 206,
+    "dongla": 103,
+    "usd": 38,
+    "signBefore": 59,
+    "signAfter": 5,
+    "other": 1
+   }
+  },
+  "ELRC-wikipedia_health": {
+   "pairs": 4272,
+   "decimals": {
+    "found": 79,
+    "comma": 58,
+    "point": 11,
+    "other": 10,
+    "pointAndThreeDigits": 0,
+    "kinds": {
+     "scale": {
+      "found": 43,
+      "comma": 36,
+      "point": 4,
+      "other": 3
+     },
+     "percent": {
+      "found": 29,
+      "comma": 17,
+      "point": 6,
+      "other": 6
+     },
+     "money": {
+      "found": 2,
+      "comma": 2,
+      "point": 0,
+      "other": 0
+     },
+     "measure": {
+      "found": 5,
+      "comma": 3,
+      "point": 1,
+      "other": 1
+     }
+    }
+   },
+   "thousands": {
+    "found": 120,
+    "dot": 88,
+    "comma": 5,
+    "noMark": 8,
+    "space": 0,
+    "word": 0,
+    "other": 19
+   },
+   "percent": {
+    "found": 140,
+    "closed": 140,
+    "spaced": 0
+   },
+   "dollars": {
+    "found": 29,
+    "dongla": 15,
+    "usd": 10,
+    "signBefore": 2,
+    "signAfter": 1,
+    "other": 1
+   }
+  },
+  "ELRC_2922": {
+   "pairs": 4272,
+   "decimals": {
+    "found": 79,
+    "comma": 58,
+    "point": 11,
+    "other": 10,
+    "pointAndThreeDigits": 0,
+    "kinds": {
+     "scale": {
+      "found": 43,
+      "comma": 36,
+      "point": 4,
+      "other": 3
+     },
+     "percent": {
+      "found": 29,
+      "comma": 17,
+      "point": 6,
+      "other": 6
+     },
+     "money": {
+      "found": 2,
+      "comma": 2,
+      "point": 0,
+      "other": 0
+     },
+     "measure": {
+      "found": 5,
+      "comma": 3,
+      "point": 1,
+      "other": 1
+     }
+    }
+   },
+   "thousands": {
+    "found": 120,
+    "dot": 88,
+    "comma": 5,
+    "noMark": 8,
+    "space": 0,
+    "word": 0,
+    "other": 19
+   },
+   "percent": {
+    "found": 140,
+    "closed": 140,
+    "spaced": 0
+   },
+   "dollars": {
+    "found": 29,
+    "dongla": 15,
+    "usd": 10,
+    "signBefore": 2,
+    "signAfter": 1,
+    "other": 1
+   }
+  },
+  "TED2020": {
+   "pairs": 318934,
+   "decimals": {
+    "found": 726,
+    "comma": 224,
+    "point": 470,
+    "other": 32,
+    "pointAndThreeDigits": 5,
+    "kinds": {
+     "scale": {
+      "found": 442,
+      "comma": 157,
+      "point": 274,
+      "other": 11
+     },
+     "percent": {
+      "found": 149,
+      "comma": 39,
+      "point": 101,
+      "other": 9
+     },
+     "money": {
+      "found": 18,
+      "comma": 5,
+      "point": 11,
+      "other": 2
+     },
+     "measure": {
+      "found": 117,
+      "comma": 23,
+      "point": 84,
+      "other": 10
+     }
+    }
+   },
+   "thousands": {
+    "found": 3463,
+    "dot": 927,
+    "comma": 1146,
+    "noMark": 906,
+    "space": 184,
+    "word": 114,
+    "other": 186
+   },
+   "percent": {
+    "found": 3498,
+    "closed": 3415,
+    "spaced": 83
+   },
+   "dollars": {
+    "found": 239,
+    "dongla": 142,
+    "usd": 4,
+    "signBefore": 48,
+    "signAfter": 25,
+    "other": 20
+   }
+  },
+  "Tatoeba": {
+   "pairs": 9845,
+   "decimals": {
+    "found": 2,
+    "comma": 1,
+    "point": 1,
+    "other": 0,
+    "pointAndThreeDigits": 0,
+    "kinds": {
+     "scale": {
+      "found": 0,
+      "comma": 0,
+      "point": 0,
+      "other": 0
+     },
+     "percent": {
+      "found": 1,
+      "comma": 1,
+      "point": 0,
+      "other": 0
+     },
+     "money": {
+      "found": 0,
+      "comma": 0,
+      "point": 0,
+      "other": 0
+     },
+     "measure": {
+      "found": 1,
+      "comma": 0,
+      "point": 1,
+      "other": 0
+     }
+    }
+   },
+   "thousands": {
+    "found": 12,
+    "dot": 4,
+    "comma": 4,
+    "noMark": 4,
+    "space": 0,
+    "word": 0,
+    "other": 0
+   },
+   "percent": {
+    "found": 8,
+    "closed": 8,
+    "spaced": 0
+   },
+   "dollars": {
+    "found": 3,
+    "dongla": 3,
+    "usd": 0,
+    "signBefore": 0,
+    "signAfter": 0,
+    "other": 0
+   }
+  },
+  "wikimedia": {
+   "pairs": 696949,
+   "decimals": {
+    "found": 19164,
+    "comma": 9898,
+    "point": 7017,
+    "other": 2249,
+    "pointAndThreeDigits": 545,
+    "kinds": {
+     "scale": {
+      "found": 3312,
+      "comma": 2363,
+      "point": 600,
+      "other": 349
+     },
+     "percent": {
+      "found": 8620,
+      "comma": 3170,
+      "point": 4455,
+      "other": 995
+     },
+     "money": {
+      "found": 393,
+      "comma": 187,
+      "point": 151,
+      "other": 55
+     },
+     "measure": {
+      "found": 6839,
+      "comma": 4178,
+      "point": 1811,
+      "other": 850
+     }
+    }
+   },
+   "thousands": {
+    "found": 28615,
+    "dot": 15083,
+    "comma": 10095,
+    "noMark": 250,
+    "space": 41,
+    "word": 45,
+    "other": 3101
+   },
+   "percent": {
+    "found": 20372,
+    "closed": 20278,
+    "spaced": 94
+   },
+   "dollars": {
+    "found": 2542,
+    "dongla": 1302,
+    "usd": 508,
+    "signBefore": 445,
+    "signAfter": 13,
+    "other": 274
+   }
+  }
+ },
+ "total": {
+  "pairs": 1047892,
+  "decimals": {
+   "found": 20323,
+   "comma": 10480,
+   "point": 7546,
+   "other": 2297,
+   "pointAndThreeDigits": 551,
+   "kinds": {
+    "scale": {
+     "found": 3930,
+     "comma": 2672,
+     "point": 892,
+     "other": 366
+    },
+    "percent": {
+     "found": 8912,
+     "comma": 3323,
+     "point": 4579,
+     "other": 1010
+    },
+    "money": {
+     "found": 441,
+     "comma": 215,
+     "point": 166,
+     "other": 60
+    },
+    "measure": {
+     "found": 7040,
+     "comma": 4270,
+     "point": 1909,
+     "other": 861
+    }
+   }
+  },
+  "thousands": {
+   "found": 32812,
+   "dot": 16578,
+   "comma": 11366,
+   "noMark": 1175,
+   "space": 225,
+   "word": 159,
+   "other": 3309
+  },
+  "percent": {
+   "found": 24380,
+   "closed": 24200,
+   "spaced": 180
+  },
+  "dollars": {
+   "found": 3019,
+   "dongla": 1565,
+   "usd": 560,
+   "signBefore": 554,
+   "signAfter": 44,
+   "other": 296
+  }
+ }
+}

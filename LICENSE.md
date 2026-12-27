@@ -2,17 +2,16 @@
 
 ## Data
 
-The files `scale-word-pairs/scale-word-pairs.csv`, `scale-word-pairs/scale-word-pairs.json` and
-`vietnamese-dates/vietnamese-dates.json` are © 2026 FAS Localize and licensed under the
+The data files of this repository (`.csv` and `.json`) are © 2026 FAS Localize and licensed under the
 Creative Commons Attribution 4.0 International licence (CC BY 4.0):
 https://creativecommons.org/licenses/by/4.0/
 
 Attribution: name FAS Localize and link the page of the set
-(https://faslocalize.com/data/scale-word-pairs or https://faslocalize.com/data/vietnamese-date-leading-zero).
+(the table in README.md has the address of each).
 
 ## Code
 
-`vietnamese-dates/count-vi-dates.mjs` is under the MIT licence:
+The scripts (`.mjs`) are under the MIT licence:
 
 Copyright (c) 2026 FAS Localize
 

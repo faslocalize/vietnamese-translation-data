@@ -1,0 +1,1341 @@
+{
+ "name": "FAS placeholder test set",
+ "version": "2026-12-27",
+ "licence": "CC BY 4.0",
+ "page": "https://faslocalize.com/data/placeholder-test-set",
+ "note": "source: the English string. keep: the pieces that must come back exactly, as often as they stand in the source (inOrder: also in this order; atLeast: at least once, because a Vietnamese plural message may leave a form out: the library then takes other). right: a Vietnamese translation that keeps them. wrong: one that breaks a mark. fault: what is wrong in it.",
+ "kinds": [
+  {
+   "id": "braces",
+   "name": "Name in braces",
+   "sample": "{name}",
+   "where": "ICU messages, Flutter, Python, C#"
+  },
+  {
+   "id": "double",
+   "name": "Name in double braces",
+   "sample": "{{count}}",
+   "where": "i18next, Vue, Angular, e-mail templates"
+  },
+  {
+   "id": "index",
+   "name": "Number in braces",
+   "sample": "{0}",
+   "where": "Java, .NET"
+  },
+  {
+   "id": "printf",
+   "name": "Percent sign and letter",
+   "sample": "%s, %d",
+   "where": "Android, PHP, Go, C, gettext files"
+  },
+  {
+   "id": "percent",
+   "name": "Percent sign written twice",
+   "sample": "%%",
+   "where": "the same formats, for a real percent sign"
+  },
+  {
+   "id": "numbered",
+   "name": "Numbered percent mark",
+   "sample": "%1$s",
+   "where": "Android, PHP, Java"
+  },
+  {
+   "id": "apple",
+   "name": "Percent sign and @",
+   "sample": "%@",
+   "where": "iOS and macOS"
+  },
+  {
+   "id": "python",
+   "name": "Python formats",
+   "sample": "%(name)s",
+   "where": "Python, Django, gettext files"
+  },
+  {
+   "id": "ruby",
+   "name": "Percent sign and braces",
+   "sample": "%{count}",
+   "where": "Ruby on Rails"
+  },
+  {
+   "id": "template",
+   "name": "Template code",
+   "sample": "${total}, <%= name %>",
+   "where": "JavaScript, server templates, newsletters"
+  },
+  {
+   "id": "colon",
+   "name": "Colon and name",
+   "sample": ":count",
+   "where": "Laravel"
+  },
+  {
+   "id": "at",
+   "name": "@ and name",
+   "sample": "@count",
+   "where": "Drupal"
+  },
+  {
+   "id": "bracket",
+   "name": "Square brackets",
+   "sample": "[[first_name]]",
+   "where": "mail merges, shortcodes of content systems"
+  },
+  {
+   "id": "html",
+   "name": "HTML tags",
+   "sample": "<a href=\"…\">",
+   "where": "web pages, e-mails, rich labels"
+  },
+  {
+   "id": "tag",
+   "name": "Numbered or named tags",
+   "sample": "<0>…</0>",
+   "where": "React components inside a sentence"
+  },
+  {
+   "id": "entity",
+   "name": "HTML entities",
+   "sample": "&amp;, &nbsp;",
+   "where": "web pages, XML files"
+  },
+  {
+   "id": "markdown",
+   "name": "Markdown",
+   "sample": "**bold**, [text](link)",
+   "where": "help pages, chat, documentation"
+  },
+  {
+   "id": "icu",
+   "name": "Plural and choice",
+   "sample": "{n, plural, …}",
+   "where": "ICU messages"
+  },
+  {
+   "id": "escape",
+   "name": "Escaped characters",
+   "sample": "\\n, \\t, \\\"",
+   "where": "JSON, PO and strings files"
+  },
+  {
+   "id": "literal",
+   "name": "Addresses, commands, names of files",
+   "sample": "--force, config.yaml",
+   "where": "any text"
+  }
+ ],
+ "faults": [
+  {
+   "id": "translated",
+   "name": "The name inside was translated"
+  },
+  {
+   "id": "lost",
+   "name": "The mark is gone"
+  },
+  {
+   "id": "sign",
+   "name": "A bracket or a sign was lost or changed"
+  },
+  {
+   "id": "spaced",
+   "name": "A space got inside, or one is missing"
+  },
+  {
+   "id": "altered",
+   "name": "A letter, a digit or the case changed"
+  },
+  {
+   "id": "keyword",
+   "name": "A keyword of the format was translated"
+  },
+  {
+   "id": "unclosed",
+   "name": "The closing part is missing"
+  },
+  {
+   "id": "attribute",
+   "name": "An address or attribute changed"
+  },
+  {
+   "id": "escape",
+   "name": "The escape was undone"
+  },
+  {
+   "id": "doubled",
+   "name": "One mark stands in the place of another"
+  },
+  {
+   "id": "swapped",
+   "name": "Two marks changed places"
+  },
+  {
+   "id": "moved",
+   "name": "The tags stand around the wrong words"
+  }
+ ],
+ "rows": [
+  {
+   "id": "braces-1",
+   "kind": "braces",
+   "source": "Welcome back, {name}!",
+   "keep": [
+    "{name}"
+   ],
+   "right": "Chào mừng {name} trở lại!",
+   "wrong": "Chào mừng {tên} trở lại!",
+   "fault": "translated"
+  },
+  {
+   "id": "braces-2",
+   "kind": "braces",
+   "source": "{user} shared a folder with you.",
+   "keep": [
+    "{user}"
+   ],
+   "right": "{user} đã chia sẻ một thư mục với bạn.",
+   "wrong": "Người dùng đã chia sẻ một thư mục với bạn.",
+   "fault": "lost"
+  },
+  {
+   "id": "braces-3",
+   "kind": "braces",
+   "source": "Your order {orderId} arrives on {date}.",
+   "keep": [
+    "{orderId}",
+    "{date}"
+   ],
+   "right": "Đơn hàng {orderId} của bạn sẽ đến vào ngày {date}.",
+   "wrong": "Đơn hàng {orderID} của bạn sẽ đến vào ngày {date}.",
+   "fault": "altered"
+  },
+  {
+   "id": "braces-4",
+   "kind": "braces",
+   "source": "Pay {total} before {deadline}.",
+   "keep": [
+    "{total}",
+    "{deadline}"
+   ],
+   "right": "Hãy thanh toán {total} trước {deadline}.",
+   "wrong": "Hãy thanh toán trước {deadline}.",
+   "fault": "lost"
+  },
+  {
+   "id": "braces-5",
+   "kind": "braces",
+   "source": "{author}'s photos",
+   "keep": [
+    "{author}"
+   ],
+   "right": "Ảnh của {author}",
+   "wrong": "Ảnh của (author)",
+   "fault": "sign"
+  },
+  {
+   "id": "braces-6",
+   "kind": "braces",
+   "source": "{count} of {total} files copied",
+   "keep": [
+    "{count}",
+    "{total}"
+   ],
+   "right": "Đã sao chép {count}/{total} tệp",
+   "wrong": "Đã sao chép {total}/{count} tệp",
+   "fault": "swapped"
+  },
+  {
+   "id": "braces-7",
+   "kind": "braces",
+   "source": "Invite {guest} to {event}",
+   "keep": [
+    "{guest}",
+    "{event}"
+   ],
+   "right": "Mời {guest} tham gia {event}",
+   "wrong": "Mời {guest} tham gia {guest}",
+   "fault": "doubled"
+  },
+  {
+   "id": "braces-8",
+   "kind": "braces",
+   "source": "{price} per {unit}",
+   "keep": [
+    "{price}",
+    "{unit}"
+   ],
+   "right": "{price} mỗi {unit}",
+   "wrong": "{price} mỗi {đơn vị}",
+   "fault": "translated"
+  },
+  {
+   "id": "double-1",
+   "kind": "double",
+   "source": "You have {{count}} new messages.",
+   "keep": [
+    "{{count}}"
+   ],
+   "right": "Bạn có {{count}} tin nhắn mới.",
+   "wrong": "Bạn có {count} tin nhắn mới.",
+   "fault": "sign"
+  },
+  {
+   "id": "double-2",
+   "kind": "double",
+   "source": "Signed in as {{email}}",
+   "keep": [
+    "{{email}}"
+   ],
+   "right": "Đã đăng nhập bằng {{email}}",
+   "wrong": "Đã đăng nhập bằng {{thư điện tử}}",
+   "fault": "translated"
+  },
+  {
+   "id": "double-3",
+   "kind": "double",
+   "source": "{{sender}} mentioned you in {{channel}}",
+   "keep": [
+    "{{sender}}",
+    "{{channel}}"
+   ],
+   "right": "{{sender}} đã nhắc đến bạn trong {{channel}}",
+   "wrong": "{{sender}} đã nhắc đến bạn trong { {channel} }",
+   "fault": "spaced"
+  },
+  {
+   "id": "double-4",
+   "kind": "double",
+   "source": "Trial ends in {{days}} days",
+   "keep": [
+    "{{days}}"
+   ],
+   "right": "Thời gian dùng thử còn {{days}} ngày",
+   "wrong": "Thời gian dùng thử còn {{ngày}} ngày",
+   "fault": "translated"
+  },
+  {
+   "id": "double-5",
+   "kind": "double",
+   "source": "Hi {{firstName}}, your code is {{code}}.",
+   "keep": [
+    "{{firstName}}",
+    "{{code}}"
+   ],
+   "right": "Chào {{firstName}}, mã của bạn là {{code}}.",
+   "wrong": "Chào {{firstname}}, mã của bạn là {{code}}.",
+   "fault": "altered"
+  },
+  {
+   "id": "double-6",
+   "kind": "double",
+   "source": "You save {{amount}}",
+   "keep": [
+    "{{amount}}"
+   ],
+   "right": "Bạn tiết kiệm được {{amount}}",
+   "wrong": "Bạn tiết kiệm được {{amount}",
+   "fault": "sign"
+  },
+  {
+   "id": "index-1",
+   "kind": "index",
+   "source": "Page {0} of {1}",
+   "keep": [
+    "{0}",
+    "{1}"
+   ],
+   "right": "Trang {0}/{1}",
+   "wrong": "Trang 0/{1}",
+   "fault": "sign"
+  },
+  {
+   "id": "index-2",
+   "kind": "index",
+   "source": "{0} invited {1} to the team.",
+   "keep": [
+    "{0}",
+    "{1}"
+   ],
+   "right": "{0} đã mời {1} vào nhóm.",
+   "wrong": "{0} đã mời {2} vào nhóm.",
+   "fault": "altered"
+  },
+  {
+   "id": "index-3",
+   "kind": "index",
+   "source": "Deleted {0} files and freed {1}.",
+   "keep": [
+    "{0}",
+    "{1}"
+   ],
+   "right": "Đã xóa {0} tệp và giải phóng {1}.",
+   "wrong": "Đã xóa {0} tệp và giải phóng dung lượng.",
+   "fault": "lost"
+  },
+  {
+   "id": "index-4",
+   "kind": "index",
+   "source": "Last sign-in: {0,date,long}",
+   "keep": [
+    "{0,date,long}"
+   ],
+   "right": "Lần đăng nhập gần nhất: {0,date,long}",
+   "wrong": "Lần đăng nhập gần nhất: {0,ngày,dài}",
+   "fault": "keyword"
+  },
+  {
+   "id": "index-5",
+   "kind": "index",
+   "source": "Total: {0:N2}",
+   "keep": [
+    "{0:N2}"
+   ],
+   "right": "Tổng cộng: {0:N2}",
+   "wrong": "Tổng cộng: {0: N2}",
+   "fault": "spaced"
+  },
+  {
+   "id": "printf-1",
+   "kind": "printf",
+   "source": "%d files selected",
+   "keep": [
+    "%d"
+   ],
+   "right": "Đã chọn %d tệp",
+   "wrong": "Đã chọn tệp",
+   "fault": "lost"
+  },
+  {
+   "id": "printf-2",
+   "kind": "printf",
+   "source": "Hello %s",
+   "keep": [
+    "%s"
+   ],
+   "right": "Xin chào %s",
+   "wrong": "Xin chào % s",
+   "fault": "spaced"
+  },
+  {
+   "id": "printf-3",
+   "kind": "printf",
+   "source": "Copied %s to %s",
+   "keep": [
+    "%s",
+    "%s"
+   ],
+   "right": "Đã sao chép %s vào %s",
+   "wrong": "Đã sao chép %s",
+   "fault": "lost"
+  },
+  {
+   "id": "printf-4",
+   "kind": "printf",
+   "source": "%s sent you %d photos",
+   "keep": [
+    "%s",
+    "%d"
+   ],
+   "inOrder": true,
+   "right": "%s đã gửi cho bạn %d ảnh",
+   "wrong": "Bạn nhận được %d ảnh từ %s",
+   "fault": "swapped"
+  },
+  {
+   "id": "printf-5",
+   "kind": "printf",
+   "source": "%.1f GB free",
+   "keep": [
+    "%.1f"
+   ],
+   "right": "Còn trống %.1f GB",
+   "wrong": "Còn trống %,1f GB",
+   "fault": "altered"
+  },
+  {
+   "id": "printf-6",
+   "kind": "printf",
+   "source": "Version %s is out",
+   "keep": [
+    "%s"
+   ],
+   "right": "Đã có phiên bản %s",
+   "wrong": "Đã có phiên bản s%",
+   "fault": "sign"
+  },
+  {
+   "id": "percent-1",
+   "kind": "percent",
+   "source": "%d%% complete",
+   "keep": [
+    "%d",
+    "%%"
+   ],
+   "right": "Đã hoàn thành %d%%",
+   "wrong": "Đã hoàn thành %d%",
+   "fault": "escape"
+  },
+  {
+   "id": "percent-2",
+   "kind": "percent",
+   "source": "Save 20%% until %s",
+   "keep": [
+    "%%",
+    "%s"
+   ],
+   "right": "Giảm 20%% đến hết %s",
+   "wrong": "Giảm 20% đến hết %s",
+   "fault": "escape"
+  },
+  {
+   "id": "percent-3",
+   "kind": "percent",
+   "source": "Battery at %d%%",
+   "keep": [
+    "%d",
+    "%%"
+   ],
+   "right": "Pin còn %d%%",
+   "wrong": "Pin còn %%",
+   "fault": "lost"
+  },
+  {
+   "id": "numbered-1",
+   "kind": "numbered",
+   "source": "%1$s moved %2$s to the trash",
+   "keep": [
+    "%1$s",
+    "%2$s"
+   ],
+   "right": "%1$s đã chuyển %2$s vào thùng rác",
+   "wrong": "%1$s đã chuyển %2s vào thùng rác",
+   "fault": "sign"
+  },
+  {
+   "id": "numbered-2",
+   "kind": "numbered",
+   "source": "%1$s's %2$s",
+   "keep": [
+    "%1$s",
+    "%2$s"
+   ],
+   "right": "%2$s của %1$s",
+   "wrong": "%1$s của %2$s",
+   "fault": "swapped"
+  },
+  {
+   "id": "numbered-3",
+   "kind": "numbered",
+   "source": "%1$d of %2$d steps done",
+   "keep": [
+    "%1$d",
+    "%2$d"
+   ],
+   "right": "Đã xong %1$d/%2$d bước",
+   "wrong": "Đã xong %1$d/%1$d bước",
+   "fault": "doubled"
+  },
+  {
+   "id": "numbered-4",
+   "kind": "numbered",
+   "source": "Reply to %1$s",
+   "keep": [
+    "%1$s"
+   ],
+   "right": "Trả lời %1$s",
+   "wrong": "Trả lời %1 $s",
+   "fault": "spaced"
+  },
+  {
+   "id": "numbered-5",
+   "kind": "numbered",
+   "source": "Uploaded %1$d photos to %2$s",
+   "keep": [
+    "%1$d",
+    "%2$s"
+   ],
+   "right": "Đã tải %1$d ảnh lên %2$s",
+   "wrong": "Đã tải %2$d ảnh lên %1$s",
+   "fault": "swapped"
+  },
+  {
+   "id": "apple-1",
+   "kind": "apple",
+   "source": "%@ wants to connect",
+   "keep": [
+    "%@"
+   ],
+   "right": "%@ muốn kết nối",
+   "wrong": "@% muốn kết nối",
+   "fault": "sign"
+  },
+  {
+   "id": "apple-2",
+   "kind": "apple",
+   "source": "%1$@ and %2$@ are typing",
+   "keep": [
+    "%1$@",
+    "%2$@"
+   ],
+   "right": "%1$@ và %2$@ đang nhập",
+   "wrong": "%1$@ và %2$ đang nhập",
+   "fault": "sign"
+  },
+  {
+   "id": "apple-3",
+   "kind": "apple",
+   "source": "%ld items",
+   "keep": [
+    "%ld"
+   ],
+   "right": "%ld mục",
+   "wrong": "%1d mục",
+   "fault": "altered"
+  },
+  {
+   "id": "apple-4",
+   "kind": "apple",
+   "source": "Delete “%@”?",
+   "keep": [
+    "%@"
+   ],
+   "right": "Xóa “%@”?",
+   "wrong": "Xóa mục này?",
+   "fault": "lost"
+  },
+  {
+   "id": "python-1",
+   "kind": "python",
+   "source": "%(count)d results",
+   "keep": [
+    "%(count)d"
+   ],
+   "right": "%(count)d kết quả",
+   "wrong": "%(số lượng)d kết quả",
+   "fault": "translated"
+  },
+  {
+   "id": "python-2",
+   "kind": "python",
+   "source": "Hello %(name)s,",
+   "keep": [
+    "%(name)s"
+   ],
+   "right": "Xin chào %(name)s,",
+   "wrong": "Xin chào %(name),",
+   "fault": "sign"
+  },
+  {
+   "id": "python-3",
+   "kind": "python",
+   "source": "Balance: {amount:.2f} USD",
+   "keep": [
+    "{amount:.2f}"
+   ],
+   "right": "Số dư: {amount:.2f} USD",
+   "wrong": "Số dư: {amount:,2f} USD",
+   "fault": "altered"
+  },
+  {
+   "id": "python-4",
+   "kind": "python",
+   "source": "Due on {due:%d/%m/%Y}",
+   "keep": [
+    "{due:%d/%m/%Y}"
+   ],
+   "right": "Đến hạn ngày {due:%d/%m/%Y}",
+   "wrong": "Đến hạn ngày {due:%n/%t/%N}",
+   "fault": "keyword"
+  },
+  {
+   "id": "ruby-1",
+   "kind": "ruby",
+   "source": "%{count} comments",
+   "keep": [
+    "%{count}"
+   ],
+   "right": "%{count} bình luận",
+   "wrong": "{count} bình luận",
+   "fault": "sign"
+  },
+  {
+   "id": "ruby-2",
+   "kind": "ruby",
+   "source": "%{name} left the group",
+   "keep": [
+    "%{name}"
+   ],
+   "right": "%{name} đã rời nhóm",
+   "wrong": "%{tên} đã rời nhóm",
+   "fault": "translated"
+  },
+  {
+   "id": "ruby-3",
+   "kind": "ruby",
+   "source": "Posted by %{author} on %{date}",
+   "keep": [
+    "%{author}",
+    "%{date}"
+   ],
+   "right": "%{author} đăng ngày %{date}",
+   "wrong": "%{author} đăng ngày % {date}",
+   "fault": "spaced"
+  },
+  {
+   "id": "template-1",
+   "kind": "template",
+   "source": "Total: ${total}",
+   "keep": [
+    "${total}"
+   ],
+   "right": "Tổng cộng: ${total}",
+   "wrong": "Tổng cộng: {total} $",
+   "fault": "sign"
+  },
+  {
+   "id": "template-2",
+   "kind": "template",
+   "source": "${user}, your order has shipped.",
+   "keep": [
+    "${user}"
+   ],
+   "right": "${user}, đơn hàng của bạn đã được gửi đi.",
+   "wrong": "$ {user}, đơn hàng của bạn đã được gửi đi.",
+   "fault": "spaced"
+  },
+  {
+   "id": "template-3",
+   "kind": "template",
+   "source": "Dear <%= customer.name %>,",
+   "keep": [
+    "<%= customer.name %>"
+   ],
+   "right": "Kính gửi <%= customer.name %>,",
+   "wrong": "Kính gửi <%= khách hàng.tên %>,",
+   "fault": "translated"
+  },
+  {
+   "id": "template-4",
+   "kind": "template",
+   "source": "{% if paid %}Paid{% else %}Unpaid{% endif %}",
+   "keep": [
+    "{% if paid %}",
+    "{% else %}",
+    "{% endif %}"
+   ],
+   "right": "{% if paid %}Đã thanh toán{% else %}Chưa thanh toán{% endif %}",
+   "wrong": "{% nếu paid %}Đã thanh toán{% khác %}Chưa thanh toán{% hết %}",
+   "fault": "keyword"
+  },
+  {
+   "id": "template-5",
+   "kind": "template",
+   "source": "Hello {{ user.first_name|title }}",
+   "keep": [
+    "{{ user.first_name|title }}"
+   ],
+   "right": "Xin chào {{ user.first_name|title }}",
+   "wrong": "Xin chào {{ user.first_name|tiêu đề }}",
+   "fault": "keyword"
+  },
+  {
+   "id": "template-6",
+   "kind": "template",
+   "source": "*|FNAME|*, your ticket is ready",
+   "keep": [
+    "*|FNAME|*"
+   ],
+   "right": "*|FNAME|*, vé của bạn đã sẵn sàng",
+   "wrong": "*|TÊN|*, vé của bạn đã sẵn sàng",
+   "fault": "translated"
+  },
+  {
+   "id": "colon-1",
+   "kind": "colon",
+   "source": ":count items in your cart",
+   "keep": [
+    ":count"
+   ],
+   "right": "Giỏ hàng có :count sản phẩm",
+   "wrong": "Giỏ hàng có: count sản phẩm",
+   "fault": "spaced"
+  },
+  {
+   "id": "colon-2",
+   "kind": "colon",
+   "source": "The :attribute field is required.",
+   "keep": [
+    ":attribute"
+   ],
+   "right": "Trường :attribute là bắt buộc.",
+   "wrong": "Trường :thuộc tính là bắt buộc.",
+   "fault": "translated"
+  },
+  {
+   "id": "colon-3",
+   "kind": "colon",
+   "source": "Good morning, :name",
+   "keep": [
+    ":name"
+   ],
+   "right": "Chào buổi sáng, :name",
+   "wrong": "Chào buổi sáng, name",
+   "fault": "sign"
+  },
+  {
+   "id": "colon-4",
+   "kind": "colon",
+   "source": "Must be between :min and :max.",
+   "keep": [
+    ":min",
+    ":max"
+   ],
+   "right": "Phải từ :min đến :max.",
+   "wrong": "Phải từ :min đến :min.",
+   "fault": "doubled"
+  },
+  {
+   "id": "at-1",
+   "kind": "at",
+   "source": "@count new comments",
+   "keep": [
+    "@count"
+   ],
+   "right": "@count bình luận mới",
+   "wrong": "@số bình luận mới",
+   "fault": "translated"
+  },
+  {
+   "id": "at-2",
+   "kind": "at",
+   "source": "Posted in %category by @author",
+   "keep": [
+    "%category",
+    "@author"
+   ],
+   "right": "@author đăng trong %category",
+   "wrong": "Đăng trong %category bởi tác giả",
+   "fault": "lost"
+  },
+  {
+   "id": "bracket-1",
+   "kind": "bracket",
+   "source": "Dear [NAME],",
+   "keep": [
+    "[NAME]"
+   ],
+   "right": "Kính gửi [NAME],",
+   "wrong": "Kính gửi [TÊN],",
+   "fault": "translated"
+  },
+  {
+   "id": "bracket-2",
+   "kind": "bracket",
+   "source": "[[first_name]], your trial has started.",
+   "keep": [
+    "[[first_name]]"
+   ],
+   "right": "[[first_name]], thời gian dùng thử của bạn đã bắt đầu.",
+   "wrong": "[[tên]], thời gian dùng thử của bạn đã bắt đầu.",
+   "fault": "translated"
+  },
+  {
+   "id": "bracket-3",
+   "kind": "bracket",
+   "source": "[button]Open an account[/button]",
+   "keep": [
+    "[button]",
+    "[/button]"
+   ],
+   "right": "[button]Mở tài khoản[/button]",
+   "wrong": "[nút]Mở tài khoản[/nút]",
+   "fault": "translated"
+  },
+  {
+   "id": "bracket-4",
+   "kind": "bracket",
+   "source": "Photos: [gallery ids=\"12,15\"]",
+   "keep": [
+    "[gallery ids=\"12,15\"]"
+   ],
+   "right": "Ảnh: [gallery ids=\"12,15\"]",
+   "wrong": "Ảnh: [gallery ids=“12,15”]",
+   "fault": "attribute"
+  },
+  {
+   "id": "html-1",
+   "kind": "html",
+   "source": "Read the <b>terms</b> first.",
+   "keep": [
+    "<b>",
+    "</b>"
+   ],
+   "right": "Hãy đọc <b>điều khoản</b> trước.",
+   "wrong": "Hãy đọc <b>điều khoản trước.",
+   "fault": "unclosed"
+  },
+  {
+   "id": "html-2",
+   "kind": "html",
+   "source": "You agree to our <a href=\"/terms\">terms</a>.",
+   "keep": [
+    "<a href=\"/terms\">",
+    "</a>"
+   ],
+   "right": "Bạn đồng ý với <a href=\"/terms\">điều khoản</a> của chúng tôi.",
+   "wrong": "Bạn đồng ý với <a href=\"/dieu-khoan\">điều khoản</a> của chúng tôi.",
+   "fault": "attribute"
+  },
+  {
+   "id": "html-3",
+   "kind": "html",
+   "source": "Step 1<br>Open the box",
+   "keep": [
+    "<br>"
+   ],
+   "right": "Bước 1<br>Mở hộp",
+   "wrong": "Bước 1 Mở hộp",
+   "fault": "lost"
+  },
+  {
+   "id": "html-4",
+   "kind": "html",
+   "source": "<strong>Free</strong> delivery",
+   "keep": [
+    "<strong>",
+    "</strong>"
+   ],
+   "right": "Giao hàng <strong>miễn phí</strong>",
+   "wrong": "<strong>Giao hàng</strong> miễn phí",
+   "fault": "moved"
+  },
+  {
+   "id": "html-5",
+   "kind": "html",
+   "source": "<span class=\"price\">{price}</span> a month",
+   "keep": [
+    "<span class=\"price\">",
+    "{price}",
+    "</span>"
+   ],
+   "right": "<span class=\"price\">{price}</span> mỗi tháng",
+   "wrong": "<span class=\"giá\">{price}</span> mỗi tháng",
+   "fault": "attribute"
+  },
+  {
+   "id": "html-6",
+   "kind": "html",
+   "source": "<img src=\"map.png\" alt=\"Map of the city\">",
+   "keep": [
+    "<img src=\"map.png\""
+   ],
+   "right": "<img src=\"map.png\" alt=\"Bản đồ thành phố\">",
+   "wrong": "<img src=\"bản đồ.png\" alt=\"Bản đồ thành phố\">",
+   "fault": "attribute"
+  },
+  {
+   "id": "html-7",
+   "kind": "html",
+   "source": "<a href=\"mailto:help@example.com\">Write to us</a>",
+   "keep": [
+    "<a href=\"mailto:help@example.com\">",
+    "</a>"
+   ],
+   "right": "<a href=\"mailto:help@example.com\">Viết cho chúng tôi</a>",
+   "wrong": "<a href=\"mailto:help@example.com\">Viết cho chúng tôi",
+   "fault": "unclosed"
+  },
+  {
+   "id": "html-8",
+   "kind": "html",
+   "source": "<i>New</i>: dark mode",
+   "keep": [
+    "<i>",
+    "</i>"
+   ],
+   "right": "<i>Mới</i>: chế độ tối",
+   "wrong": "< i >Mới< / i >: chế độ tối",
+   "fault": "spaced"
+  },
+  {
+   "id": "html-9",
+   "kind": "html",
+   "source": "<a href=\"https://example.com/help\" target=\"_blank\">Help</a>",
+   "keep": [
+    "<a href=\"https://example.com/help\" target=\"_blank\">",
+    "</a>"
+   ],
+   "right": "<a href=\"https://example.com/help\" target=\"_blank\">Trợ giúp</a>",
+   "wrong": "<a href=“https://example.com/help” target=“_blank”>Trợ giúp</a>",
+   "fault": "attribute"
+  },
+  {
+   "id": "tag-1",
+   "kind": "tag",
+   "source": "Read our <0>privacy policy</0>.",
+   "keep": [
+    "<0>",
+    "</0>"
+   ],
+   "right": "Hãy đọc <0>chính sách quyền riêng tư</0> của chúng tôi.",
+   "wrong": "Hãy đọc <0>chính sách quyền riêng tư<0> của chúng tôi.",
+   "fault": "unclosed"
+  },
+  {
+   "id": "tag-2",
+   "kind": "tag",
+   "source": "<0>Sign in</0> or <1>create an account</1>",
+   "keep": [
+    "<0>",
+    "</0>",
+    "<1>",
+    "</1>"
+   ],
+   "right": "<0>Đăng nhập</0> hoặc <1>tạo tài khoản</1>",
+   "wrong": "<0>Đăng nhập</0> hoặc <0>tạo tài khoản</0>",
+   "fault": "doubled"
+  },
+  {
+   "id": "tag-3",
+   "kind": "tag",
+   "source": "Need help? <link>Chat with us</link>",
+   "keep": [
+    "<link>",
+    "</link>"
+   ],
+   "right": "Bạn cần trợ giúp? <link>Trò chuyện với chúng tôi</link>",
+   "wrong": "Bạn cần trợ giúp? <liên kết>Trò chuyện với chúng tôi</liên kết>",
+   "fault": "translated"
+  },
+  {
+   "id": "tag-4",
+   "kind": "tag",
+   "source": "Press <1/> to save",
+   "keep": [
+    "<1/>"
+   ],
+   "right": "Nhấn <1/> để lưu",
+   "wrong": "Nhấn để lưu",
+   "fault": "lost"
+  },
+  {
+   "id": "entity-1",
+   "kind": "entity",
+   "source": "Terms &amp; conditions",
+   "keep": [
+    "&amp;"
+   ],
+   "right": "Điều khoản &amp; điều kiện",
+   "wrong": "Điều khoản & điều kiện",
+   "fault": "escape"
+  },
+  {
+   "id": "entity-2",
+   "kind": "entity",
+   "source": "Weight: 10&nbsp;kg",
+   "keep": [
+    "&nbsp;"
+   ],
+   "right": "Trọng lượng: 10&nbsp;kg",
+   "wrong": "Trọng lượng: 10 kg",
+   "fault": "lost"
+  },
+  {
+   "id": "entity-3",
+   "kind": "entity",
+   "source": "Enter a value &lt; 100",
+   "keep": [
+    "&lt;"
+   ],
+   "right": "Nhập giá trị &lt; 100",
+   "wrong": "Nhập giá trị < 100",
+   "fault": "escape"
+  },
+  {
+   "id": "entity-4",
+   "kind": "entity",
+   "source": "Copyright &copy; {year}",
+   "keep": [
+    "&copy;",
+    "{year}"
+   ],
+   "right": "Bản quyền &copy; {year}",
+   "wrong": "Bản quyền &sao chép; {year}",
+   "fault": "keyword"
+  },
+  {
+   "id": "markdown-1",
+   "kind": "markdown",
+   "source": "**Important:** back up your files.",
+   "keep": [
+    "**",
+    "**"
+   ],
+   "right": "**Quan trọng:** hãy sao lưu tệp của bạn.",
+   "wrong": "**Quan trọng: hãy sao lưu tệp của bạn.",
+   "fault": "unclosed"
+  },
+  {
+   "id": "markdown-2",
+   "kind": "markdown",
+   "source": "See the [guide](https://example.com/guide).",
+   "keep": [
+    "](https://example.com/guide)"
+   ],
+   "right": "Xem [hướng dẫn](https://example.com/guide).",
+   "wrong": "Xem [hướng dẫn] (https://example.com/guide).",
+   "fault": "spaced"
+  },
+  {
+   "id": "markdown-3",
+   "kind": "markdown",
+   "source": "Run `npm install` first.",
+   "keep": [
+    "`npm install`"
+   ],
+   "right": "Trước tiên, hãy chạy `npm install`.",
+   "wrong": "Trước tiên, hãy chạy `npm cài đặt`.",
+   "fault": "translated"
+  },
+  {
+   "id": "markdown-4",
+   "kind": "markdown",
+   "source": "![Blue chair](chair-blue.jpg)",
+   "keep": [
+    "](chair-blue.jpg)"
+   ],
+   "right": "![Ghế xanh dương](chair-blue.jpg)",
+   "wrong": "![Ghế xanh dương](ghe-xanh.jpg)",
+   "fault": "attribute"
+  },
+  {
+   "id": "markdown-5",
+   "kind": "markdown",
+   "source": "# Getting started",
+   "keep": [
+    "# "
+   ],
+   "right": "# Bắt đầu",
+   "wrong": "#Bắt đầu",
+   "fault": "spaced"
+  },
+  {
+   "id": "icu-1",
+   "kind": "icu",
+   "source": "{count, plural, one {# file} other {# files}}",
+   "keep": [
+    "{count, plural,",
+    "other {"
+   ],
+   "atLeast": true,
+   "right": "{count, plural, other {# tệp}}",
+   "wrong": "{count, số nhiều, other {# tệp}}",
+   "fault": "keyword"
+  },
+  {
+   "id": "icu-2",
+   "kind": "icu",
+   "source": "{count, plural, one {# day left} other {# days left}}",
+   "keep": [
+    "{count, plural,",
+    "other {",
+    "#"
+   ],
+   "atLeast": true,
+   "right": "{count, plural, other {Còn # ngày}}",
+   "wrong": "{count, plural, khác {Còn # ngày}}",
+   "fault": "keyword"
+  },
+  {
+   "id": "icu-3",
+   "kind": "icu",
+   "source": "{n, plural, =0 {No guests} one {# guest} other {# guests}}",
+   "keep": [
+    "{n, plural,",
+    "=0 {",
+    "other {",
+    "#"
+   ],
+   "atLeast": true,
+   "right": "{n, plural, =0 {Chưa có khách} other {# khách}}",
+   "wrong": "{n, plural, =0 {Chưa có khách} other {khách}}",
+   "fault": "lost"
+  },
+  {
+   "id": "icu-4",
+   "kind": "icu",
+   "source": "{gender, select, female {She replied} male {He replied} other {They replied}}",
+   "keep": [
+    "{gender, select,",
+    "female {",
+    " male {",
+    "other {"
+   ],
+   "atLeast": true,
+   "right": "{gender, select, female {Cô ấy đã trả lời} male {Anh ấy đã trả lời} other {Họ đã trả lời}}",
+   "wrong": "{gender, select, nữ {Cô ấy đã trả lời} nam {Anh ấy đã trả lời} other {Họ đã trả lời}}",
+   "fault": "keyword"
+  },
+  {
+   "id": "icu-5",
+   "kind": "icu",
+   "source": "Total: {total, number, ::currency/USD}",
+   "keep": [
+    "{total, number, ::currency/USD}"
+   ],
+   "right": "Tổng cộng: {total, number, ::currency/USD}",
+   "wrong": "Tổng cộng: {total, number, ::tiền tệ/USD}",
+   "fault": "keyword"
+  },
+  {
+   "id": "icu-6",
+   "kind": "icu",
+   "source": "Due: {due, date, medium}",
+   "keep": [
+    "{due, date, medium}"
+   ],
+   "right": "Hạn chót: {due, date, medium}",
+   "wrong": "Hạn chót: {due, ngày, medium}",
+   "fault": "keyword"
+  },
+  {
+   "id": "icu-7",
+   "kind": "icu",
+   "source": "{count, plural, one {# new reply} other {# new replies}} from {name}",
+   "keep": [
+    "{count, plural,",
+    "other {",
+    "}}",
+    "{name}"
+   ],
+   "atLeast": true,
+   "right": "{count, plural, other {# trả lời mới}} từ {name}",
+   "wrong": "{count, plural, other {# trả lời mới} từ {name}",
+   "fault": "unclosed"
+  },
+  {
+   "id": "escape-1",
+   "kind": "escape",
+   "source": "Thank you!\\nSee you soon.",
+   "keep": [
+    "\\n"
+   ],
+   "right": "Cảm ơn bạn!\\nHẹn gặp lại.",
+   "wrong": "Cảm ơn bạn!\\ nHẹn gặp lại.",
+   "fault": "spaced"
+  },
+  {
+   "id": "escape-2",
+   "kind": "escape",
+   "source": "Line 1: name\\nLine 2: address",
+   "keep": [
+    "\\n"
+   ],
+   "right": "Dòng 1: tên\\nDòng 2: địa chỉ",
+   "wrong": "Dòng 1: tên. Dòng 2: địa chỉ",
+   "fault": "lost"
+  },
+  {
+   "id": "escape-3",
+   "kind": "escape",
+   "source": "Name\\tPrice",
+   "keep": [
+    "\\t"
+   ],
+   "right": "Tên\\tGiá",
+   "wrong": "Tên Giá",
+   "fault": "lost"
+  },
+  {
+   "id": "escape-4",
+   "kind": "escape",
+   "source": "Open \\\"Settings\\\"",
+   "keep": [
+    "\\\"",
+    "\\\""
+   ],
+   "right": "Mở \\\"Cài đặt\\\"",
+   "wrong": "Mở \"Cài đặt\"",
+   "fault": "escape"
+  },
+  {
+   "id": "literal-1",
+   "kind": "literal",
+   "source": "Get help at https://example.com/support",
+   "keep": [
+    "https://example.com/support"
+   ],
+   "right": "Nhận trợ giúp tại https://example.com/support",
+   "wrong": "Nhận trợ giúp tại https://example.com/ho-tro",
+   "fault": "translated"
+  },
+  {
+   "id": "literal-2",
+   "kind": "literal",
+   "source": "Write to billing@example.com",
+   "keep": [
+    "billing@example.com"
+   ],
+   "right": "Gửi thư đến billing@example.com",
+   "wrong": "Gửi thư đến thanhtoan@example.com",
+   "fault": "translated"
+  },
+  {
+   "id": "literal-3",
+   "kind": "literal",
+   "source": "Edit config.yaml and restart.",
+   "keep": [
+    "config.yaml"
+   ],
+   "right": "Sửa config.yaml rồi khởi động lại.",
+   "wrong": "Sửa cấu hình.yaml rồi khởi động lại.",
+   "fault": "translated"
+  },
+  {
+   "id": "literal-4",
+   "kind": "literal",
+   "source": "Use --force to overwrite",
+   "keep": [
+    "--force"
+   ],
+   "right": "Dùng --force để ghi đè",
+   "wrong": "Dùng –force để ghi đè",
+   "fault": "altered"
+  },
+  {
+   "id": "literal-5",
+   "kind": "literal",
+   "source": "Press Ctrl+S to save",
+   "keep": [
+    "Ctrl+S"
+   ],
+   "right": "Nhấn Ctrl+S để lưu",
+   "wrong": "Nhấn Ctrl+L để lưu",
+   "fault": "altered"
+  },
+  {
+   "id": "literal-6",
+   "kind": "literal",
+   "source": "Set MAX_SIZE to 10",
+   "keep": [
+    "MAX_SIZE"
+   ],
+   "right": "Đặt MAX_SIZE thành 10",
+   "wrong": "Đặt KICH_THUOC_TOI_DA thành 10",
+   "fault": "translated"
+  },
+  {
+   "id": "literal-7",
+   "kind": "literal",
+   "source": "Scan the code or enter ABCD-1234",
+   "keep": [
+    "ABCD-1234"
+   ],
+   "right": "Quét mã hoặc nhập ABCD-1234",
+   "wrong": "Quét mã hoặc nhập ABCD 1234",
+   "fault": "altered"
+  }
+ ]
+}

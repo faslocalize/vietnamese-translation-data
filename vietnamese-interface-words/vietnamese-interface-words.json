@@ -1,0 +1,8992 @@
+{
+ "measured": "2026-12-27",
+ "unit": "words that at least 8 projects translate; one vote per project and word, for the form it uses most",
+ "projects": [
+  {
+   "name": "Android",
+   "url": "https://github.com/aosp-mirror/platform_frameworks_base",
+   "licence": "Apache-2.0",
+   "strings": 8838,
+   "toneMark": {
+    "first": 879,
+    "second": 558
+   },
+   "capitals": {
+    "sentence": 2528,
+    "title": 49
+   }
+  },
+  {
+   "name": "AntennaPod",
+   "url": "https://github.com/AntennaPod/AntennaPod",
+   "licence": "GPL-3.0",
+   "strings": 166,
+   "toneMark": {
+    "first": 2,
+    "second": 8
+   },
+   "capitals": {
+    "sentence": 93,
+    "title": 0
+   }
+  },
+  {
+   "name": "Audacity",
+   "url": "https://github.com/audacity/audacity",
+   "licence": "GPL-3.0",
+   "strings": 4061,
+   "toneMark": {
+    "first": 179,
+    "second": 104
+   },
+   "capitals": {
+    "sentence": 1260,
+    "title": 74
+   }
+  },
+  {
+   "name": "Bitwarden",
+   "url": "https://github.com/bitwarden/clients",
+   "licence": "GPL-3.0",
+   "strings": 6108,
+   "toneMark": {
+    "first": 1019,
+    "second": 75
+   },
+   "capitals": {
+    "sentence": 1803,
+    "title": 33
+   }
+  },
+  {
+   "name": "Discourse",
+   "url": "https://github.com/discourse/discourse",
+   "licence": "GPL-2.0",
+   "strings": 6291,
+   "toneMark": {
+    "first": 658,
+    "second": 4
+   },
+   "capitals": {
+    "sentence": 2427,
+    "title": 111
+   }
+  },
+  {
+   "name": "Django",
+   "url": "https://github.com/django/django",
+   "licence": "BSD-3-Clause",
+   "strings": 464,
+   "toneMark": {
+    "first": 36,
+    "second": 0
+   },
+   "capitals": {
+    "sentence": 123,
+    "title": 45
+   }
+  },
+  {
+   "name": "Drupal",
+   "url": "https://localize.drupal.org/translate/languages/vi",
+   "licence": "GPL-2.0",
+   "strings": 2256,
+   "toneMark": {
+    "first": 135,
+    "second": 12
+   },
+   "capitals": {
+    "sentence": 902,
+    "title": 13
+   }
+  },
+  {
+   "name": "Element",
+   "url": "https://github.com/element-hq/element-web",
+   "licence": "AGPL-3.0",
+   "strings": 2617,
+   "toneMark": {
+    "first": 260,
+    "second": 8
+   },
+   "capitals": {
+    "sentence": 711,
+    "title": 9
+   }
+  },
+  {
+   "name": "F-Droid",
+   "url": "https://gitlab.com/fdroid/fdroidclient",
+   "licence": "GPL-3.0",
+   "strings": 451,
+   "toneMark": {
+    "first": 34,
+    "second": 0
+   },
+   "capitals": {
+    "sentence": 150,
+    "title": 4
+   }
+  },
+  {
+   "name": "Firefox",
+   "url": "https://github.com/mozilla-l10n/firefox-l10n",
+   "licence": "MPL-2.0",
+   "strings": 2837,
+   "toneMark": {
+    "first": 229,
+    "second": 82
+   },
+   "capitals": {
+    "sentence": 1002,
+    "title": 5
+   }
+  },
+  {
+   "name": "GIMP",
+   "url": "https://gitlab.gnome.org/GNOME/gimp",
+   "licence": "GPL-3.0",
+   "strings": 5917,
+   "toneMark": {
+    "first": 451,
+    "second": 0
+   },
+   "capitals": {
+    "sentence": 2103,
+    "title": 31
+   }
+  },
+  {
+   "name": "GNOME",
+   "url": "https://gitlab.gnome.org/GNOME",
+   "licence": "GPL and LGPL",
+   "strings": 9619,
+   "toneMark": {
+    "first": 407,
+    "second": 299
+   },
+   "capitals": {
+    "sentence": 3581,
+    "title": 105
+   }
+  },
+  {
+   "name": "Jellyfin",
+   "url": "https://github.com/jellyfin/jellyfin-web",
+   "licence": "GPL-2.0",
+   "strings": 1927,
+   "toneMark": {
+    "first": 188,
+    "second": 32
+   },
+   "capitals": {
+    "sentence": 584,
+    "title": 277
+   }
+  },
+  {
+   "name": "Joplin",
+   "url": "https://github.com/laurent22/joplin",
+   "licence": "AGPL-3.0",
+   "strings": 707,
+   "toneMark": {
+    "first": 88,
+    "second": 30
+   },
+   "capitals": {
+    "sentence": 256,
+    "title": 4
+   }
+  },
+  {
+   "name": "KDE",
+   "url": "https://invent.kde.org/",
+   "licence": "GPL and LGPL",
+   "strings": 2518,
+   "toneMark": {
+    "first": 1,
+    "second": 142
+   },
+   "capitals": {
+    "sentence": 937,
+    "title": 8
+   }
+  },
+  {
+   "name": "KeePassXC",
+   "url": "https://github.com/keepassxreboot/keepassxc",
+   "licence": "GPL-2.0 or GPL-3.0",
+   "strings": 2350,
+   "toneMark": {
+    "first": 508,
+    "second": 0
+   },
+   "capitals": {
+    "sentence": 702,
+    "title": 26
+   }
+  },
+  {
+   "name": "LibreOffice",
+   "url": "https://github.com/LibreOffice/translations",
+   "licence": "MPL-2.0",
+   "strings": 8317,
+   "toneMark": {
+    "first": 398,
+    "second": 218
+   },
+   "capitals": {
+    "sentence": 3761,
+    "title": 66
+   }
+  },
+  {
+   "name": "Mastodon",
+   "url": "https://github.com/mastodon/mastodon",
+   "licence": "AGPL-3.0",
+   "strings": 3566,
+   "toneMark": {
+    "first": 362,
+    "second": 2
+   },
+   "capitals": {
+    "sentence": 1404,
+    "title": 11
+   }
+  },
+  {
+   "name": "Mattermost",
+   "url": "https://github.com/mattermost/mattermost",
+   "licence": "Apache-2.0",
+   "strings": 8507,
+   "toneMark": {
+    "first": 1142,
+    "second": 30
+   },
+   "capitals": {
+    "sentence": 2451,
+    "title": 96
+   }
+  },
+  {
+   "name": "MediaWiki",
+   "url": "https://github.com/wikimedia/mediawiki",
+   "licence": "GPL-2.0",
+   "strings": 3979,
+   "toneMark": {
+    "first": 503,
+    "second": 5
+   },
+   "capitals": {
+    "sentence": 923,
+    "title": 11
+   }
+  },
+  {
+   "name": "NewPipe",
+   "url": "https://github.com/TeamNewPipe/NewPipe",
+   "licence": "GPL-3.0",
+   "strings": 745,
+   "toneMark": {
+    "first": 58,
+    "second": 6
+   },
+   "capitals": {
+    "sentence": 283,
+    "title": 1
+   }
+  },
+  {
+   "name": "Nextcloud",
+   "url": "https://github.com/nextcloud/server",
+   "licence": "AGPL-3.0",
+   "strings": 1307,
+   "toneMark": {
+    "first": 132,
+    "second": 17
+   },
+   "capitals": {
+    "sentence": 426,
+    "title": 3
+   }
+  },
+  {
+   "name": "OBS Studio",
+   "url": "https://github.com/obsproject/obs-studio",
+   "licence": "GPL-2.0",
+   "strings": 1289,
+   "toneMark": {
+    "first": 53,
+    "second": 27
+   },
+   "capitals": {
+    "sentence": 456,
+    "title": 23
+   }
+  },
+  {
+   "name": "Odoo",
+   "url": "https://github.com/odoo/odoo",
+   "licence": "LGPL-3.0",
+   "strings": 10706,
+   "toneMark": {
+    "first": 756,
+    "second": 314
+   },
+   "capitals": {
+    "sentence": 3458,
+    "title": 144
+   }
+  },
+  {
+   "name": "OpenStreetMap",
+   "url": "https://github.com/openstreetmap/openstreetmap-website",
+   "licence": "GPL-2.0",
+   "strings": 2754,
+   "toneMark": {
+    "first": 110,
+    "second": 0
+   },
+   "capitals": {
+    "sentence": 1171,
+    "title": 139
+   }
+  },
+  {
+   "name": "qBittorrent",
+   "url": "https://github.com/qbittorrent/qBittorrent",
+   "licence": "GPL-2.0",
+   "strings": 2234,
+   "toneMark": {
+    "first": 179,
+    "second": 5
+   },
+   "capitals": {
+    "sentence": 623,
+    "title": 128
+   }
+  },
+  {
+   "name": "Signal",
+   "url": "https://github.com/signalapp/Signal-Android",
+   "licence": "AGPL-3.0",
+   "strings": 3836,
+   "toneMark": {
+    "first": 465,
+    "second": 32
+   },
+   "capitals": {
+    "sentence": 1353,
+    "title": 27
+   }
+  },
+  {
+   "name": "Thunderbird for Android",
+   "url": "https://github.com/thunderbird/thunderbird-android",
+   "licence": "Apache-2.0",
+   "strings": 754,
+   "toneMark": {
+    "first": 123,
+    "second": 1
+   },
+   "capitals": {
+    "sentence": 296,
+    "title": 0
+   }
+  },
+  {
+   "name": "Transmission",
+   "url": "https://github.com/transmission/transmission",
+   "licence": "GPL-2.0 or GPL-3.0",
+   "strings": 300,
+   "toneMark": {
+    "first": 13,
+    "second": 0
+   },
+   "capitals": {
+    "sentence": 157,
+    "title": 3
+   }
+  },
+  {
+   "name": "VLC",
+   "url": "https://github.com/videolan/vlc",
+   "licence": "GPL-2.0",
+   "strings": 3942,
+   "toneMark": {
+    "first": 419,
+    "second": 0
+   },
+   "capitals": {
+    "sentence": 1223,
+    "title": 67
+   }
+  },
+  {
+   "name": "Wikipedia app",
+   "url": "https://github.com/wikimedia/apps-android-wikipedia",
+   "licence": "Apache-2.0",
+   "strings": 1656,
+   "toneMark": {
+    "first": 157,
+    "second": 0
+   },
+   "capitals": {
+    "sentence": 669,
+    "title": 6
+   }
+  },
+  {
+   "name": "WordPress",
+   "url": "https://translate.wordpress.org/locale/vi/default/wp/",
+   "licence": "GPL-2.0",
+   "strings": 6926,
+   "toneMark": {
+    "first": 464,
+    "second": 30
+   },
+   "capitals": {
+    "sentence": 2259,
+    "title": 102
+   }
+  },
+  {
+   "name": "Zulip",
+   "url": "https://github.com/zulip/zulip",
+   "licence": "Apache-2.0",
+   "strings": 668,
+   "toneMark": {
+    "first": 53,
+    "second": 0
+   },
+   "capitals": {
+    "sentence": 309,
+    "title": 10
+   }
+  }
+ ],
+ "words": [
+  {
+   "en": "Save",
+   "group": "Buttons and actions",
+   "projects": 28,
+   "forms": [
+    {
+     "vi": "Lưu",
+     "projects": 24,
+     "by": [
+      "Android",
+      "Audacity",
+      "Bitwarden",
+      "Discourse",
+      "Drupal",
+      "Element",
+      "Firefox",
+      "GIMP",
+      "GNOME",
+      "Jellyfin",
+      "KDE",
+      "KeePassXC",
+      "LibreOffice",
+      "Mastodon",
+      "Mattermost",
+      "MediaWiki",
+      "Nextcloud",
+      "OBS Studio",
+      "Odoo",
+      "Signal",
+      "Transmission",
+      "VLC",
+      "Wikipedia app",
+      "Zulip"
+     ]
+    },
+    {
+     "vi": "Lưu lại",
+     "projects": 3,
+     "by": [
+      "Django",
+      "Joplin",
+      "Thunderbird for Android"
+     ]
+    },
+    {
+     "vi": "Lưu thay đổi",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Save changes",
+   "group": "Buttons and actions",
+   "projects": 13,
+   "forms": [
+    {
+     "vi": "Lưu thay đổi",
+     "projects": 11,
+     "by": [
+      "Discourse",
+      "Element",
+      "GNOME",
+      "Joplin",
+      "KeePassXC",
+      "Mastodon",
+      "Mattermost",
+      "MediaWiki",
+      "Nextcloud",
+      "Wikipedia app",
+      "Zulip"
+     ]
+    },
+    {
+     "vi": "Lưu các thay đổi",
+     "projects": 2,
+     "by": [
+      "F-Droid",
+      "OpenStreetMap"
+     ]
+    }
+   ]
+  },
+  {
+   "en": "Save as",
+   "group": "Buttons and actions",
+   "projects": 8,
+   "forms": [
+    {
+     "vi": "Lưu dạng",
+     "projects": 2,
+     "by": [
+      "GIMP",
+      "GNOME"
+     ]
+    },
+    {
+     "vi": "Lưu mới",
+     "projects": 2,
+     "by": [
+      "Audacity",
+      "LibreOffice"
+     ]
+    },
+    {
+     "vi": "Lưu thành",
+     "projects": 2,
+     "by": [
+      "Firefox",
+      "KDE"
+     ]
+    },
+    {
+     "vi": "Lưu dưới dạng",
+     "projects": 1
+    },
+    {
+     "vi": "Lưu lại thành",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Cancel",
+   "group": "Buttons and actions",
+   "projects": 29,
+   "forms": [
+    {
+     "vi": "Hủy",
+     "projects": 15,
+     "by": [
+      "Android",
+      "Discourse",
+      "F-Droid",
+      "Joplin",
+      "KDE",
+      "KeePassXC",
+      "LibreOffice",
+      "Mattermost",
+      "NewPipe",
+      "Nextcloud",
+      "OBS Studio",
+      "Odoo",
+      "Signal",
+      "WordPress",
+      "Zulip"
+     ]
+    },
+    {
+     "vi": "Hủy bỏ",
+     "projects": 12,
+     "by": [
+      "AntennaPod",
+      "Audacity",
+      "Bitwarden",
+      "Drupal",
+      "Element",
+      "Firefox",
+      "Jellyfin",
+      "Mastodon",
+      "MediaWiki",
+      "OpenStreetMap",
+      "VLC",
+      "Wikipedia app"
+     ]
+    },
+    {
+     "vi": "Thôi",
+     "projects": 2,
+     "by": [
+      "GIMP",
+      "GNOME"
+     ]
+    }
+   ]
+  },
+  {
+   "en": "Close",
+   "group": "Buttons and actions",
+   "projects": 28,
+   "forms": [
+    {
+     "vi": "Đóng",
+     "projects": 27,
+     "by": [
+      "Android",
+      "AntennaPod",
+      "Audacity",
+      "Bitwarden",
+      "Discourse",
+      "Django",
+      "Drupal",
+      "Element",
+      "Firefox",
+      "GIMP",
+      "GNOME",
+      "Jellyfin",
+      "Joplin",
+      "KDE",
+      "KeePassXC",
+      "LibreOffice",
+      "Mastodon",
+      "Mattermost",
+      "NewPipe",
+      "Nextcloud",
+      "OBS Studio",
+      "Odoo",
+      "OpenStreetMap",
+      "Signal",
+      "VLC",
+      "Wikipedia app",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "Tắt",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "OK",
+   "group": "Buttons and actions",
+   "projects": 22,
+   "forms": [
+    {
+     "vi": "OK",
+     "projects": 16,
+     "sameAsEnglish": true,
+     "by": [
+      "Android",
+      "Audacity",
+      "Bitwarden",
+      "Discourse",
+      "Drupal",
+      "Element",
+      "F-Droid",
+      "GNOME",
+      "Joplin",
+      "KeePassXC",
+      "LibreOffice",
+      "MediaWiki",
+      "NewPipe",
+      "Odoo",
+      "Signal",
+      "Wikipedia app"
+     ]
+    },
+    {
+     "vi": "Đồng ý",
+     "projects": 6,
+     "by": [
+      "GIMP",
+      "Jellyfin",
+      "Nextcloud",
+      "OBS Studio",
+      "VLC",
+      "WordPress"
+     ]
+    }
+   ]
+  },
+  {
+   "en": "Yes",
+   "group": "Buttons and actions",
+   "projects": 28,
+   "forms": [
+    {
+     "vi": "Có",
+     "projects": 25,
+     "by": [
+      "Android",
+      "AntennaPod",
+      "Audacity",
+      "Bitwarden",
+      "Discourse",
+      "Django",
+      "Drupal",
+      "Element",
+      "F-Droid",
+      "GIMP",
+      "GNOME",
+      "Joplin",
+      "KDE",
+      "KeePassXC",
+      "LibreOffice",
+      "Mattermost",
+      "MediaWiki",
+      "NewPipe",
+      "Nextcloud",
+      "OBS Studio",
+      "Odoo",
+      "Signal",
+      "Thunderbird for Android",
+      "Wikipedia app",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "Đồng ý",
+     "projects": 2,
+     "by": [
+      "qBittorrent",
+      "VLC"
+     ]
+    },
+    {
+     "vi": "Đúng",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "No",
+   "group": "Buttons and actions",
+   "projects": 27,
+   "forms": [
+    {
+     "vi": "Không",
+     "projects": 26,
+     "by": [
+      "Android",
+      "AntennaPod",
+      "Audacity",
+      "Bitwarden",
+      "Discourse",
+      "Django",
+      "Drupal",
+      "Element",
+      "F-Droid",
+      "GIMP",
+      "GNOME",
+      "Jellyfin",
+      "Joplin",
+      "KeePassXC",
+      "LibreOffice",
+      "Mattermost",
+      "MediaWiki",
+      "NewPipe",
+      "Nextcloud",
+      "OBS Studio",
+      "Odoo",
+      "qBittorrent",
+      "Signal",
+      "Thunderbird for Android",
+      "Wikipedia app",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "Không đồng ý",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Apply",
+   "group": "Buttons and actions",
+   "projects": 16,
+   "forms": [
+    {
+     "vi": "Áp dụng",
+     "projects": 15,
+     "by": [
+      "Android",
+      "Audacity",
+      "Discourse",
+      "Drupal",
+      "Element",
+      "GNOME",
+      "Joplin",
+      "LibreOffice",
+      "Mattermost",
+      "Nextcloud",
+      "OBS Studio",
+      "Odoo",
+      "OpenStreetMap",
+      "VLC",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "Apply",
+     "projects": 1,
+     "sameAsEnglish": true
+    }
+   ]
+  },
+  {
+   "en": "Confirm",
+   "group": "Buttons and actions",
+   "projects": 17,
+   "forms": [
+    {
+     "vi": "Xác nhận",
+     "projects": 17,
+     "by": [
+      "Android",
+      "AntennaPod",
+      "Audacity",
+      "Bitwarden",
+      "Discourse",
+      "Drupal",
+      "Element",
+      "GNOME",
+      "Joplin",
+      "Mastodon",
+      "Mattermost",
+      "MediaWiki",
+      "Nextcloud",
+      "Odoo",
+      "OpenStreetMap",
+      "Signal",
+      "Zulip"
+     ]
+    }
+   ]
+  },
+  {
+   "en": "Submit",
+   "group": "Buttons and actions",
+   "projects": 14,
+   "forms": [
+    {
+     "vi": "Gửi",
+     "projects": 9,
+     "by": [
+      "Android",
+      "Bitwarden",
+      "Joplin",
+      "Mattermost",
+      "MediaWiki",
+      "Nextcloud",
+      "Signal",
+      "Wikipedia app",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "Gửi đi",
+     "projects": 4,
+     "by": [
+      "Discourse",
+      "Drupal",
+      "Jellyfin",
+      "Mastodon"
+     ]
+    },
+    {
+     "vi": "Xác nhận",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Continue",
+   "group": "Buttons and actions",
+   "projects": 20,
+   "forms": [
+    {
+     "vi": "Tiếp tục",
+     "projects": 19,
+     "by": [
+      "Android",
+      "Bitwarden",
+      "Discourse",
+      "Drupal",
+      "Element",
+      "Firefox",
+      "KDE",
+      "KeePassXC",
+      "Mastodon",
+      "Mattermost",
+      "MediaWiki",
+      "Nextcloud",
+      "OBS Studio",
+      "Odoo",
+      "OpenStreetMap",
+      "Signal",
+      "VLC",
+      "Wikipedia app",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "Tiếptục",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Next",
+   "group": "Buttons and actions",
+   "projects": 21,
+   "forms": [
+    {
+     "vi": "Tiếp theo",
+     "projects": 9,
+     "by": [
+      "Android",
+      "Audacity",
+      "Bitwarden",
+      "F-Droid",
+      "Mattermost",
+      "Nextcloud",
+      "Odoo",
+      "VLC",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "Tiếp",
+     "projects": 5,
+     "by": [
+      "Drupal",
+      "Element",
+      "MediaWiki",
+      "Signal",
+      "Wikipedia app"
+     ]
+    },
+    {
+     "vi": "Kế tiếp",
+     "projects": 3,
+     "by": [
+      "Discourse",
+      "Jellyfin",
+      "Mastodon"
+     ]
+    },
+    {
+     "vi": "Kế",
+     "projects": 1
+    },
+    {
+     "vi": "Next",
+     "projects": 1,
+     "sameAsEnglish": true
+    },
+    {
+     "vi": "Sau",
+     "projects": 1
+    },
+    {
+     "vi": "Tiếp tục",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Previous",
+   "group": "Buttons and actions",
+   "projects": 14,
+   "forms": [
+    {
+     "vi": "Trước",
+     "projects": 8,
+     "by": [
+      "Android",
+      "Discourse",
+      "Drupal",
+      "Jellyfin",
+      "Mastodon",
+      "MediaWiki",
+      "Nextcloud",
+      "OpenStreetMap"
+     ]
+    },
+    {
+     "vi": "Trước đó",
+     "projects": 3,
+     "by": [
+      "Odoo",
+      "VLC",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "Kế trước",
+     "projects": 1
+    },
+    {
+     "vi": "Lùi",
+     "projects": 1
+    },
+    {
+     "vi": "Quay lại",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Back",
+   "group": "Buttons and actions",
+   "projects": 24,
+   "forms": [
+    {
+     "vi": "Quay lại",
+     "projects": 19,
+     "by": [
+      "Android",
+      "Bitwarden",
+      "Discourse",
+      "Element",
+      "F-Droid",
+      "Firefox",
+      "Jellyfin",
+      "Joplin",
+      "Mastodon",
+      "Mattermost",
+      "MediaWiki",
+      "Nextcloud",
+      "OBS Studio",
+      "Odoo",
+      "OpenStreetMap",
+      "Thunderbird for Android",
+      "VLC",
+      "Wikipedia app",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "Lùi",
+     "projects": 3,
+     "by": [
+      "GNOME",
+      "KDE",
+      "LibreOffice"
+     ]
+    },
+    {
+     "vi": "Trở lại",
+     "projects": 2,
+     "by": [
+      "Drupal",
+      "Signal"
+     ]
+    }
+   ]
+  },
+  {
+   "en": "Finish",
+   "group": "Buttons and actions",
+   "projects": 8,
+   "forms": [
+    {
+     "vi": "Hoàn tất",
+     "projects": 4,
+     "by": [
+      "Discourse",
+      "GNOME",
+      "Jellyfin",
+      "Mattermost"
+     ]
+    },
+    {
+     "vi": "Hoàn thành",
+     "projects": 2,
+     "by": [
+      "LibreOffice",
+      "Mastodon"
+     ]
+    },
+    {
+     "vi": "Finish",
+     "projects": 1,
+     "sameAsEnglish": true
+    },
+    {
+     "vi": "Kết thúc",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Done",
+   "group": "Buttons and actions",
+   "projects": 17,
+   "forms": [
+    {
+     "vi": "Xong",
+     "projects": 8,
+     "by": [
+      "Android",
+      "Audacity",
+      "Element",
+      "GNOME",
+      "Mastodon",
+      "MediaWiki",
+      "Signal",
+      "Wikipedia app"
+     ]
+    },
+    {
+     "vi": "Hoàn tất",
+     "projects": 4,
+     "by": [
+      "Discourse",
+      "Drupal",
+      "Mattermost",
+      "Nextcloud"
+     ]
+    },
+    {
+     "vi": "Hoàn thành",
+     "projects": 3,
+     "by": [
+      "Bitwarden",
+      "Odoo",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "Đã thực hiện",
+     "projects": 1
+    },
+    {
+     "vi": "Đã xong",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Skip",
+   "group": "Buttons and actions",
+   "projects": 15,
+   "forms": [
+    {
+     "vi": "Bỏ qua",
+     "projects": 15,
+     "by": [
+      "Android",
+      "Audacity",
+      "Bitwarden",
+      "Element",
+      "GNOME",
+      "Jellyfin",
+      "KDE",
+      "KeePassXC",
+      "LibreOffice",
+      "Mattermost",
+      "MediaWiki",
+      "Nextcloud",
+      "Signal",
+      "Wikipedia app",
+      "WordPress"
+     ]
+    }
+   ]
+  },
+  {
+   "en": "Edit",
+   "group": "Buttons and actions",
+   "projects": 29,
+   "forms": [
+    {
+     "vi": "Chỉnh sửa",
+     "projects": 14,
+     "by": [
+      "Android",
+      "Audacity",
+      "Firefox",
+      "Joplin",
+      "KeePassXC",
+      "LibreOffice",
+      "Mattermost",
+      "Nextcloud",
+      "OBS Studio",
+      "Odoo",
+      "Thunderbird for Android",
+      "Transmission",
+      "WordPress",
+      "Zulip"
+     ]
+    },
+    {
+     "vi": "Sửa",
+     "projects": 12,
+     "by": [
+      "Bitwarden",
+      "Discourse",
+      "Drupal",
+      "Element",
+      "GIMP",
+      "GNOME",
+      "Jellyfin",
+      "KDE",
+      "Mastodon",
+      "qBittorrent",
+      "Signal",
+      "VLC"
+     ]
+    },
+    {
+     "vi": "Sửa đổi",
+     "projects": 3,
+     "by": [
+      "MediaWiki",
+      "OpenStreetMap",
+      "Wikipedia app"
+     ]
+    }
+   ]
+  },
+  {
+   "en": "Add",
+   "group": "Buttons and actions",
+   "projects": 29,
+   "forms": [
+    {
+     "vi": "Thêm",
+     "projects": 28,
+     "by": [
+      "Android",
+      "AntennaPod",
+      "Audacity",
+      "Bitwarden",
+      "Discourse",
+      "Drupal",
+      "Element",
+      "F-Droid",
+      "Firefox",
+      "GIMP",
+      "GNOME",
+      "Jellyfin",
+      "KDE",
+      "KeePassXC",
+      "LibreOffice",
+      "Mastodon",
+      "Mattermost",
+      "MediaWiki",
+      "Nextcloud",
+      "OBS Studio",
+      "Odoo",
+      "qBittorrent",
+      "Signal",
+      "Transmission",
+      "VLC",
+      "Wikipedia app",
+      "WordPress",
+      "Zulip"
+     ]
+    },
+    {
+     "vi": "Thêm vào",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "New",
+   "group": "Buttons and actions",
+   "projects": 22,
+   "forms": [
+    {
+     "vi": "Mới",
+     "projects": 19,
+     "by": [
+      "Android",
+      "Audacity",
+      "Bitwarden",
+      "Discourse",
+      "Drupal",
+      "Firefox",
+      "GIMP",
+      "GNOME",
+      "Jellyfin",
+      "LibreOffice",
+      "Mastodon",
+      "Mattermost",
+      "OBS Studio",
+      "Odoo",
+      "qBittorrent",
+      "Signal",
+      "Transmission",
+      "Wikipedia app",
+      "Zulip"
+     ]
+    },
+    {
+     "vi": "Tạo",
+     "projects": 1
+    },
+    {
+     "vi": "Tạo mới",
+     "projects": 1
+    },
+    {
+     "vi": "Thêm mới",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Create",
+   "group": "Buttons and actions",
+   "projects": 21,
+   "forms": [
+    {
+     "vi": "Tạo",
+     "projects": 21,
+     "by": [
+      "Android",
+      "Bitwarden",
+      "Discourse",
+      "Drupal",
+      "Element",
+      "GIMP",
+      "GNOME",
+      "Jellyfin",
+      "KDE",
+      "LibreOffice",
+      "Mastodon",
+      "Mattermost",
+      "MediaWiki",
+      "NewPipe",
+      "Nextcloud",
+      "Odoo",
+      "Signal",
+      "VLC",
+      "Wikipedia app",
+      "WordPress",
+      "Zulip"
+     ]
+    }
+   ]
+  },
+  {
+   "en": "Delete",
+   "group": "Buttons and actions",
+   "projects": 32,
+   "forms": [
+    {
+     "vi": "Xóa",
+     "projects": 32,
+     "by": [
+      "Android",
+      "AntennaPod",
+      "Audacity",
+      "Bitwarden",
+      "Discourse",
+      "Django",
+      "Drupal",
+      "Element",
+      "F-Droid",
+      "Firefox",
+      "GIMP",
+      "GNOME",
+      "Jellyfin",
+      "Joplin",
+      "KDE",
+      "KeePassXC",
+      "LibreOffice",
+      "Mastodon",
+      "Mattermost",
+      "MediaWiki",
+      "NewPipe",
+      "Nextcloud",
+      "OBS Studio",
+      "Odoo",
+      "OpenStreetMap",
+      "qBittorrent",
+      "Signal",
+      "Thunderbird for Android",
+      "VLC",
+      "Wikipedia app",
+      "WordPress",
+      "Zulip"
+     ]
+    }
+   ]
+  },
+  {
+   "en": "Remove",
+   "group": "Buttons and actions",
+   "projects": 30,
+   "forms": [
+    {
+     "vi": "Xóa",
+     "projects": 15,
+     "by": [
+      "Android",
+      "Bitwarden",
+      "Drupal",
+      "Element",
+      "Firefox",
+      "Joplin",
+      "KeePassXC",
+      "Mattermost",
+      "MediaWiki",
+      "Nextcloud",
+      "OBS Studio",
+      "Odoo",
+      "OpenStreetMap",
+      "qBittorrent",
+      "Signal"
+     ]
+    },
+    {
+     "vi": "Loại bỏ",
+     "projects": 5,
+     "by": [
+      "LibreOffice",
+      "NewPipe",
+      "Thunderbird for Android",
+      "VLC",
+      "Zulip"
+     ]
+    },
+    {
+     "vi": "Gỡ bỏ",
+     "projects": 4,
+     "by": [
+      "Django",
+      "GIMP",
+      "GNOME",
+      "Jellyfin"
+     ]
+    },
+    {
+     "vi": "Xóa bỏ",
+     "projects": 3,
+     "by": [
+      "Audacity",
+      "Transmission",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "Bỏ",
+     "projects": 2,
+     "by": [
+      "Discourse",
+      "KDE"
+     ]
+    },
+    {
+     "vi": "Gỡ",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Clear",
+   "group": "Buttons and actions",
+   "projects": 24,
+   "forms": [
+    {
+     "vi": "Xóa",
+     "projects": 20,
+     "by": [
+      "Android",
+      "Audacity",
+      "Bitwarden",
+      "Discourse",
+      "Django",
+      "Element",
+      "F-Droid",
+      "Firefox",
+      "GNOME",
+      "Joplin",
+      "KeePassXC",
+      "LibreOffice",
+      "Mastodon",
+      "Mattermost",
+      "NewPipe",
+      "OBS Studio",
+      "Odoo",
+      "qBittorrent",
+      "VLC",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "Clear",
+     "projects": 1,
+     "sameAsEnglish": true
+    },
+    {
+     "vi": "Làm trống",
+     "projects": 1
+    },
+    {
+     "vi": "Tẩy trống",
+     "projects": 1
+    },
+    {
+     "vi": "Xóa sạch",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Undo",
+   "group": "Buttons and actions",
+   "projects": 20,
+   "forms": [
+    {
+     "vi": "Hoàn tác",
+     "projects": 14,
+     "by": [
+      "AntennaPod",
+      "Discourse",
+      "Firefox",
+      "GNOME",
+      "KeePassXC",
+      "LibreOffice",
+      "Mastodon",
+      "Mattermost",
+      "NewPipe",
+      "OBS Studio",
+      "Odoo",
+      "Signal",
+      "Wikipedia app",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "Đảo ngược",
+     "projects": 1
+    },
+    {
+     "vi": "Hoàn lại",
+     "projects": 1
+    },
+    {
+     "vi": "Hủy",
+     "projects": 1
+    },
+    {
+     "vi": "Hủy bước",
+     "projects": 1
+    },
+    {
+     "vi": "Lùi lại",
+     "projects": 1
+    },
+    {
+     "vi": "Undo",
+     "projects": 1,
+     "sameAsEnglish": true
+    }
+   ]
+  },
+  {
+   "en": "Redo",
+   "group": "Buttons and actions",
+   "projects": 10,
+   "forms": [
+    {
+     "vi": "Làm lại",
+     "projects": 9,
+     "by": [
+      "Android",
+      "Audacity",
+      "Firefox",
+      "GIMP",
+      "GNOME",
+      "KDE",
+      "OBS Studio",
+      "Wikipedia app",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "Redo",
+     "projects": 1,
+     "sameAsEnglish": true
+    }
+   ]
+  },
+  {
+   "en": "Cut",
+   "group": "Buttons and actions",
+   "projects": 10,
+   "forms": [
+    {
+     "vi": "Cắt",
+     "projects": 10,
+     "by": [
+      "Android",
+      "Audacity",
+      "Firefox",
+      "GIMP",
+      "GNOME",
+      "Joplin",
+      "KDE",
+      "LibreOffice",
+      "VLC",
+      "WordPress"
+     ]
+    }
+   ]
+  },
+  {
+   "en": "Copy",
+   "group": "Buttons and actions",
+   "projects": 24,
+   "forms": [
+    {
+     "vi": "Sao chép",
+     "projects": 19,
+     "by": [
+      "Android",
+      "Bitwarden",
+      "Drupal",
+      "Element",
+      "Firefox",
+      "Jellyfin",
+      "Joplin",
+      "KeePassXC",
+      "Mastodon",
+      "Mattermost",
+      "Nextcloud",
+      "OBS Studio",
+      "Odoo",
+      "qBittorrent",
+      "Signal",
+      "Thunderbird for Android",
+      "VLC",
+      "WordPress",
+      "Zulip"
+     ]
+    },
+    {
+     "vi": "Chép",
+     "projects": 4,
+     "by": [
+      "Audacity",
+      "GIMP",
+      "GNOME",
+      "KDE"
+     ]
+    },
+    {
+     "vi": "Sao",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Paste",
+   "group": "Buttons and actions",
+   "projects": 12,
+   "forms": [
+    {
+     "vi": "Dán",
+     "projects": 12,
+     "by": [
+      "Android",
+      "Audacity",
+      "F-Droid",
+      "Firefox",
+      "GIMP",
+      "GNOME",
+      "Joplin",
+      "KDE",
+      "LibreOffice",
+      "OBS Studio",
+      "VLC",
+      "WordPress"
+     ]
+    }
+   ]
+  },
+  {
+   "en": "Select",
+   "group": "Buttons and actions",
+   "projects": 17,
+   "forms": [
+    {
+     "vi": "Chọn",
+     "projects": 16,
+     "by": [
+      "Audacity",
+      "Bitwarden",
+      "Discourse",
+      "Drupal",
+      "GIMP",
+      "GNOME",
+      "Jellyfin",
+      "KDE",
+      "LibreOffice",
+      "Mattermost",
+      "Nextcloud",
+      "Odoo",
+      "Signal",
+      "VLC",
+      "Wikipedia app",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "Lựa chọn",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Select all",
+   "group": "Buttons and actions",
+   "projects": 20,
+   "forms": [
+    {
+     "vi": "Chọn tất cả",
+     "projects": 18,
+     "by": [
+      "Android",
+      "Audacity",
+      "Bitwarden",
+      "Drupal",
+      "Element",
+      "Firefox",
+      "GIMP",
+      "GNOME",
+      "Jellyfin",
+      "Joplin",
+      "KDE",
+      "LibreOffice",
+      "Nextcloud",
+      "Signal",
+      "Thunderbird for Android",
+      "Transmission",
+      "VLC",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "Chọn hết",
+     "projects": 2,
+     "by": [
+      "Discourse",
+      "qBittorrent"
+     ]
+    }
+   ]
+  },
+  {
+   "en": "Search",
+   "group": "Buttons and actions",
+   "projects": 31,
+   "forms": [
+    {
+     "vi": "Tìm kiếm",
+     "projects": 30,
+     "by": [
+      "Android",
+      "AntennaPod",
+      "Audacity",
+      "Bitwarden",
+      "Discourse",
+      "Django",
+      "Drupal",
+      "Element",
+      "F-Droid",
+      "Firefox",
+      "GIMP",
+      "GNOME",
+      "Jellyfin",
+      "Joplin",
+      "KDE",
+      "KeePassXC",
+      "Mastodon",
+      "Mattermost",
+      "MediaWiki",
+      "NewPipe",
+      "Nextcloud",
+      "Odoo",
+      "OpenStreetMap",
+      "qBittorrent",
+      "Signal",
+      "Thunderbird for Android",
+      "VLC",
+      "Wikipedia app",
+      "WordPress",
+      "Zulip"
+     ]
+    },
+    {
+     "vi": "Tìm",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Replace",
+   "group": "Buttons and actions",
+   "projects": 9,
+   "forms": [
+    {
+     "vi": "Thay thế",
+     "projects": 9,
+     "by": [
+      "Android",
+      "Discourse",
+      "GIMP",
+      "GNOME",
+      "KDE",
+      "LibreOffice",
+      "Odoo",
+      "Signal",
+      "WordPress"
+     ]
+    }
+   ]
+  },
+  {
+   "en": "Filter",
+   "group": "Buttons and actions",
+   "projects": 22,
+   "forms": [
+    {
+     "vi": "Bộ lọc",
+     "projects": 12,
+     "by": [
+      "Android",
+      "Bitwarden",
+      "Django",
+      "F-Droid",
+      "GIMP",
+      "Jellyfin",
+      "MediaWiki",
+      "OBS Studio",
+      "Odoo",
+      "Signal",
+      "VLC",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "Lọc",
+     "projects": 10,
+     "by": [
+      "AntennaPod",
+      "Discourse",
+      "Drupal",
+      "GNOME",
+      "KDE",
+      "KeePassXC",
+      "LibreOffice",
+      "Mastodon",
+      "Mattermost",
+      "OpenStreetMap"
+     ]
+    }
+   ]
+  },
+  {
+   "en": "Sort",
+   "group": "Buttons and actions",
+   "projects": 9,
+   "forms": [
+    {
+     "vi": "Sắp xếp",
+     "projects": 8,
+     "by": [
+      "AntennaPod",
+      "Firefox",
+      "GNOME",
+      "Jellyfin",
+      "LibreOffice",
+      "Mattermost",
+      "Odoo",
+      "Wikipedia app"
+     ]
+    },
+    {
+     "vi": "Thể loại",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Sort by",
+   "group": "Buttons and actions",
+   "projects": 14,
+   "forms": [
+    {
+     "vi": "Sắp xếp theo",
+     "projects": 13,
+     "by": [
+      "Discourse",
+      "Drupal",
+      "GNOME",
+      "Jellyfin",
+      "KDE",
+      "LibreOffice",
+      "Mastodon",
+      "Odoo",
+      "Signal",
+      "Thunderbird for Android",
+      "VLC",
+      "Wikipedia app",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "Xếp theo",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Refresh",
+   "group": "Buttons and actions",
+   "projects": 18,
+   "forms": [
+    {
+     "vi": "Làm mới",
+     "projects": 7,
+     "by": [
+      "Bitwarden",
+      "Jellyfin",
+      "Mastodon",
+      "Mattermost",
+      "MediaWiki",
+      "OBS Studio",
+      "Signal"
+     ]
+    },
+    {
+     "vi": "Cập nhật",
+     "projects": 3,
+     "by": [
+      "GNOME",
+      "KDE",
+      "LibreOffice"
+     ]
+    },
+    {
+     "vi": "Làm tươi",
+     "projects": 2,
+     "by": [
+      "Drupal",
+      "Element"
+     ]
+    },
+    {
+     "vi": "Tải lại",
+     "projects": 2,
+     "by": [
+      "Discourse",
+      "Joplin"
+     ]
+    },
+    {
+     "vi": "Cập nhật lại",
+     "projects": 1
+    },
+    {
+     "vi": "Làm mới lại",
+     "projects": 1
+    },
+    {
+     "vi": "Refresh",
+     "projects": 1,
+     "sameAsEnglish": true
+    },
+    {
+     "vi": "Tải mới",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Reload",
+   "group": "Buttons and actions",
+   "projects": 8,
+   "forms": [
+    {
+     "vi": "Tải lại",
+     "projects": 7,
+     "by": [
+      "Audacity",
+      "Element",
+      "Firefox",
+      "GNOME",
+      "KDE",
+      "Mattermost",
+      "Odoo"
+     ]
+    },
+    {
+     "vi": "Nạp lại",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Reset",
+   "group": "Buttons and actions",
+   "projects": 24,
+   "forms": [
+    {
+     "vi": "Đặt lại",
+     "projects": 17,
+     "by": [
+      "Android",
+      "AntennaPod",
+      "Audacity",
+      "Firefox",
+      "GIMP",
+      "GNOME",
+      "Jellyfin",
+      "KDE",
+      "KeePassXC",
+      "LibreOffice",
+      "Mastodon",
+      "Mattermost",
+      "NewPipe",
+      "Nextcloud",
+      "Signal",
+      "Transmission",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "Cài lại",
+     "projects": 3,
+     "by": [
+      "Discourse",
+      "Element",
+      "qBittorrent"
+     ]
+    },
+    {
+     "vi": "Thiết lập lại",
+     "projects": 2,
+     "by": [
+      "Drupal",
+      "Wikipedia app"
+     ]
+    },
+    {
+     "vi": "Cài đặt lại",
+     "projects": 1
+    },
+    {
+     "vi": "Tải lại",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Retry",
+   "group": "Buttons and actions",
+   "projects": 23,
+   "forms": [
+    {
+     "vi": "Thử lại",
+     "projects": 23,
+     "by": [
+      "Android",
+      "AntennaPod",
+      "Audacity",
+      "Bitwarden",
+      "Element",
+      "Firefox",
+      "GNOME",
+      "Jellyfin",
+      "Joplin",
+      "KDE",
+      "LibreOffice",
+      "Mastodon",
+      "Mattermost",
+      "MediaWiki",
+      "NewPipe",
+      "Nextcloud",
+      "OBS Studio",
+      "Odoo",
+      "Signal",
+      "Thunderbird for Android",
+      "Wikipedia app",
+      "WordPress",
+      "Zulip"
+     ]
+    }
+   ]
+  },
+  {
+   "en": "Try again",
+   "group": "Buttons and actions",
+   "projects": 15,
+   "forms": [
+    {
+     "vi": "Thử lại",
+     "projects": 15,
+     "by": [
+      "Android",
+      "Audacity",
+      "Bitwarden",
+      "Discourse",
+      "Element",
+      "F-Droid",
+      "Firefox",
+      "GNOME",
+      "Joplin",
+      "Mastodon",
+      "Mattermost",
+      "MediaWiki",
+      "Nextcloud",
+      "Signal",
+      "WordPress"
+     ]
+    }
+   ]
+  },
+  {
+   "en": "Update",
+   "group": "Buttons and actions",
+   "projects": 19,
+   "forms": [
+    {
+     "vi": "Cập nhật",
+     "projects": 19,
+     "by": [
+      "Android",
+      "Bitwarden",
+      "Discourse",
+      "Drupal",
+      "Element",
+      "F-Droid",
+      "Firefox",
+      "GNOME",
+      "Joplin",
+      "KeePassXC",
+      "LibreOffice",
+      "Mattermost",
+      "Odoo",
+      "OpenStreetMap",
+      "qBittorrent",
+      "Signal",
+      "Transmission",
+      "VLC",
+      "WordPress"
+     ]
+    }
+   ]
+  },
+  {
+   "en": "Install",
+   "group": "Buttons and actions",
+   "projects": 17,
+   "forms": [
+    {
+     "vi": "Cài đặt",
+     "projects": 17,
+     "by": [
+      "Android",
+      "Discourse",
+      "Drupal",
+      "F-Droid",
+      "Firefox",
+      "GNOME",
+      "Jellyfin",
+      "Joplin",
+      "LibreOffice",
+      "Mattermost",
+      "NewPipe",
+      "Nextcloud",
+      "Odoo",
+      "Signal",
+      "Thunderbird for Android",
+      "VLC",
+      "WordPress"
+     ]
+    }
+   ]
+  },
+  {
+   "en": "Enable",
+   "group": "Buttons and actions",
+   "projects": 20,
+   "forms": [
+    {
+     "vi": "Bật",
+     "projects": 15,
+     "by": [
+      "Android",
+      "Drupal",
+      "Element",
+      "Firefox",
+      "GNOME",
+      "Jellyfin",
+      "Joplin",
+      "KDE",
+      "KeePassXC",
+      "LibreOffice",
+      "Mastodon",
+      "Mattermost",
+      "Nextcloud",
+      "OBS Studio",
+      "Odoo"
+     ]
+    },
+    {
+     "vi": "Cho phép",
+     "projects": 2,
+     "by": [
+      "VLC",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "Kích hoạt",
+     "projects": 2,
+     "by": [
+      "Discourse",
+      "Wikipedia app"
+     ]
+    },
+    {
+     "vi": "Bật lên",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Disable",
+   "group": "Buttons and actions",
+   "projects": 19,
+   "forms": [
+    {
+     "vi": "Tắt",
+     "projects": 15,
+     "by": [
+      "Android",
+      "Audacity",
+      "Drupal",
+      "Element",
+      "Firefox",
+      "GNOME",
+      "Jellyfin",
+      "KeePassXC",
+      "LibreOffice",
+      "Mastodon",
+      "Mattermost",
+      "Nextcloud",
+      "OBS Studio",
+      "Odoo",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "Vô hiệu hóa",
+     "projects": 2,
+     "by": [
+      "Discourse",
+      "F-Droid"
+     ]
+    },
+    {
+     "vi": "Hủy kích hoạt",
+     "projects": 1
+    },
+    {
+     "vi": "Vô hiệu",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Open",
+   "group": "Buttons and actions",
+   "projects": 23,
+   "forms": [
+    {
+     "vi": "Mở",
+     "projects": 22,
+     "by": [
+      "Android",
+      "Audacity",
+      "Bitwarden",
+      "Drupal",
+      "Element",
+      "F-Droid",
+      "Firefox",
+      "GIMP",
+      "GNOME",
+      "Joplin",
+      "KDE",
+      "KeePassXC",
+      "LibreOffice",
+      "Mattermost",
+      "Odoo",
+      "OpenStreetMap",
+      "qBittorrent",
+      "Transmission",
+      "VLC",
+      "Wikipedia app",
+      "WordPress",
+      "Zulip"
+     ]
+    },
+    {
+     "vi": "Xem lại",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Print",
+   "group": "Buttons and actions",
+   "projects": 11,
+   "forms": [
+    {
+     "vi": "In",
+     "projects": 10,
+     "by": [
+      "Discourse",
+      "Firefox",
+      "GNOME",
+      "Jellyfin",
+      "Joplin",
+      "LibreOffice",
+      "MediaWiki",
+      "Odoo",
+      "VLC",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "In ra",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Import",
+   "group": "Buttons and actions",
+   "projects": 18,
+   "forms": [
+    {
+     "vi": "Nhập",
+     "projects": 15,
+     "by": [
+      "Audacity",
+      "Bitwarden",
+      "Discourse",
+      "Element",
+      "GIMP",
+      "GNOME",
+      "KeePassXC",
+      "LibreOffice",
+      "Mastodon",
+      "MediaWiki",
+      "NewPipe",
+      "OBS Studio",
+      "Odoo",
+      "qBittorrent",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "Nhập dữ liệu",
+     "projects": 1
+    },
+    {
+     "vi": "Nhập vào",
+     "projects": 1
+    },
+    {
+     "vi": "Xuất",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Export",
+   "group": "Buttons and actions",
+   "projects": 20,
+   "forms": [
+    {
+     "vi": "Xuất",
+     "projects": 18,
+     "by": [
+      "Audacity",
+      "Bitwarden",
+      "Discourse",
+      "Drupal",
+      "Element",
+      "GIMP",
+      "KeePassXC",
+      "LibreOffice",
+      "Mastodon",
+      "Mattermost",
+      "MediaWiki",
+      "OBS Studio",
+      "Odoo",
+      "OpenStreetMap",
+      "qBittorrent",
+      "Thunderbird for Android",
+      "Wikipedia app",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "Nhập",
+     "projects": 1
+    },
+    {
+     "vi": "Xuất dữ liệu",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Download",
+   "group": "Buttons and actions",
+   "projects": 22,
+   "forms": [
+    {
+     "vi": "Tải xuống",
+     "projects": 13,
+     "by": [
+      "Bitwarden",
+      "Discourse",
+      "Element",
+      "F-Droid",
+      "Joplin",
+      "KeePassXC",
+      "Mattermost",
+      "NewPipe",
+      "Odoo",
+      "Signal",
+      "Transmission",
+      "WordPress",
+      "Zulip"
+     ]
+    },
+    {
+     "vi": "Tải về",
+     "projects": 9,
+     "by": [
+      "AntennaPod",
+      "Audacity",
+      "Drupal",
+      "Jellyfin",
+      "MediaWiki",
+      "Nextcloud",
+      "OpenStreetMap",
+      "qBittorrent",
+      "Wikipedia app"
+     ]
+    }
+   ]
+  },
+  {
+   "en": "Upload",
+   "group": "Buttons and actions",
+   "projects": 17,
+   "forms": [
+    {
+     "vi": "Tải lên",
+     "projects": 17,
+     "by": [
+      "Bitwarden",
+      "Discourse",
+      "Drupal",
+      "Element",
+      "Jellyfin",
+      "KDE",
+      "KeePassXC",
+      "Mastodon",
+      "Mattermost",
+      "MediaWiki",
+      "Nextcloud",
+      "OBS Studio",
+      "Odoo",
+      "OpenStreetMap",
+      "qBittorrent",
+      "Signal",
+      "WordPress"
+     ]
+    }
+   ]
+  },
+  {
+   "en": "Share",
+   "group": "Buttons and actions",
+   "projects": 21,
+   "forms": [
+    {
+     "vi": "Chia sẻ",
+     "projects": 20,
+     "by": [
+      "Android",
+      "Discourse",
+      "Element",
+      "F-Droid",
+      "Firefox",
+      "Jellyfin",
+      "Joplin",
+      "KDE",
+      "KeePassXC",
+      "Mastodon",
+      "Mattermost",
+      "MediaWiki",
+      "NewPipe",
+      "Nextcloud",
+      "Odoo",
+      "OpenStreetMap",
+      "Signal",
+      "Thunderbird for Android",
+      "Wikipedia app",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "Share",
+     "projects": 1,
+     "sameAsEnglish": true
+    }
+   ]
+  },
+  {
+   "en": "Send",
+   "group": "Buttons and actions",
+   "projects": 16,
+   "forms": [
+    {
+     "vi": "Gửi",
+     "projects": 15,
+     "by": [
+      "Android",
+      "Audacity",
+      "Discourse",
+      "Element",
+      "GNOME",
+      "Jellyfin",
+      "LibreOffice",
+      "Mastodon",
+      "Mattermost",
+      "MediaWiki",
+      "Odoo",
+      "OpenStreetMap",
+      "Signal",
+      "Thunderbird for Android",
+      "Zulip"
+     ]
+    },
+    {
+     "vi": "Send",
+     "projects": 1,
+     "sameAsEnglish": true
+    }
+   ]
+  },
+  {
+   "en": "Reply",
+   "group": "Buttons and actions",
+   "projects": 13,
+   "forms": [
+    {
+     "vi": "Trả lời",
+     "projects": 11,
+     "by": [
+      "Android",
+      "Discourse",
+      "GNOME",
+      "Mastodon",
+      "Mattermost",
+      "Odoo",
+      "OpenStreetMap",
+      "Signal",
+      "Thunderbird for Android",
+      "Wikipedia app",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "Phản hồi",
+     "projects": 2,
+     "by": [
+      "Drupal",
+      "Element"
+     ]
+    }
+   ]
+  },
+  {
+   "en": "Forward",
+   "group": "Buttons and actions",
+   "projects": 14,
+   "forms": [
+    {
+     "vi": "Chuyển tiếp",
+     "projects": 6,
+     "by": [
+      "Discourse",
+      "Element",
+      "GNOME",
+      "Signal",
+      "Thunderbird for Android",
+      "Wikipedia app"
+     ]
+    },
+    {
+     "vi": "Tiến",
+     "projects": 2,
+     "by": [
+      "Firefox",
+      "KDE"
+     ]
+    },
+    {
+     "vi": "Phía trước",
+     "projects": 1
+    },
+    {
+     "vi": "Tiến lên",
+     "projects": 1
+    },
+    {
+     "vi": "Tiến tới",
+     "projects": 1
+    },
+    {
+     "vi": "Tiếp theo",
+     "projects": 1
+    },
+    {
+     "vi": "Tới",
+     "projects": 1
+    },
+    {
+     "vi": "Tua đi",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Rename",
+   "group": "Buttons and actions",
+   "projects": 15,
+   "forms": [
+    {
+     "vi": "Đổi tên",
+     "projects": 12,
+     "by": [
+      "Android",
+      "GNOME",
+      "Jellyfin",
+      "Joplin",
+      "KDE",
+      "Mattermost",
+      "MediaWiki",
+      "NewPipe",
+      "Nextcloud",
+      "OBS Studio",
+      "qBittorrent",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "Đặt lại tên",
+     "projects": 2,
+     "by": [
+      "Audacity",
+      "Element"
+     ]
+    },
+    {
+     "vi": "Thay tên",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Move",
+   "group": "Buttons and actions",
+   "projects": 13,
+   "forms": [
+    {
+     "vi": "Di chuyển",
+     "projects": 9,
+     "by": [
+      "Bitwarden",
+      "Drupal",
+      "GIMP",
+      "GNOME",
+      "KeePassXC",
+      "LibreOffice",
+      "MediaWiki",
+      "Thunderbird for Android",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "Chuyển",
+     "projects": 2,
+     "by": [
+      "Android",
+      "Nextcloud"
+     ]
+    },
+    {
+     "vi": "Bút toán",
+     "projects": 1
+    },
+    {
+     "vi": "Nước đi",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Show",
+   "group": "Buttons and actions",
+   "projects": 16,
+   "forms": [
+    {
+     "vi": "Hiện",
+     "projects": 10,
+     "by": [
+      "Drupal",
+      "Element",
+      "GNOME",
+      "LibreOffice",
+      "Mastodon",
+      "MediaWiki",
+      "OBS Studio",
+      "OpenStreetMap",
+      "Transmission",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "Hiển thị",
+     "projects": 6,
+     "by": [
+      "Android",
+      "Audacity",
+      "Discourse",
+      "KeePassXC",
+      "Mattermost",
+      "qBittorrent"
+     ]
+    }
+   ]
+  },
+  {
+   "en": "Hide",
+   "group": "Buttons and actions",
+   "projects": 18,
+   "forms": [
+    {
+     "vi": "Ẩn",
+     "projects": 18,
+     "by": [
+      "Android",
+      "Bitwarden",
+      "Discourse",
+      "F-Droid",
+      "GNOME",
+      "Jellyfin",
+      "KDE",
+      "KeePassXC",
+      "LibreOffice",
+      "Mastodon",
+      "MediaWiki",
+      "Nextcloud",
+      "OBS Studio",
+      "Odoo",
+      "OpenStreetMap",
+      "qBittorrent",
+      "Signal",
+      "WordPress"
+     ]
+    }
+   ]
+  },
+  {
+   "en": "View",
+   "group": "Buttons and actions",
+   "projects": 26,
+   "forms": [
+    {
+     "vi": "Xem",
+     "projects": 19,
+     "by": [
+      "Android",
+      "Audacity",
+      "Bitwarden",
+      "Discourse",
+      "Django",
+      "Drupal",
+      "Element",
+      "GIMP",
+      "GNOME",
+      "KDE",
+      "KeePassXC",
+      "LibreOffice",
+      "Mattermost",
+      "MediaWiki",
+      "Nextcloud",
+      "qBittorrent",
+      "Signal",
+      "Wikipedia app",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "Hiển thị",
+     "projects": 3,
+     "by": [
+      "Firefox",
+      "OBS Studio",
+      "Thunderbird for Android"
+     ]
+    },
+    {
+     "vi": "Chế độ hiển thị",
+     "projects": 1
+    },
+    {
+     "vi": "Chế độ xem",
+     "projects": 1
+    },
+    {
+     "vi": "Chi tiết",
+     "projects": 1
+    },
+    {
+     "vi": "Giao diện",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Preview",
+   "group": "Buttons and actions",
+   "projects": 20,
+   "forms": [
+    {
+     "vi": "Xem trước",
+     "projects": 15,
+     "by": [
+      "Android",
+      "Audacity",
+      "Discourse",
+      "Drupal",
+      "GNOME",
+      "Jellyfin",
+      "KeePassXC",
+      "Mattermost",
+      "MediaWiki",
+      "OBS Studio",
+      "Odoo",
+      "OpenStreetMap",
+      "qBittorrent",
+      "Signal",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "Xem thử",
+     "projects": 4,
+     "by": [
+      "GIMP",
+      "KDE",
+      "LibreOffice",
+      "Wikipedia app"
+     ]
+    },
+    {
+     "vi": "Xem qua",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Show more",
+   "group": "Buttons and actions",
+   "projects": 10,
+   "forms": [
+    {
+     "vi": "Hiển thị thêm",
+     "projects": 3,
+     "by": [
+      "Bitwarden",
+      "Jellyfin",
+      "Mattermost"
+     ]
+    },
+    {
+     "vi": "Cho xem nhiều hơn",
+     "projects": 2,
+     "by": [
+      "Element",
+      "Zulip"
+     ]
+    },
+    {
+     "vi": "Hiện nhiều hơn",
+     "projects": 2,
+     "by": [
+      "Firefox",
+      "NewPipe"
+     ]
+    },
+    {
+     "vi": "Hiện thêm",
+     "projects": 2,
+     "by": [
+      "Android",
+      "Mastodon"
+     ]
+    },
+    {
+     "vi": "Thêm",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Learn more",
+   "group": "Buttons and actions",
+   "projects": 20,
+   "forms": [
+    {
+     "vi": "Tìm hiểu thêm",
+     "projects": 17,
+     "by": [
+      "Android",
+      "Audacity",
+      "Bitwarden",
+      "Discourse",
+      "Element",
+      "Firefox",
+      "GNOME",
+      "Jellyfin",
+      "LibreOffice",
+      "Mastodon",
+      "Mattermost",
+      "Odoo",
+      "OpenStreetMap",
+      "Signal",
+      "Thunderbird for Android",
+      "Wikipedia app",
+      "Zulip"
+     ]
+    },
+    {
+     "vi": "Chi tiết",
+     "projects": 1
+    },
+    {
+     "vi": "Đọc nhiều hơn",
+     "projects": 1
+    },
+    {
+     "vi": "Xem thêm",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Play",
+   "group": "Buttons and actions",
+   "projects": 13,
+   "forms": [
+    {
+     "vi": "Phát",
+     "projects": 9,
+     "by": [
+      "Android",
+      "AntennaPod",
+      "Audacity",
+      "Firefox",
+      "GNOME",
+      "Jellyfin",
+      "KDE",
+      "Mastodon",
+      "NewPipe"
+     ]
+    },
+    {
+     "vi": "Bật",
+     "projects": 1
+    },
+    {
+     "vi": "Chạy",
+     "projects": 1
+    },
+    {
+     "vi": "Chơi",
+     "projects": 1
+    },
+    {
+     "vi": "Play",
+     "projects": 1,
+     "sameAsEnglish": true
+    }
+   ]
+  },
+  {
+   "en": "Pause",
+   "group": "Buttons and actions",
+   "projects": 15,
+   "forms": [
+    {
+     "vi": "Tạm dừng",
+     "projects": 10,
+     "by": [
+      "Android",
+      "AntennaPod",
+      "Firefox",
+      "Jellyfin",
+      "KDE",
+      "Mastodon",
+      "OBS Studio",
+      "Transmission",
+      "VLC",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "Dừng",
+     "projects": 2,
+     "by": [
+      "Audacity",
+      "NewPipe"
+     ]
+    },
+    {
+     "vi": "Pause",
+     "projects": 2,
+     "sameAsEnglish": true,
+     "by": [
+      "GNOME",
+      "Odoo"
+     ]
+    },
+    {
+     "vi": "Tạm ngừng",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Stop",
+   "group": "Buttons and actions",
+   "projects": 13,
+   "forms": [
+    {
+     "vi": "Dừng",
+     "projects": 9,
+     "by": [
+      "Android",
+      "Audacity",
+      "Element",
+      "Firefox",
+      "GNOME",
+      "KDE",
+      "LibreOffice",
+      "NewPipe",
+      "qBittorrent"
+     ]
+    },
+    {
+     "vi": "Dừng lại",
+     "projects": 2,
+     "by": [
+      "Joplin",
+      "VLC"
+     ]
+    },
+    {
+     "vi": "Ngưng",
+     "projects": 1
+    },
+    {
+     "vi": "Stop",
+     "projects": 1,
+     "sameAsEnglish": true
+    }
+   ]
+  },
+  {
+   "en": "Start",
+   "group": "Buttons and actions",
+   "projects": 12,
+   "forms": [
+    {
+     "vi": "Bắt đầu",
+     "projects": 10,
+     "by": [
+      "Android",
+      "Audacity",
+      "Element",
+      "GNOME",
+      "Jellyfin",
+      "NewPipe",
+      "OpenStreetMap",
+      "Signal",
+      "Transmission",
+      "VLC"
+     ]
+    },
+    {
+     "vi": "Chạy",
+     "projects": 1
+    },
+    {
+     "vi": "Đầu",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Archive",
+   "group": "Buttons and actions",
+   "projects": 10,
+   "forms": [
+    {
+     "vi": "Lưu trữ",
+     "projects": 9,
+     "by": [
+      "Android",
+      "Bitwarden",
+      "Discourse",
+      "Mattermost",
+      "Odoo",
+      "Signal",
+      "Thunderbird for Android",
+      "Wikipedia app",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "Nén",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Restore",
+   "group": "Buttons and actions",
+   "projects": 13,
+   "forms": [
+    {
+     "vi": "Khôi phục",
+     "projects": 9,
+     "by": [
+      "Android",
+      "Bitwarden",
+      "Discourse",
+      "Firefox",
+      "Jellyfin",
+      "Joplin",
+      "KeePassXC",
+      "Mastodon",
+      "Mattermost"
+     ]
+    },
+    {
+     "vi": "Phục hồi",
+     "projects": 2,
+     "by": [
+      "GNOME",
+      "LibreOffice"
+     ]
+    },
+    {
+     "vi": "Hồi phục",
+     "projects": 1
+    },
+    {
+     "vi": "Khôi phục lại",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Block",
+   "group": "Buttons and actions",
+   "projects": 8,
+   "forms": [
+    {
+     "vi": "Chặn",
+     "projects": 4,
+     "by": [
+      "Bitwarden",
+      "Firefox",
+      "Mastodon",
+      "Signal"
+     ]
+    },
+    {
+     "vi": "Khối",
+     "projects": 2,
+     "by": [
+      "Drupal",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "Cấm",
+     "projects": 1
+    },
+    {
+     "vi": "Khóa",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Mute",
+   "group": "Buttons and actions",
+   "projects": 16,
+   "forms": [
+    {
+     "vi": "Tắt tiếng",
+     "projects": 8,
+     "by": [
+      "Android",
+      "Audacity",
+      "Firefox",
+      "Jellyfin",
+      "NewPipe",
+      "OBS Studio",
+      "Signal",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "Phớt lờ",
+     "projects": 2,
+     "by": [
+      "Discourse",
+      "Mastodon"
+     ]
+    },
+    {
+     "vi": "Im lặng",
+     "projects": 1
+    },
+    {
+     "vi": "Không làm phiền",
+     "projects": 1
+    },
+    {
+     "vi": "Mute",
+     "projects": 1,
+     "sameAsEnglish": true
+    },
+    {
+     "vi": "Tắt",
+     "projects": 1
+    },
+    {
+     "vi": "Tắt âm thanh",
+     "projects": 1
+    },
+    {
+     "vi": "Tắt thông báo",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Unmute",
+   "group": "Buttons and actions",
+   "projects": 16,
+   "forms": [
+    {
+     "vi": "Bật tiếng",
+     "projects": 9,
+     "by": [
+      "Android",
+      "Element",
+      "Firefox",
+      "Jellyfin",
+      "NewPipe",
+      "OBS Studio",
+      "OpenStreetMap",
+      "WordPress",
+      "Zulip"
+     ]
+    },
+    {
+     "vi": "Bỏ tắt tiếng",
+     "projects": 2,
+     "by": [
+      "Odoo",
+      "Signal"
+     ]
+    },
+    {
+     "vi": "Bật",
+     "projects": 1
+    },
+    {
+     "vi": "Bỏ ẩn",
+     "projects": 1
+    },
+    {
+     "vi": "Bỏ im lặng",
+     "projects": 1
+    },
+    {
+     "vi": "Bỏ phớt lờ",
+     "projects": 1
+    },
+    {
+     "vi": "Mở âm thanh",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Report",
+   "group": "Buttons and actions",
+   "projects": 11,
+   "forms": [
+    {
+     "vi": "Báo cáo",
+     "projects": 10,
+     "by": [
+      "Android",
+      "Firefox",
+      "LibreOffice",
+      "Mastodon",
+      "Mattermost",
+      "NewPipe",
+      "Odoo",
+      "OpenStreetMap",
+      "Signal",
+      "Wikipedia app"
+     ]
+    },
+    {
+     "vi": "Bản báo cáo",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Zoom in",
+   "group": "Buttons and actions",
+   "projects": 14,
+   "forms": [
+    {
+     "vi": "Phóng to",
+     "projects": 14,
+     "by": [
+      "Android",
+      "Audacity",
+      "Element",
+      "Firefox",
+      "GIMP",
+      "GNOME",
+      "Joplin",
+      "KDE",
+      "LibreOffice",
+      "Mattermost",
+      "OBS Studio",
+      "OpenStreetMap",
+      "VLC",
+      "Wikipedia app"
+     ]
+    }
+   ]
+  },
+  {
+   "en": "Zoom out",
+   "group": "Buttons and actions",
+   "projects": 15,
+   "forms": [
+    {
+     "vi": "Thu nhỏ",
+     "projects": 13,
+     "by": [
+      "Android",
+      "Audacity",
+      "Element",
+      "Firefox",
+      "GIMP",
+      "GNOME",
+      "Joplin",
+      "KDE",
+      "LibreOffice",
+      "Mattermost",
+      "OBS Studio",
+      "OpenStreetMap",
+      "Wikipedia app"
+     ]
+    },
+    {
+     "vi": "Phóng nhỏ",
+     "projects": 1
+    },
+    {
+     "vi": "Thu nhỏ lại",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Accept",
+   "group": "Buttons and actions",
+   "projects": 13,
+   "forms": [
+    {
+     "vi": "Chấp nhận",
+     "projects": 10,
+     "by": [
+      "Discourse",
+      "GNOME",
+      "Joplin",
+      "LibreOffice",
+      "Mastodon",
+      "Mattermost",
+      "NewPipe",
+      "Odoo",
+      "Signal",
+      "Wikipedia app"
+     ]
+    },
+    {
+     "vi": "Đồng ý",
+     "projects": 3,
+     "by": [
+      "Android",
+      "Element",
+      "Nextcloud"
+     ]
+    }
+   ]
+  },
+  {
+   "en": "Allow",
+   "group": "Buttons and actions",
+   "projects": 13,
+   "forms": [
+    {
+     "vi": "Cho phép",
+     "projects": 13,
+     "by": [
+      "Android",
+      "Audacity",
+      "Bitwarden",
+      "Discourse",
+      "Drupal",
+      "F-Droid",
+      "Firefox",
+      "GNOME",
+      "Mastodon",
+      "Mattermost",
+      "Signal",
+      "Wikipedia app",
+      "WordPress"
+     ]
+    }
+   ]
+  },
+  {
+   "en": "Ignore",
+   "group": "Buttons and actions",
+   "projects": 11,
+   "forms": [
+    {
+     "vi": "Bỏ qua",
+     "projects": 10,
+     "by": [
+      "Bitwarden",
+      "Discourse",
+      "Drupal",
+      "GNOME",
+      "Joplin",
+      "LibreOffice",
+      "Mastodon",
+      "OpenStreetMap",
+      "VLC",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "Tảng lờ",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Dismiss",
+   "group": "Buttons and actions",
+   "projects": 14,
+   "forms": [
+    {
+     "vi": "Bỏ qua",
+     "projects": 9,
+     "by": [
+      "Element",
+      "Firefox",
+      "Joplin",
+      "Mastodon",
+      "Mattermost",
+      "NewPipe",
+      "Odoo",
+      "Signal",
+      "Wikipedia app"
+     ]
+    },
+    {
+     "vi": "Đóng",
+     "projects": 2,
+     "by": [
+      "Android",
+      "Bitwarden"
+     ]
+    },
+    {
+     "vi": "Hủy",
+     "projects": 1
+    },
+    {
+     "vi": "Hủy bỏ",
+     "projects": 1
+    },
+    {
+     "vi": "Tắt thông báo",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Quit",
+   "group": "Buttons and actions",
+   "projects": 8,
+   "forms": [
+    {
+     "vi": "Thoát",
+     "projects": 8,
+     "by": [
+      "GIMP",
+      "GNOME",
+      "Joplin",
+      "KDE",
+      "KeePassXC",
+      "Transmission",
+      "VLC",
+      "Wikipedia app"
+     ]
+    }
+   ]
+  },
+  {
+   "en": "Copy link",
+   "group": "Buttons and actions",
+   "projects": 10,
+   "forms": [
+    {
+     "vi": "Sao chép liên kết",
+     "projects": 7,
+     "by": [
+      "Bitwarden",
+      "Element",
+      "F-Droid",
+      "Firefox",
+      "Mastodon",
+      "Mattermost",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "Sao chép link",
+     "projects": 2,
+     "by": [
+      "Discourse",
+      "Zulip"
+     ]
+    },
+    {
+     "vi": "Sao chép đường dẫn",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Expand",
+   "group": "Buttons and actions",
+   "projects": 12,
+   "forms": [
+    {
+     "vi": "Mở rộng",
+     "projects": 11,
+     "by": [
+      "Android",
+      "AntennaPod",
+      "Audacity",
+      "Discourse",
+      "Element",
+      "F-Droid",
+      "GNOME",
+      "LibreOffice",
+      "Odoo",
+      "Signal",
+      "VLC"
+     ]
+    },
+    {
+     "vi": "Hiện",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Collapse",
+   "group": "Buttons and actions",
+   "projects": 11,
+   "forms": [
+    {
+     "vi": "Thu gọn",
+     "projects": 5,
+     "by": [
+      "Android",
+      "Discourse",
+      "Drupal",
+      "F-Droid",
+      "Signal"
+     ]
+    },
+    {
+     "vi": "Ẩn",
+     "projects": 1
+    },
+    {
+     "vi": "Co lại",
+     "projects": 1
+    },
+    {
+     "vi": "Phân mãnh",
+     "projects": 1
+    },
+    {
+     "vi": "Tắt đi",
+     "projects": 1
+    },
+    {
+     "vi": "Thu hẹp",
+     "projects": 1
+    },
+    {
+     "vi": "Xổ ra",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Account",
+   "group": "Account and sign-in",
+   "projects": 11,
+   "forms": [
+    {
+     "vi": "Tài khoản",
+     "projects": 10,
+     "by": [
+      "Android",
+      "Audacity",
+      "Discourse",
+      "Element",
+      "Firefox",
+      "GNOME",
+      "Mastodon",
+      "Odoo",
+      "Wikipedia app",
+      "Zulip"
+     ]
+    },
+    {
+     "vi": "Account",
+     "projects": 1,
+     "sameAsEnglish": true
+    }
+   ]
+  },
+  {
+   "en": "Profile",
+   "group": "Account and sign-in",
+   "projects": 13,
+   "forms": [
+    {
+     "vi": "Hồ sơ",
+     "projects": 11,
+     "by": [
+      "Audacity",
+      "Discourse",
+      "Element",
+      "GIMP",
+      "Jellyfin",
+      "LibreOffice",
+      "Mattermost",
+      "Nextcloud",
+      "Signal",
+      "VLC",
+      "Zulip"
+     ]
+    },
+    {
+     "vi": "Cấu hình",
+     "projects": 1
+    },
+    {
+     "vi": "Profile",
+     "projects": 1,
+     "sameAsEnglish": true
+    }
+   ]
+  },
+  {
+   "en": "Username",
+   "group": "Account and sign-in",
+   "projects": 25,
+   "forms": [
+    {
+     "vi": "Tên người dùng",
+     "projects": 16,
+     "by": [
+      "Android",
+      "Discourse",
+      "Drupal",
+      "F-Droid",
+      "GNOME",
+      "KDE",
+      "KeePassXC",
+      "LibreOffice",
+      "Mattermost",
+      "MediaWiki",
+      "qBittorrent",
+      "Signal",
+      "Transmission",
+      "VLC",
+      "Wikipedia app",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "Tên đăng nhập",
+     "projects": 7,
+     "by": [
+      "Bitwarden",
+      "Django",
+      "Element",
+      "Firefox",
+      "Jellyfin",
+      "OBS Studio",
+      "Odoo"
+     ]
+    },
+    {
+     "vi": "Tài khoản",
+     "projects": 1
+    },
+    {
+     "vi": "Tên tài khoản",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Password",
+   "group": "Account and sign-in",
+   "projects": 26,
+   "forms": [
+    {
+     "vi": "Mật khẩu",
+     "projects": 26,
+     "by": [
+      "Android",
+      "Bitwarden",
+      "Discourse",
+      "Django",
+      "Drupal",
+      "Element",
+      "F-Droid",
+      "Firefox",
+      "GNOME",
+      "Jellyfin",
+      "Joplin",
+      "KeePassXC",
+      "LibreOffice",
+      "Mastodon",
+      "Mattermost",
+      "MediaWiki",
+      "Nextcloud",
+      "OBS Studio",
+      "Odoo",
+      "OpenStreetMap",
+      "qBittorrent",
+      "Transmission",
+      "VLC",
+      "Wikipedia app",
+      "WordPress",
+      "Zulip"
+     ]
+    }
+   ]
+  },
+  {
+   "en": "New password",
+   "group": "Account and sign-in",
+   "projects": 12,
+   "forms": [
+    {
+     "vi": "Mật khẩu mới",
+     "projects": 11,
+     "by": [
+      "Bitwarden",
+      "Django",
+      "Element",
+      "GNOME",
+      "Jellyfin",
+      "Mattermost",
+      "MediaWiki",
+      "Nextcloud",
+      "Odoo",
+      "Wikipedia app",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "New password",
+     "projects": 1,
+     "sameAsEnglish": true
+    }
+   ]
+  },
+  {
+   "en": "Confirm password",
+   "group": "Account and sign-in",
+   "projects": 13,
+   "forms": [
+    {
+     "vi": "Xác nhận mật khẩu",
+     "projects": 10,
+     "by": [
+      "Bitwarden",
+      "Drupal",
+      "Element",
+      "Joplin",
+      "KeePassXC",
+      "LibreOffice",
+      "Mattermost",
+      "Odoo",
+      "OpenStreetMap",
+      "Zulip"
+     ]
+    },
+    {
+     "vi": "Nhập lại mật khẩu",
+     "projects": 1
+    },
+    {
+     "vi": "Xác nhận lại mật khẩu",
+     "projects": 1
+    },
+    {
+     "vi": "Xác nhận mật khẩu mới",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Change password",
+   "group": "Account and sign-in",
+   "projects": 10,
+   "forms": [
+    {
+     "vi": "Đổi mật khẩu",
+     "projects": 6,
+     "by": [
+      "Django",
+      "Element",
+      "GNOME",
+      "LibreOffice",
+      "MediaWiki",
+      "Zulip"
+     ]
+    },
+    {
+     "vi": "Thay đổi mật khẩu",
+     "projects": 3,
+     "by": [
+      "Android",
+      "KeePassXC",
+      "Odoo"
+     ]
+    },
+    {
+     "vi": "Change password",
+     "projects": 1,
+     "sameAsEnglish": true
+    }
+   ]
+  },
+  {
+   "en": "Log in",
+   "group": "Account and sign-in",
+   "projects": 13,
+   "forms": [
+    {
+     "vi": "Đăng nhập",
+     "projects": 13,
+     "by": [
+      "Bitwarden",
+      "Discourse",
+      "Django",
+      "Drupal",
+      "Mastodon",
+      "Mattermost",
+      "MediaWiki",
+      "Nextcloud",
+      "Odoo",
+      "OpenStreetMap",
+      "Wikipedia app",
+      "WordPress",
+      "Zulip"
+     ]
+    }
+   ]
+  },
+  {
+   "en": "Login",
+   "group": "Account and sign-in",
+   "projects": 8,
+   "forms": [
+    {
+     "vi": "Đăng nhập",
+     "projects": 7,
+     "by": [
+      "Discourse",
+      "Jellyfin",
+      "Mastodon",
+      "Nextcloud",
+      "Odoo",
+      "Wikipedia app",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "Login",
+     "projects": 1,
+     "sameAsEnglish": true
+    }
+   ]
+  },
+  {
+   "en": "Log out",
+   "group": "Account and sign-in",
+   "projects": 12,
+   "forms": [
+    {
+     "vi": "Đăng xuất",
+     "projects": 11,
+     "by": [
+      "Bitwarden",
+      "Discourse",
+      "Drupal",
+      "GNOME",
+      "Mattermost",
+      "MediaWiki",
+      "Odoo",
+      "OpenStreetMap",
+      "Wikipedia app",
+      "WordPress",
+      "Zulip"
+     ]
+    },
+    {
+     "vi": "Thoát",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Sign up",
+   "group": "Account and sign-in",
+   "projects": 8,
+   "forms": [
+    {
+     "vi": "Đăng ký",
+     "projects": 7,
+     "by": [
+      "Bitwarden",
+      "Discourse",
+      "Element",
+      "Firefox",
+      "Mastodon",
+      "WordPress",
+      "Zulip"
+     ]
+    },
+    {
+     "vi": "Mở tài khoản",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Register",
+   "group": "Account and sign-in",
+   "projects": 8,
+   "forms": [
+    {
+     "vi": "Đăng ký",
+     "projects": 8,
+     "by": [
+      "Discourse",
+      "Drupal",
+      "Element",
+      "KeePassXC",
+      "Mastodon",
+      "OpenStreetMap",
+      "qBittorrent",
+      "WordPress"
+     ]
+    }
+   ]
+  },
+  {
+   "en": "Email",
+   "group": "Account and sign-in",
+   "projects": 17,
+   "forms": [
+    {
+     "vi": "Email",
+     "projects": 11,
+     "sameAsEnglish": true,
+     "by": [
+      "Android",
+      "Bitwarden",
+      "Discourse",
+      "Django",
+      "LibreOffice",
+      "Mastodon",
+      "Mattermost",
+      "Odoo",
+      "Signal",
+      "WordPress",
+      "Zulip"
+     ]
+    },
+    {
+     "vi": "Thư điện tử",
+     "projects": 6,
+     "by": [
+      "Drupal",
+      "Element",
+      "GNOME",
+      "MediaWiki",
+      "Nextcloud",
+      "OpenStreetMap"
+     ]
+    }
+   ]
+  },
+  {
+   "en": "Email address",
+   "group": "Account and sign-in",
+   "projects": 14,
+   "forms": [
+    {
+     "vi": "Địa chỉ email",
+     "projects": 9,
+     "by": [
+      "Android",
+      "Bitwarden",
+      "Discourse",
+      "Django",
+      "LibreOffice",
+      "Mastodon",
+      "Mattermost",
+      "Odoo",
+      "Thunderbird for Android"
+     ]
+    },
+    {
+     "vi": "Địa chỉ thư điện tử",
+     "projects": 4,
+     "by": [
+      "Drupal",
+      "Element",
+      "MediaWiki",
+      "Nextcloud"
+     ]
+    },
+    {
+     "vi": "Địa chỉ thư",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Name",
+   "group": "Account and sign-in",
+   "projects": 28,
+   "forms": [
+    {
+     "vi": "Tên",
+     "projects": 28,
+     "by": [
+      "Android",
+      "Audacity",
+      "Bitwarden",
+      "Discourse",
+      "Django",
+      "Drupal",
+      "Element",
+      "F-Droid",
+      "Firefox",
+      "GIMP",
+      "GNOME",
+      "Jellyfin",
+      "KDE",
+      "KeePassXC",
+      "LibreOffice",
+      "Mastodon",
+      "Mattermost",
+      "MediaWiki",
+      "NewPipe",
+      "Nextcloud",
+      "OBS Studio",
+      "Odoo",
+      "OpenStreetMap",
+      "qBittorrent",
+      "Transmission",
+      "VLC",
+      "WordPress",
+      "Zulip"
+     ]
+    }
+   ]
+  },
+  {
+   "en": "Address",
+   "group": "Account and sign-in",
+   "projects": 10,
+   "forms": [
+    {
+     "vi": "Địa chỉ",
+     "projects": 10,
+     "by": [
+      "Android",
+      "Bitwarden",
+      "Element",
+      "GNOME",
+      "KDE",
+      "Odoo",
+      "OpenStreetMap",
+      "Transmission",
+      "VLC",
+      "WordPress"
+     ]
+    }
+   ]
+  },
+  {
+   "en": "Website",
+   "group": "Account and sign-in",
+   "projects": 15,
+   "forms": [
+    {
+     "vi": "Trang web",
+     "projects": 10,
+     "by": [
+      "Bitwarden",
+      "Discourse",
+      "F-Droid",
+      "Firefox",
+      "GNOME",
+      "Jellyfin",
+      "NewPipe",
+      "Odoo",
+      "OpenStreetMap",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "Website",
+     "projects": 4,
+     "sameAsEnglish": true,
+     "by": [
+      "LibreOffice",
+      "Mastodon",
+      "Nextcloud",
+      "VLC"
+     ]
+    },
+    {
+     "vi": "Trang chủ",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Language",
+   "group": "Account and sign-in",
+   "projects": 28,
+   "forms": [
+    {
+     "vi": "Ngôn ngữ",
+     "projects": 27,
+     "by": [
+      "Android",
+      "Audacity",
+      "Bitwarden",
+      "Discourse",
+      "Drupal",
+      "F-Droid",
+      "Firefox",
+      "GIMP",
+      "GNOME",
+      "Jellyfin",
+      "Joplin",
+      "KeePassXC",
+      "LibreOffice",
+      "Mastodon",
+      "Mattermost",
+      "MediaWiki",
+      "NewPipe",
+      "Nextcloud",
+      "OBS Studio",
+      "Odoo",
+      "OpenStreetMap",
+      "qBittorrent",
+      "Thunderbird for Android",
+      "VLC",
+      "Wikipedia app",
+      "WordPress",
+      "Zulip"
+     ]
+    },
+    {
+     "vi": "Ngôn ngữ và khu vực",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Security",
+   "group": "Account and sign-in",
+   "projects": 13,
+   "forms": [
+    {
+     "vi": "Bảo mật",
+     "projects": 12,
+     "by": [
+      "Android",
+      "Bitwarden",
+      "Discourse",
+      "Firefox",
+      "GNOME",
+      "KeePassXC",
+      "LibreOffice",
+      "Mastodon",
+      "Mattermost",
+      "Nextcloud",
+      "Odoo",
+      "qBittorrent"
+     ]
+    },
+    {
+     "vi": "Security",
+     "projects": 1,
+     "sameAsEnglish": true
+    }
+   ]
+  },
+  {
+   "en": "Privacy",
+   "group": "Account and sign-in",
+   "projects": 14,
+   "forms": [
+    {
+     "vi": "Riêng tư",
+     "projects": 7,
+     "by": [
+      "GNOME",
+      "KeePassXC",
+      "Mastodon",
+      "qBittorrent",
+      "Thunderbird for Android",
+      "Transmission",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "Bảo mật",
+     "projects": 2,
+     "by": [
+      "F-Droid",
+      "Zulip"
+     ]
+    },
+    {
+     "vi": "Quyền riêng tư",
+     "projects": 2,
+     "by": [
+      "Android",
+      "Element"
+     ]
+    },
+    {
+     "vi": "Chế độ",
+     "projects": 1
+    },
+    {
+     "vi": "Chính sách bảo mật",
+     "projects": 1
+    },
+    {
+     "vi": "Privacy",
+     "projects": 1,
+     "sameAsEnglish": true
+    }
+   ]
+  },
+  {
+   "en": "Privacy policy",
+   "group": "Account and sign-in",
+   "projects": 15,
+   "forms": [
+    {
+     "vi": "Chính sách bảo mật",
+     "projects": 7,
+     "by": [
+      "Bitwarden",
+      "Discourse",
+      "LibreOffice",
+      "Mastodon",
+      "Mattermost",
+      "WordPress",
+      "Zulip"
+     ]
+    },
+    {
+     "vi": "Chính sách quyền riêng tư",
+     "projects": 3,
+     "by": [
+      "Audacity",
+      "MediaWiki",
+      "Odoo"
+     ]
+    },
+    {
+     "vi": "Chính sách riêng tư",
+     "projects": 2,
+     "by": [
+      "Firefox",
+      "Nextcloud"
+     ]
+    },
+    {
+     "vi": "Quy định về quyền riêng tư",
+     "projects": 2,
+     "by": [
+      "OpenStreetMap",
+      "Wikipedia app"
+     ]
+    },
+    {
+     "vi": "Điều khoản riêng tư",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "User",
+   "group": "Account and sign-in",
+   "projects": 19,
+   "forms": [
+    {
+     "vi": "Người dùng",
+     "projects": 14,
+     "by": [
+      "Android",
+      "Bitwarden",
+      "Django",
+      "Drupal",
+      "Element",
+      "GNOME",
+      "Jellyfin",
+      "KDE",
+      "Mattermost",
+      "Nextcloud",
+      "Odoo",
+      "OpenStreetMap",
+      "qBittorrent",
+      "VLC"
+     ]
+    },
+    {
+     "vi": "Thành viên",
+     "projects": 2,
+     "by": [
+      "Discourse",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "Địa chỉ Mastodon",
+     "projects": 1
+    },
+    {
+     "vi": "Người sử dụng",
+     "projects": 1
+    },
+    {
+     "vi": "Thành viên tải",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Users",
+   "group": "Account and sign-in",
+   "projects": 15,
+   "forms": [
+    {
+     "vi": "Người dùng",
+     "projects": 12,
+     "by": [
+      "Android",
+      "Bitwarden",
+      "Drupal",
+      "Element",
+      "GNOME",
+      "Jellyfin",
+      "Mattermost",
+      "NewPipe",
+      "Nextcloud",
+      "Odoo",
+      "OpenStreetMap",
+      "Zulip"
+     ]
+    },
+    {
+     "vi": "Người sử dụng",
+     "projects": 1
+    },
+    {
+     "vi": "Tài khoản",
+     "projects": 1
+    },
+    {
+     "vi": "Thành viên",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Members",
+   "group": "Account and sign-in",
+   "projects": 8,
+   "forms": [
+    {
+     "vi": "Thành viên",
+     "projects": 7,
+     "by": [
+      "Bitwarden",
+      "GNOME",
+      "Mattermost",
+      "Odoo",
+      "OpenStreetMap",
+      "Signal",
+      "Zulip"
+     ]
+    },
+    {
+     "vi": "Thành viên kênh",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Group",
+   "group": "Account and sign-in",
+   "projects": 17,
+   "forms": [
+    {
+     "vi": "Nhóm",
+     "projects": 16,
+     "by": [
+      "Android",
+      "Bitwarden",
+      "Discourse",
+      "Django",
+      "Drupal",
+      "GIMP",
+      "GNOME",
+      "KDE",
+      "KeePassXC",
+      "LibreOffice",
+      "Mastodon",
+      "MediaWiki",
+      "Nextcloud",
+      "Odoo",
+      "VLC",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "Tạo nhóm",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Groups",
+   "group": "Account and sign-in",
+   "projects": 10,
+   "forms": [
+    {
+     "vi": "Nhóm",
+     "projects": 8,
+     "by": [
+      "Bitwarden",
+      "Discourse",
+      "Drupal",
+      "KeePassXC",
+      "Mattermost",
+      "Nextcloud",
+      "Odoo",
+      "Signal"
+     ]
+    },
+    {
+     "vi": "Các nhóm",
+     "projects": 2,
+     "by": [
+      "Django",
+      "GIMP"
+     ]
+    }
+   ]
+  },
+  {
+   "en": "Role",
+   "group": "Account and sign-in",
+   "projects": 10,
+   "forms": [
+    {
+     "vi": "Vai trò",
+     "projects": 9,
+     "by": [
+      "Discourse",
+      "Drupal",
+      "GNOME",
+      "Jellyfin",
+      "Mastodon",
+      "Mattermost",
+      "Nextcloud",
+      "Odoo",
+      "Zulip"
+     ]
+    },
+    {
+     "vi": "Role",
+     "projects": 1,
+     "sameAsEnglish": true
+    }
+   ]
+  },
+  {
+   "en": "Permissions",
+   "group": "Account and sign-in",
+   "projects": 13,
+   "forms": [
+    {
+     "vi": "Quyền",
+     "projects": 9,
+     "by": [
+      "Android",
+      "Discourse",
+      "Django",
+      "Drupal",
+      "F-Droid",
+      "KDE",
+      "Mattermost",
+      "OpenStreetMap",
+      "Signal"
+     ]
+    },
+    {
+     "vi": "Quyền hạn",
+     "projects": 3,
+     "by": [
+      "Element",
+      "Firefox",
+      "GNOME"
+     ]
+    },
+    {
+     "vi": "Quyền truy cập",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Home",
+   "group": "Parts of an app",
+   "projects": 18,
+   "forms": [
+    {
+     "vi": "Trang chủ",
+     "projects": 7,
+     "by": [
+      "AntennaPod",
+      "Discourse",
+      "Django",
+      "Firefox",
+      "Jellyfin",
+      "Mastodon",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "Nhà",
+     "projects": 5,
+     "by": [
+      "Drupal",
+      "Element",
+      "KDE",
+      "Signal",
+      "Thunderbird for Android"
+     ]
+    },
+    {
+     "vi": "Home",
+     "projects": 2,
+     "sameAsEnglish": true,
+     "by": [
+      "Odoo",
+      "VLC"
+     ]
+    },
+    {
+     "vi": "Trang nhà",
+     "projects": 2,
+     "by": [
+      "Nextcloud",
+      "Wikipedia app"
+     ]
+    },
+    {
+     "vi": "Nhà riêng",
+     "projects": 1
+    },
+    {
+     "vi": "Thư mục riêng",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Menu",
+   "group": "Parts of an app",
+   "projects": 13,
+   "forms": [
+    {
+     "vi": "Menu",
+     "projects": 8,
+     "sameAsEnglish": true,
+     "by": [
+      "Android",
+      "Audacity",
+      "Drupal",
+      "Jellyfin",
+      "Mastodon",
+      "Odoo",
+      "VLC",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "Trình đơn",
+     "projects": 3,
+     "by": [
+      "GIMP",
+      "GNOME",
+      "KDE"
+     ]
+    },
+    {
+     "vi": "Bảng chọn",
+     "projects": 2,
+     "by": [
+      "OBS Studio",
+      "Wikipedia app"
+     ]
+    }
+   ]
+  },
+  {
+   "en": "Settings",
+   "group": "Parts of an app",
+   "projects": 27,
+   "forms": [
+    {
+     "vi": "Cài đặt",
+     "projects": 18,
+     "by": [
+      "Android",
+      "AntennaPod",
+      "Bitwarden",
+      "Discourse",
+      "Element",
+      "F-Droid",
+      "Firefox",
+      "GNOME",
+      "Jellyfin",
+      "KeePassXC",
+      "Mastodon",
+      "Mattermost",
+      "NewPipe",
+      "Odoo",
+      "qBittorrent",
+      "Signal",
+      "WordPress",
+      "Zulip"
+     ]
+    },
+    {
+     "vi": "Thiết lập",
+     "projects": 5,
+     "by": [
+      "Drupal",
+      "KDE",
+      "LibreOffice",
+      "Nextcloud",
+      "VLC"
+     ]
+    },
+    {
+     "vi": "Thiết đặt",
+     "projects": 2,
+     "by": [
+      "OBS Studio",
+      "Thunderbird for Android"
+     ]
+    },
+    {
+     "vi": "Tuỳ chọn",
+     "projects": 2,
+     "by": [
+      "Audacity",
+      "Wikipedia app"
+     ]
+    }
+   ]
+  },
+  {
+   "en": "Preferences",
+   "group": "Parts of an app",
+   "projects": 16,
+   "forms": [
+    {
+     "vi": "Tùy chọn",
+     "projects": 6,
+     "by": [
+      "Audacity",
+      "Element",
+      "MediaWiki",
+      "Odoo",
+      "qBittorrent",
+      "Wikipedia app"
+     ]
+    },
+    {
+     "vi": "Tùy chỉnh",
+     "projects": 4,
+     "by": [
+      "Bitwarden",
+      "Firefox",
+      "Joplin",
+      "VLC"
+     ]
+    },
+    {
+     "vi": "Tùy thích",
+     "projects": 3,
+     "by": [
+      "GIMP",
+      "GNOME",
+      "LibreOffice"
+     ]
+    },
+    {
+     "vi": "Thiết lập",
+     "projects": 2,
+     "by": [
+      "Discourse",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "Chung",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Options",
+   "group": "Parts of an app",
+   "projects": 19,
+   "forms": [
+    {
+     "vi": "Tùy chọn",
+     "projects": 17,
+     "by": [
+      "Android",
+      "Audacity",
+      "Bitwarden",
+      "Discourse",
+      "Drupal",
+      "Element",
+      "Firefox",
+      "GNOME",
+      "KeePassXC",
+      "LibreOffice",
+      "Mattermost",
+      "Odoo",
+      "qBittorrent",
+      "Signal",
+      "Transmission",
+      "VLC",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "Lựa chọn",
+     "projects": 2,
+     "by": [
+      "Joplin",
+      "KDE"
+     ]
+    }
+   ]
+  },
+  {
+   "en": "Tools",
+   "group": "Parts of an app",
+   "projects": 17,
+   "forms": [
+    {
+     "vi": "Công cụ",
+     "projects": 13,
+     "by": [
+      "Android",
+      "Audacity",
+      "Bitwarden",
+      "F-Droid",
+      "Firefox",
+      "Joplin",
+      "KDE",
+      "KeePassXC",
+      "LibreOffice",
+      "MediaWiki",
+      "OBS Studio",
+      "Odoo",
+      "qBittorrent"
+     ]
+    },
+    {
+     "vi": "Các công cụ",
+     "projects": 4,
+     "by": [
+      "Drupal",
+      "GIMP",
+      "GNOME",
+      "WordPress"
+     ]
+    }
+   ]
+  },
+  {
+   "en": "Help",
+   "group": "Parts of an app",
+   "projects": 26,
+   "forms": [
+    {
+     "vi": "Trợ giúp",
+     "projects": 21,
+     "by": [
+      "Android",
+      "Audacity",
+      "Drupal",
+      "Firefox",
+      "GIMP",
+      "GNOME",
+      "Jellyfin",
+      "Joplin",
+      "KDE",
+      "KeePassXC",
+      "LibreOffice",
+      "Mastodon",
+      "Mattermost",
+      "MediaWiki",
+      "OBS Studio",
+      "OpenStreetMap",
+      "qBittorrent",
+      "Transmission",
+      "VLC",
+      "Wikipedia app",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "Hỗ trợ",
+     "projects": 3,
+     "by": [
+      "Element",
+      "Odoo",
+      "Signal"
+     ]
+    },
+    {
+     "vi": "Giúp",
+     "projects": 1
+    },
+    {
+     "vi": "Giúp đỡ",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "About",
+   "group": "Parts of an app",
+   "projects": 23,
+   "forms": [
+    {
+     "vi": "Giới thiệu",
+     "projects": 16,
+     "by": [
+      "Discourse",
+      "Drupal",
+      "F-Droid",
+      "GIMP",
+      "GNOME",
+      "KeePassXC",
+      "Mastodon",
+      "Mattermost",
+      "MediaWiki",
+      "NewPipe",
+      "Nextcloud",
+      "OBS Studio",
+      "OpenStreetMap",
+      "Thunderbird for Android",
+      "Wikipedia app",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "Thông tin",
+     "projects": 5,
+     "by": [
+      "AntennaPod",
+      "Bitwarden",
+      "KDE",
+      "qBittorrent",
+      "Signal"
+     ]
+    },
+    {
+     "vi": "Thông tin về VLC",
+     "projects": 1
+    },
+    {
+     "vi": "Về",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Feedback",
+   "group": "Parts of an app",
+   "projects": 8,
+   "forms": [
+    {
+     "vi": "Phản hồi",
+     "projects": 6,
+     "by": [
+      "Discourse",
+      "Element",
+      "Firefox",
+      "Mastodon",
+      "Odoo",
+      "Wikipedia app"
+     ]
+    },
+    {
+     "vi": "Thông tin phản hồi",
+     "projects": 1
+    },
+    {
+     "vi": "Ý kiến phản hồi",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "General",
+   "group": "Parts of an app",
+   "projects": 22,
+   "forms": [
+    {
+     "vi": "Chung",
+     "projects": 12,
+     "by": [
+      "Android",
+      "Bitwarden",
+      "Discourse",
+      "GIMP",
+      "GNOME",
+      "Joplin",
+      "KDE",
+      "KeePassXC",
+      "LibreOffice",
+      "OBS Studio",
+      "Odoo",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "Tổng quát",
+     "projects": 4,
+     "by": [
+      "Drupal",
+      "Element",
+      "Firefox",
+      "Wikipedia app"
+     ]
+    },
+    {
+     "vi": "Tổng quan",
+     "projects": 3,
+     "by": [
+      "Audacity",
+      "qBittorrent",
+      "VLC"
+     ]
+    },
+    {
+     "vi": "Cài đặt chung",
+     "projects": 1
+    },
+    {
+     "vi": "General",
+     "projects": 1,
+     "sameAsEnglish": true
+    },
+    {
+     "vi": "Tổng Hợp",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Advanced",
+   "group": "Parts of an app",
+   "projects": 17,
+   "forms": [
+    {
+     "vi": "Nâng cao",
+     "projects": 16,
+     "by": [
+      "Android",
+      "Discourse",
+      "Element",
+      "GNOME",
+      "Jellyfin",
+      "KeePassXC",
+      "LibreOffice",
+      "Mattermost",
+      "MediaWiki",
+      "OBS Studio",
+      "Odoo",
+      "OpenStreetMap",
+      "qBittorrent",
+      "Thunderbird for Android",
+      "VLC",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "Cao cấp",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Appearance",
+   "group": "Parts of an app",
+   "projects": 16,
+   "forms": [
+    {
+     "vi": "Giao diện",
+     "projects": 7,
+     "by": [
+      "Android",
+      "Bitwarden",
+      "Element",
+      "Mastodon",
+      "Nextcloud",
+      "VLC",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "Diện mạo",
+     "projects": 5,
+     "by": [
+      "Firefox",
+      "GIMP",
+      "GNOME",
+      "KDE",
+      "OBS Studio"
+     ]
+    },
+    {
+     "vi": "Bề ngoài",
+     "projects": 1
+    },
+    {
+     "vi": "Hình thức",
+     "projects": 1
+    },
+    {
+     "vi": "Ngoại hình",
+     "projects": 1
+    },
+    {
+     "vi": "Vẻ ngoài",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Theme",
+   "group": "Parts of an app",
+   "projects": 19,
+   "forms": [
+    {
+     "vi": "Chủ đề",
+     "projects": 8,
+     "by": [
+      "Bitwarden",
+      "Element",
+      "F-Droid",
+      "GNOME",
+      "Jellyfin",
+      "Mattermost",
+      "NewPipe",
+      "OBS Studio"
+     ]
+    },
+    {
+     "vi": "Giao diện",
+     "projects": 7,
+     "by": [
+      "Discourse",
+      "Joplin",
+      "KeePassXC",
+      "Odoo",
+      "Thunderbird for Android",
+      "Wikipedia app",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "Sắc thái",
+     "projects": 2,
+     "by": [
+      "Drupal",
+      "GIMP"
+     ]
+    },
+    {
+     "vi": "Chủ đề màu sắc",
+     "projects": 1
+    },
+    {
+     "vi": "Nền",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Notifications",
+   "group": "Parts of an app",
+   "projects": 18,
+   "forms": [
+    {
+     "vi": "Thông báo",
+     "projects": 18,
+     "by": [
+      "Android",
+      "AntennaPod",
+      "Bitwarden",
+      "Discourse",
+      "Element",
+      "F-Droid",
+      "Firefox",
+      "GNOME",
+      "Mastodon",
+      "Mattermost",
+      "NewPipe",
+      "Odoo",
+      "OpenStreetMap",
+      "Signal",
+      "Thunderbird for Android",
+      "Wikipedia app",
+      "WordPress",
+      "Zulip"
+     ]
+    }
+   ]
+  },
+  {
+   "en": "Messages",
+   "group": "Parts of an app",
+   "projects": 12,
+   "forms": [
+    {
+     "vi": "Tin nhắn",
+     "projects": 8,
+     "by": [
+      "Android",
+      "Discourse",
+      "Element",
+      "Mastodon",
+      "Mattermost",
+      "Odoo",
+      "Signal",
+      "Thunderbird for Android"
+     ]
+    },
+    {
+     "vi": "Thông báo",
+     "projects": 2,
+     "by": [
+      "Drupal",
+      "VLC"
+     ]
+    },
+    {
+     "vi": "Thông điệp",
+     "projects": 1
+    },
+    {
+     "vi": "Thư",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Bookmarks",
+   "group": "Parts of an app",
+   "projects": 8,
+   "forms": [
+    {
+     "vi": "Đánh dấu",
+     "projects": 2,
+     "by": [
+      "Discourse",
+      "VLC"
+     ]
+    },
+    {
+     "vi": "Liên kết lưu",
+     "projects": 2,
+     "by": [
+      "GNOME",
+      "LibreOffice"
+     ]
+    },
+    {
+     "vi": "Dấu nhớ",
+     "projects": 1
+    },
+    {
+     "vi": "Dấu trang",
+     "projects": 1
+    },
+    {
+     "vi": "Đánh dấu trang",
+     "projects": 1
+    },
+    {
+     "vi": "Tút đã lưu",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "History",
+   "group": "Parts of an app",
+   "projects": 18,
+   "forms": [
+    {
+     "vi": "Lịch sử",
+     "projects": 12,
+     "by": [
+      "Android",
+      "Audacity",
+      "Discourse",
+      "Drupal",
+      "Firefox",
+      "KeePassXC",
+      "Mastodon",
+      "MediaWiki",
+      "NewPipe",
+      "Odoo",
+      "OpenStreetMap",
+      "Wikipedia app"
+     ]
+    },
+    {
+     "vi": "History",
+     "projects": 2,
+     "sameAsEnglish": true,
+     "by": [
+      "Bitwarden",
+      "Zulip"
+     ]
+    },
+    {
+     "vi": "Lược sử",
+     "projects": 2,
+     "by": [
+      "GIMP",
+      "GNOME"
+     ]
+    },
+    {
+     "vi": "Bản ghi nhớ",
+     "projects": 1
+    },
+    {
+     "vi": "Lịch sử nghe",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Recent",
+   "group": "Parts of an app",
+   "projects": 8,
+   "forms": [
+    {
+     "vi": "Gần đây",
+     "projects": 6,
+     "by": [
+      "Android",
+      "KDE",
+      "Mattermost",
+      "NewPipe",
+      "Nextcloud",
+      "Odoo"
+     ]
+    },
+    {
+     "vi": "Gân đây",
+     "projects": 1
+    },
+    {
+     "vi": "Mới dùng",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Statistics",
+   "group": "Parts of an app",
+   "projects": 9,
+   "forms": [
+    {
+     "vi": "Thống kê",
+     "projects": 8,
+     "by": [
+      "AntennaPod",
+      "GNOME",
+      "KeePassXC",
+      "LibreOffice",
+      "MediaWiki",
+      "qBittorrent",
+      "Transmission",
+      "VLC"
+     ]
+    },
+    {
+     "vi": "Số liệu",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Details",
+   "group": "Parts of an app",
+   "projects": 19,
+   "forms": [
+    {
+     "vi": "Chi tiết",
+     "projects": 18,
+     "by": [
+      "Android",
+      "Audacity",
+      "Discourse",
+      "Drupal",
+      "Firefox",
+      "GNOME",
+      "KDE",
+      "KeePassXC",
+      "LibreOffice",
+      "Mattermost",
+      "MediaWiki",
+      "NewPipe",
+      "Nextcloud",
+      "Odoo",
+      "Signal",
+      "Transmission",
+      "Wikipedia app",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "Details",
+     "projects": 1,
+     "sameAsEnglish": true
+    }
+   ]
+  },
+  {
+   "en": "Keyboard shortcuts",
+   "group": "Parts of an app",
+   "projects": 12,
+   "forms": [
+    {
+     "vi": "Phím tắt",
+     "projects": 7,
+     "by": [
+      "Android",
+      "Discourse",
+      "GIMP",
+      "GNOME",
+      "KeePassXC",
+      "Mastodon",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "Các phím tắt bàn phím",
+     "projects": 2,
+     "by": [
+      "Element",
+      "Firefox"
+     ]
+    },
+    {
+     "vi": "Phím tắt bàn phím",
+     "projects": 2,
+     "by": [
+      "Joplin",
+      "Zulip"
+     ]
+    },
+    {
+     "vi": "Các phím tắt",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Sidebar",
+   "group": "Parts of an app",
+   "projects": 10,
+   "forms": [
+    {
+     "vi": "Thanh bên",
+     "projects": 9,
+     "by": [
+      "Discourse",
+      "Element",
+      "GNOME",
+      "Joplin",
+      "KDE",
+      "LibreOffice",
+      "Mattermost",
+      "Odoo",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "Thanh lề",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Plugins",
+   "group": "Parts of an app",
+   "projects": 10,
+   "forms": [
+    {
+     "vi": "Plugins",
+     "projects": 3,
+     "sameAsEnglish": true,
+     "by": [
+      "Discourse",
+      "Jellyfin",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "Các plugin",
+     "projects": 1
+    },
+    {
+     "vi": "Phần bổ sung",
+     "projects": 1
+    },
+    {
+     "vi": "Phần bổ trợ",
+     "projects": 1
+    },
+    {
+     "vi": "Phần cài cắm",
+     "projects": 1
+    },
+    {
+     "vi": "Phần mềm mở rộng",
+     "projects": 1
+    },
+    {
+     "vi": "Tiện ích",
+     "projects": 1
+    },
+    {
+     "vi": "Trình cắm",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "File",
+   "group": "Files and content",
+   "projects": 22,
+   "forms": [
+    {
+     "vi": "Tập tin",
+     "projects": 12,
+     "by": [
+      "Audacity",
+      "Bitwarden",
+      "Drupal",
+      "Firefox",
+      "GIMP",
+      "GNOME",
+      "Joplin",
+      "LibreOffice",
+      "MediaWiki",
+      "NewPipe",
+      "OBS Studio",
+      "VLC"
+     ]
+    },
+    {
+     "vi": "Tệp",
+     "projects": 7,
+     "by": [
+      "Android",
+      "Jellyfin",
+      "KDE",
+      "Odoo",
+      "qBittorrent",
+      "Signal",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "File",
+     "projects": 2,
+     "sameAsEnglish": true,
+     "by": [
+      "Django",
+      "Zulip"
+     ]
+    },
+    {
+     "vi": "Tệp Tin",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Files",
+   "group": "Files and content",
+   "projects": 12,
+   "forms": [
+    {
+     "vi": "Tệp",
+     "projects": 5,
+     "by": [
+      "Android",
+      "KDE",
+      "Mattermost",
+      "qBittorrent",
+      "Signal"
+     ]
+    },
+    {
+     "vi": "Các tập tin",
+     "projects": 3,
+     "by": [
+      "Audacity",
+      "Drupal",
+      "Transmission"
+     ]
+    },
+    {
+     "vi": "Tập tin",
+     "projects": 3,
+     "by": [
+      "Discourse",
+      "GNOME",
+      "VLC"
+     ]
+    },
+    {
+     "vi": "Tệp tin",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Folder",
+   "group": "Files and content",
+   "projects": 11,
+   "forms": [
+    {
+     "vi": "Thư mục",
+     "projects": 11,
+     "by": [
+      "Android",
+      "Audacity",
+      "Bitwarden",
+      "GIMP",
+      "GNOME",
+      "Jellyfin",
+      "LibreOffice",
+      "Nextcloud",
+      "Odoo",
+      "Signal",
+      "VLC"
+     ]
+    }
+   ]
+  },
+  {
+   "en": "Document",
+   "group": "Files and content",
+   "projects": 8,
+   "forms": [
+    {
+     "vi": "Tài liệu",
+     "projects": 8,
+     "by": [
+      "Android",
+      "Drupal",
+      "Element",
+      "GNOME",
+      "KDE",
+      "LibreOffice",
+      "Odoo",
+      "WordPress"
+     ]
+    }
+   ]
+  },
+  {
+   "en": "Documents",
+   "group": "Files and content",
+   "projects": 10,
+   "forms": [
+    {
+     "vi": "Tài liệu",
+     "projects": 10,
+     "by": [
+      "Android",
+      "Discourse",
+      "GIMP",
+      "GNOME",
+      "KDE",
+      "LibreOffice",
+      "Mattermost",
+      "Nextcloud",
+      "Odoo",
+      "WordPress"
+     ]
+    }
+   ]
+  },
+  {
+   "en": "Image",
+   "group": "Files and content",
+   "projects": 18,
+   "forms": [
+    {
+     "vi": "Hình ảnh",
+     "projects": 11,
+     "by": [
+      "Android",
+      "Discourse",
+      "Element",
+      "Jellyfin",
+      "Mattermost",
+      "Odoo",
+      "OpenStreetMap",
+      "Signal",
+      "Thunderbird for Android",
+      "WordPress",
+      "Zulip"
+     ]
+    },
+    {
+     "vi": "Ảnh",
+     "projects": 5,
+     "by": [
+      "Drupal",
+      "GIMP",
+      "GNOME",
+      "KDE",
+      "LibreOffice"
+     ]
+    },
+    {
+     "vi": "Image",
+     "projects": 1,
+     "sameAsEnglish": true
+    },
+    {
+     "vi": "Tập tin",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Images",
+   "group": "Files and content",
+   "projects": 11,
+   "forms": [
+    {
+     "vi": "Hình ảnh",
+     "projects": 7,
+     "by": [
+      "Discourse",
+      "Jellyfin",
+      "KeePassXC",
+      "Mattermost",
+      "Nextcloud",
+      "Odoo",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "Ảnh",
+     "projects": 3,
+     "by": [
+      "Android",
+      "GNOME",
+      "LibreOffice"
+     ]
+    },
+    {
+     "vi": "Các ảnh",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Video",
+   "group": "Files and content",
+   "projects": 12,
+   "forms": [
+    {
+     "vi": "Video",
+     "projects": 10,
+     "sameAsEnglish": true,
+     "by": [
+      "Android",
+      "Drupal",
+      "F-Droid",
+      "Jellyfin",
+      "Mattermost",
+      "NewPipe",
+      "Odoo",
+      "Signal",
+      "VLC",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "Phim",
+     "projects": 2,
+     "by": [
+      "GNOME",
+      "KDE"
+     ]
+    }
+   ]
+  },
+  {
+   "en": "Videos",
+   "group": "Files and content",
+   "projects": 10,
+   "forms": [
+    {
+     "vi": "Video",
+     "projects": 5,
+     "by": [
+      "Android",
+      "Discourse",
+      "Mattermost",
+      "MediaWiki",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "Phim",
+     "projects": 3,
+     "by": [
+      "GNOME",
+      "KDE",
+      "Nextcloud"
+     ]
+    },
+    {
+     "vi": "Các đoạn video",
+     "projects": 1
+    },
+    {
+     "vi": "Các video",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Audio",
+   "group": "Files and content",
+   "projects": 15,
+   "forms": [
+    {
+     "vi": "Âm thanh",
+     "projects": 12,
+     "by": [
+      "Android",
+      "Discourse",
+      "Drupal",
+      "Jellyfin",
+      "KDE",
+      "Mattermost",
+      "MediaWiki",
+      "NewPipe",
+      "Nextcloud",
+      "OBS Studio",
+      "Signal",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "Audio",
+     "projects": 2,
+     "sameAsEnglish": true,
+     "by": [
+      "Audacity",
+      "VLC"
+     ]
+    },
+    {
+     "vi": "Nhạc",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Link",
+   "group": "Files and content",
+   "projects": 15,
+   "forms": [
+    {
+     "vi": "Liên kết",
+     "projects": 11,
+     "by": [
+      "Android",
+      "Discourse",
+      "Drupal",
+      "Element",
+      "GNOME",
+      "KDE",
+      "LibreOffice",
+      "Mattermost",
+      "OpenStreetMap",
+      "Wikipedia app",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "Đường dẫn",
+     "projects": 2,
+     "by": [
+      "Signal",
+      "Thunderbird for Android"
+     ]
+    },
+    {
+     "vi": "Link",
+     "projects": 2,
+     "sameAsEnglish": true,
+     "by": [
+      "Odoo",
+      "Zulip"
+     ]
+    }
+   ]
+  },
+  {
+   "en": "Pages",
+   "group": "Files and content",
+   "projects": 9,
+   "forms": [
+    {
+     "vi": "Trang",
+     "projects": 8,
+     "by": [
+      "Discourse",
+      "Drupal",
+      "Firefox",
+      "GNOME",
+      "LibreOffice",
+      "MediaWiki",
+      "Wikipedia app",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "Số trang",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Title",
+   "group": "Files and content",
+   "projects": 16,
+   "forms": [
+    {
+     "vi": "Tiêu đề",
+     "projects": 13,
+     "by": [
+      "Android",
+      "Discourse",
+      "Drupal",
+      "Jellyfin",
+      "Joplin",
+      "KDE",
+      "KeePassXC",
+      "Mattermost",
+      "Odoo",
+      "OpenStreetMap",
+      "VLC",
+      "Wikipedia app",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "Danh xưng",
+     "projects": 1
+    },
+    {
+     "vi": "Tên",
+     "projects": 1
+    },
+    {
+     "vi": "Tựa đề",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Subject",
+   "group": "Files and content",
+   "projects": 10,
+   "forms": [
+    {
+     "vi": "Tiêu đề",
+     "projects": 5,
+     "by": [
+      "Drupal",
+      "MediaWiki",
+      "Odoo",
+      "OpenStreetMap",
+      "Wikipedia app"
+     ]
+    },
+    {
+     "vi": "Chủ đề",
+     "projects": 4,
+     "by": [
+      "Discourse",
+      "GNOME",
+      "LibreOffice",
+      "Thunderbird for Android"
+     ]
+    },
+    {
+     "vi": "Chủ thể",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Description",
+   "group": "Files and content",
+   "projects": 21,
+   "forms": [
+    {
+     "vi": "Mô tả",
+     "projects": 18,
+     "by": [
+      "AntennaPod",
+      "Bitwarden",
+      "Discourse",
+      "Drupal",
+      "GIMP",
+      "GNOME",
+      "KDE",
+      "KeePassXC",
+      "LibreOffice",
+      "Mastodon",
+      "Mattermost",
+      "NewPipe",
+      "Nextcloud",
+      "OBS Studio",
+      "Odoo",
+      "VLC",
+      "WordPress",
+      "Zulip"
+     ]
+    },
+    {
+     "vi": "Miêu tả",
+     "projects": 2,
+     "by": [
+      "MediaWiki",
+      "OpenStreetMap"
+     ]
+    },
+    {
+     "vi": "Sự mô tả",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Comment",
+   "group": "Files and content",
+   "projects": 18,
+   "forms": [
+    {
+     "vi": "Bình luận",
+     "projects": 8,
+     "by": [
+      "Discourse",
+      "Element",
+      "KeePassXC",
+      "LibreOffice",
+      "Odoo",
+      "OpenStreetMap",
+      "VLC",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "Chú thích",
+     "projects": 3,
+     "by": [
+      "GNOME",
+      "KDE",
+      "qBittorrent"
+     ]
+    },
+    {
+     "vi": "Ghi chú",
+     "projects": 3,
+     "by": [
+      "Audacity",
+      "GIMP",
+      "Transmission"
+     ]
+    },
+    {
+     "vi": "Bài bình luận",
+     "projects": 1
+    },
+    {
+     "vi": "Comment",
+     "projects": 1,
+     "sameAsEnglish": true
+    },
+    {
+     "vi": "Miêu tả",
+     "projects": 1
+    },
+    {
+     "vi": "Nhận xét",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Comments",
+   "group": "Files and content",
+   "projects": 8,
+   "forms": [
+    {
+     "vi": "Bình luận",
+     "projects": 6,
+     "by": [
+      "Drupal",
+      "NewPipe",
+      "OpenStreetMap",
+      "qBittorrent",
+      "VLC",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "Chú thích",
+     "projects": 1
+    },
+    {
+     "vi": "Ghi ch",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Message",
+   "group": "Files and content",
+   "projects": 15,
+   "forms": [
+    {
+     "vi": "Tin nhắn",
+     "projects": 6,
+     "by": [
+      "Audacity",
+      "Discourse",
+      "Element",
+      "Mattermost",
+      "Odoo",
+      "Signal"
+     ]
+    },
+    {
+     "vi": "Thông điệp",
+     "projects": 5,
+     "by": [
+      "Drupal",
+      "GIMP",
+      "LibreOffice",
+      "MediaWiki",
+      "Transmission"
+     ]
+    },
+    {
+     "vi": "Thư",
+     "projects": 2,
+     "by": [
+      "GNOME",
+      "OpenStreetMap"
+     ]
+    },
+    {
+     "vi": "Nhắn tin",
+     "projects": 1
+    },
+    {
+     "vi": "Thông báo",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Attachment",
+   "group": "Files and content",
+   "projects": 9,
+   "forms": [
+    {
+     "vi": "Đính kèm",
+     "projects": 5,
+     "by": [
+      "Drupal",
+      "GNOME",
+      "Joplin",
+      "VLC",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "Tệp đính kèm",
+     "projects": 3,
+     "by": [
+      "KeePassXC",
+      "Mattermost",
+      "Odoo"
+     ]
+    },
+    {
+     "vi": "Tập tin đính kèm",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Tag",
+   "group": "Files and content",
+   "projects": 8,
+   "forms": [
+    {
+     "vi": "Thẻ",
+     "projects": 6,
+     "by": [
+      "Discourse",
+      "Drupal",
+      "Odoo",
+      "OpenStreetMap",
+      "qBittorrent",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "Nhãn",
+     "projects": 1
+    },
+    {
+     "vi": "Tag-Thẻ",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Tags",
+   "group": "Files and content",
+   "projects": 15,
+   "forms": [
+    {
+     "vi": "Thẻ",
+     "projects": 10,
+     "by": [
+      "Discourse",
+      "Drupal",
+      "Jellyfin",
+      "KeePassXC",
+      "NewPipe",
+      "Odoo",
+      "OpenStreetMap",
+      "qBittorrent",
+      "Wikipedia app",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "Nhãn",
+     "projects": 3,
+     "by": [
+      "Firefox",
+      "Joplin",
+      "Nextcloud"
+     ]
+    },
+    {
+     "vi": "Thẻ đánh dấu",
+     "projects": 1
+    },
+    {
+     "vi": "Thẻ gắn",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Category",
+   "group": "Files and content",
+   "projects": 15,
+   "forms": [
+    {
+     "vi": "Danh mục",
+     "projects": 4,
+     "by": [
+      "Mattermost",
+      "Odoo",
+      "qBittorrent",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "Phân loại",
+     "projects": 4,
+     "by": [
+      "LibreOffice",
+      "Mastodon",
+      "OBS Studio",
+      "VLC"
+     ]
+    },
+    {
+     "vi": "Loại",
+     "projects": 2,
+     "by": [
+      "GNOME",
+      "KDE"
+     ]
+    },
+    {
+     "vi": "Thể loại",
+     "projects": 2,
+     "by": [
+      "MediaWiki",
+      "NewPipe"
+     ]
+    },
+    {
+     "vi": "Chuyên mục",
+     "projects": 1
+    },
+    {
+     "vi": "Hạng mục",
+     "projects": 1
+    },
+    {
+     "vi": "Mục phân loại",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Categories",
+   "group": "Files and content",
+   "projects": 14,
+   "forms": [
+    {
+     "vi": "Danh mục",
+     "projects": 4,
+     "by": [
+      "Android",
+      "Odoo",
+      "qBittorrent",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "Thể loại",
+     "projects": 4,
+     "by": [
+      "F-Droid",
+      "Firefox",
+      "MediaWiki",
+      "Wikipedia app"
+     ]
+    },
+    {
+     "vi": "Loại",
+     "projects": 2,
+     "by": [
+      "GNOME",
+      "LibreOffice"
+     ]
+    },
+    {
+     "vi": "Các hạng mục",
+     "projects": 1
+    },
+    {
+     "vi": "Categories",
+     "projects": 1,
+     "sameAsEnglish": true
+    },
+    {
+     "vi": "Chuyên mục",
+     "projects": 1
+    },
+    {
+     "vi": "Phân loại",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "List",
+   "group": "Files and content",
+   "projects": 10,
+   "forms": [
+    {
+     "vi": "Danh sách",
+     "projects": 10,
+     "by": [
+      "Drupal",
+      "GNOME",
+      "Jellyfin",
+      "Mastodon",
+      "NewPipe",
+      "OBS Studio",
+      "Odoo",
+      "VLC",
+      "Wikipedia app",
+      "WordPress"
+     ]
+    }
+   ]
+  },
+  {
+   "en": "Text",
+   "group": "Files and content",
+   "projects": 16,
+   "forms": [
+    {
+     "vi": "Văn bản",
+     "projects": 11,
+     "by": [
+      "Audacity",
+      "Bitwarden",
+      "Discourse",
+      "Drupal",
+      "Jellyfin",
+      "LibreOffice",
+      "Mattermost",
+      "Odoo",
+      "OpenStreetMap",
+      "VLC",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "Chữ",
+     "projects": 3,
+     "by": [
+      "Element",
+      "GIMP",
+      "GNOME"
+     ]
+    },
+    {
+     "vi": "Đoạn văn",
+     "projects": 1
+    },
+    {
+     "vi": "Tin nhắn",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Font",
+   "group": "Files and content",
+   "projects": 10,
+   "forms": [
+    {
+     "vi": "Phông chữ",
+     "projects": 5,
+     "by": [
+      "Audacity",
+      "GNOME",
+      "KDE",
+      "Wikipedia app",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "Kiểu chữ",
+     "projects": 2,
+     "by": [
+      "Jellyfin",
+      "VLC"
+     ]
+    },
+    {
+     "vi": "Phông",
+     "projects": 2,
+     "by": [
+      "GIMP",
+      "LibreOffice"
+     ]
+    },
+    {
+     "vi": "Font",
+     "projects": 1,
+     "sameAsEnglish": true
+    }
+   ]
+  },
+  {
+   "en": "Size",
+   "group": "Files and content",
+   "projects": 23,
+   "forms": [
+    {
+     "vi": "Kích thước",
+     "projects": 15,
+     "by": [
+      "Android",
+      "Audacity",
+      "Discourse",
+      "GIMP",
+      "GNOME",
+      "Joplin",
+      "KDE",
+      "KeePassXC",
+      "Mattermost",
+      "OBS Studio",
+      "Odoo",
+      "Transmission",
+      "VLC",
+      "WordPress",
+      "Zulip"
+     ]
+    },
+    {
+     "vi": "Kích cỡ",
+     "projects": 6,
+     "by": [
+      "Jellyfin",
+      "LibreOffice",
+      "MediaWiki",
+      "Nextcloud",
+      "OpenStreetMap",
+      "qBittorrent"
+     ]
+    },
+    {
+     "vi": "Dung lượng",
+     "projects": 2,
+     "by": [
+      "Drupal",
+      "Mastodon"
+     ]
+    }
+   ]
+  },
+  {
+   "en": "Color",
+   "group": "Files and content",
+   "projects": 15,
+   "forms": [
+    {
+     "vi": "Màu",
+     "projects": 9,
+     "by": [
+      "Android",
+      "Audacity",
+      "Firefox",
+      "GIMP",
+      "GNOME",
+      "KDE",
+      "LibreOffice",
+      "Mattermost",
+      "Signal"
+     ]
+    },
+    {
+     "vi": "Màu sắc",
+     "projects": 6,
+     "by": [
+      "Discourse",
+      "Drupal",
+      "KeePassXC",
+      "Odoo",
+      "VLC",
+      "WordPress"
+     ]
+    }
+   ]
+  },
+  {
+   "en": "Width",
+   "group": "Files and content",
+   "projects": 11,
+   "forms": [
+    {
+     "vi": "Chiều rộng",
+     "projects": 5,
+     "by": [
+      "Drupal",
+      "LibreOffice",
+      "OBS Studio",
+      "Odoo",
+      "VLC"
+     ]
+    },
+    {
+     "vi": "Rộng",
+     "projects": 3,
+     "by": [
+      "GIMP",
+      "GNOME",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "Bề rộng",
+     "projects": 1
+    },
+    {
+     "vi": "Chiều ngang",
+     "projects": 1
+    },
+    {
+     "vi": "Độ rộng",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Height",
+   "group": "Files and content",
+   "projects": 11,
+   "forms": [
+    {
+     "vi": "Chiều cao",
+     "projects": 7,
+     "by": [
+      "Audacity",
+      "Drupal",
+      "LibreOffice",
+      "OBS Studio",
+      "Odoo",
+      "VLC",
+      "Wikipedia app"
+     ]
+    },
+    {
+     "vi": "Cao",
+     "projects": 3,
+     "by": [
+      "GIMP",
+      "GNOME",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "Độ cao",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Type",
+   "group": "Files and content",
+   "projects": 21,
+   "forms": [
+    {
+     "vi": "Loại",
+     "projects": 12,
+     "by": [
+      "Android",
+      "Audacity",
+      "Bitwarden",
+      "Discourse",
+      "KeePassXC",
+      "Mastodon",
+      "Mattermost",
+      "Nextcloud",
+      "OBS Studio",
+      "Odoo",
+      "qBittorrent",
+      "VLC"
+     ]
+    },
+    {
+     "vi": "Kiểu",
+     "projects": 7,
+     "by": [
+      "Drupal",
+      "GIMP",
+      "GNOME",
+      "Jellyfin",
+      "KDE",
+      "LibreOffice",
+      "MediaWiki"
+     ]
+    },
+    {
+     "vi": "Định dạng",
+     "projects": 1
+    },
+    {
+     "vi": "Loại hình",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Content",
+   "group": "Files and content",
+   "projects": 10,
+   "forms": [
+    {
+     "vi": "Nội dung",
+     "projects": 10,
+     "by": [
+      "Discourse",
+      "Drupal",
+      "GNOME",
+      "KDE",
+      "Mastodon",
+      "NewPipe",
+      "Nextcloud",
+      "Odoo",
+      "qBittorrent",
+      "WordPress"
+     ]
+    }
+   ]
+  },
+  {
+   "en": "Location",
+   "group": "Files and content",
+   "projects": 19,
+   "forms": [
+    {
+     "vi": "Vị trí",
+     "projects": 15,
+     "by": [
+      "Android",
+      "Audacity",
+      "Bitwarden",
+      "Discourse",
+      "Drupal",
+      "Element",
+      "Firefox",
+      "GIMP",
+      "Joplin",
+      "KeePassXC",
+      "LibreOffice",
+      "Mastodon",
+      "Nextcloud",
+      "OpenStreetMap",
+      "Signal"
+     ]
+    },
+    {
+     "vi": "Địa điểm",
+     "projects": 3,
+     "by": [
+      "GNOME",
+      "KDE",
+      "VLC"
+     ]
+    },
+    {
+     "vi": "Vị trí trên máy",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Version",
+   "group": "Files and content",
+   "projects": 22,
+   "forms": [
+    {
+     "vi": "Phiên bản",
+     "projects": 21,
+     "by": [
+      "Android",
+      "Audacity",
+      "Bitwarden",
+      "Discourse",
+      "Drupal",
+      "Element",
+      "F-Droid",
+      "Firefox",
+      "GIMP",
+      "GNOME",
+      "Jellyfin",
+      "KDE",
+      "LibreOffice",
+      "Mastodon",
+      "Mattermost",
+      "MediaWiki",
+      "Nextcloud",
+      "OpenStreetMap",
+      "Thunderbird for Android",
+      "VLC",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "Version",
+     "projects": 1,
+     "sameAsEnglish": true
+    }
+   ]
+  },
+  {
+   "en": "Date",
+   "group": "Files and content",
+   "projects": 22,
+   "forms": [
+    {
+     "vi": "Ngày",
+     "projects": 18,
+     "by": [
+      "Android",
+      "AntennaPod",
+      "Bitwarden",
+      "Discourse",
+      "Django",
+      "GIMP",
+      "GNOME",
+      "Jellyfin",
+      "KDE",
+      "LibreOffice",
+      "Mastodon",
+      "Mattermost",
+      "Nextcloud",
+      "Odoo",
+      "OpenStreetMap",
+      "qBittorrent",
+      "Thunderbird for Android",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "Ngày tháng",
+     "projects": 4,
+     "by": [
+      "Drupal",
+      "MediaWiki",
+      "VLC",
+      "Wikipedia app"
+     ]
+    }
+   ]
+  },
+  {
+   "en": "Time",
+   "group": "Files and content",
+   "projects": 17,
+   "forms": [
+    {
+     "vi": "Thời gian",
+     "projects": 15,
+     "by": [
+      "Android",
+      "Audacity",
+      "Bitwarden",
+      "Discourse",
+      "Drupal",
+      "GNOME",
+      "Jellyfin",
+      "KeePassXC",
+      "Mattermost",
+      "Odoo",
+      "OpenStreetMap",
+      "Transmission",
+      "VLC",
+      "WordPress",
+      "Zulip"
+     ]
+    },
+    {
+     "vi": "Giờ",
+     "projects": 2,
+     "by": [
+      "Django",
+      "LibreOffice"
+     ]
+    }
+   ]
+  },
+  {
+   "en": "Author",
+   "group": "Files and content",
+   "projects": 14,
+   "forms": [
+    {
+     "vi": "Tác giả",
+     "projects": 12,
+     "by": [
+      "Drupal",
+      "Firefox",
+      "GIMP",
+      "Jellyfin",
+      "KDE",
+      "LibreOffice",
+      "Mattermost",
+      "Odoo",
+      "OpenStreetMap",
+      "VLC",
+      "Wikipedia app",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "Author",
+     "projects": 1,
+     "sameAsEnglish": true
+    },
+    {
+     "vi": "Người đăng",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Notes",
+   "group": "Files and content",
+   "projects": 9,
+   "forms": [
+    {
+     "vi": "Ghi chú",
+     "projects": 7,
+     "by": [
+      "Bitwarden",
+      "Element",
+      "GNOME",
+      "KeePassXC",
+      "LibreOffice",
+      "Odoo",
+      "Signal"
+     ]
+    },
+    {
+     "vi": "Các ghi chú",
+     "projects": 1
+    },
+    {
+     "vi": "Lưu ý",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Template",
+   "group": "Files and content",
+   "projects": 9,
+   "forms": [
+    {
+     "vi": "Mẫu",
+     "projects": 6,
+     "by": [
+      "Audacity",
+      "GIMP",
+      "GNOME",
+      "LibreOffice",
+      "Odoo",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "Bản mẫu",
+     "projects": 2,
+     "by": [
+      "MediaWiki",
+      "Wikipedia app"
+     ]
+    },
+    {
+     "vi": "Template",
+     "projects": 1,
+     "sameAsEnglish": true
+    }
+   ]
+  },
+  {
+   "en": "License",
+   "group": "Files and content",
+   "projects": 13,
+   "forms": [
+    {
+     "vi": "Giấy phép",
+     "projects": 12,
+     "by": [
+      "Android",
+      "Bitwarden",
+      "Discourse",
+      "F-Droid",
+      "GNOME",
+      "LibreOffice",
+      "MediaWiki",
+      "OBS Studio",
+      "Odoo",
+      "qBittorrent",
+      "Thunderbird for Android",
+      "Wikipedia app"
+     ]
+    },
+    {
+     "vi": "Bản quyền",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Duration",
+   "group": "Files and content",
+   "projects": 18,
+   "forms": [
+    {
+     "vi": "Thời lượng",
+     "projects": 7,
+     "by": [
+      "Android",
+      "AntennaPod",
+      "Drupal",
+      "GNOME",
+      "KDE",
+      "NewPipe",
+      "Transmission"
+     ]
+    },
+    {
+     "vi": "Thời hạn",
+     "projects": 4,
+     "by": [
+      "Discourse",
+      "Mastodon",
+      "Odoo",
+      "OpenStreetMap"
+     ]
+    },
+    {
+     "vi": "Thời gian",
+     "projects": 3,
+     "by": [
+      "Jellyfin",
+      "LibreOffice",
+      "OBS Studio"
+     ]
+    },
+    {
+     "vi": "Độ dài",
+     "projects": 2,
+     "by": [
+      "Audacity",
+      "VLC"
+     ]
+    },
+    {
+     "vi": "Duration",
+     "projects": 1,
+     "sameAsEnglish": true
+    },
+    {
+     "vi": "Khoảng thời gian",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Left",
+   "group": "Files and content",
+   "projects": 13,
+   "forms": [
+    {
+     "vi": "Trái",
+     "projects": 12,
+     "by": [
+      "Android",
+      "Audacity",
+      "Firefox",
+      "GIMP",
+      "GNOME",
+      "Jellyfin",
+      "KDE",
+      "LibreOffice",
+      "OBS Studio",
+      "Odoo",
+      "Wikipedia app",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "Bên Trái",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Right",
+   "group": "Files and content",
+   "projects": 13,
+   "forms": [
+    {
+     "vi": "Phải",
+     "projects": 12,
+     "by": [
+      "Android",
+      "Audacity",
+      "Firefox",
+      "GIMP",
+      "GNOME",
+      "Jellyfin",
+      "KDE",
+      "LibreOffice",
+      "OBS Studio",
+      "Odoo",
+      "Wikipedia app",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "Bên Phải",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Top",
+   "group": "Files and content",
+   "projects": 11,
+   "forms": [
+    {
+     "vi": "Trên",
+     "projects": 5,
+     "by": [
+      "Firefox",
+      "GNOME",
+      "KDE",
+      "OBS Studio",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "Đỉnh",
+     "projects": 2,
+     "by": [
+      "GIMP",
+      "LibreOffice"
+     ]
+    },
+    {
+     "vi": "Top",
+     "projects": 2,
+     "sameAsEnglish": true,
+     "by": [
+      "Discourse",
+      "Odoo"
+     ]
+    },
+    {
+     "vi": "Trên cùng",
+     "projects": 2,
+     "by": [
+      "Audacity",
+      "VLC"
+     ]
+    }
+   ]
+  },
+  {
+   "en": "Bottom",
+   "group": "Files and content",
+   "projects": 9,
+   "forms": [
+    {
+     "vi": "Dưới",
+     "projects": 5,
+     "by": [
+      "Firefox",
+      "GNOME",
+      "KDE",
+      "OBS Studio",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "Đáy",
+     "projects": 2,
+     "by": [
+      "GIMP",
+      "LibreOffice"
+     ]
+    },
+    {
+     "vi": "Cuối",
+     "projects": 1
+    },
+    {
+     "vi": "Tận cùng",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Center",
+   "group": "Files and content",
+   "projects": 9,
+   "forms": [
+    {
+     "vi": "Giữa",
+     "projects": 6,
+     "by": [
+      "Audacity",
+      "Drupal",
+      "KDE",
+      "LibreOffice",
+      "OBS Studio",
+      "Wikipedia app"
+     ]
+    },
+    {
+     "vi": "Chính giữa",
+     "projects": 1
+    },
+    {
+     "vi": "Ở giữa",
+     "projects": 1
+    },
+    {
+     "vi": "Tâm",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Format",
+   "group": "Files and content",
+   "projects": 13,
+   "forms": [
+    {
+     "vi": "Định dạng",
+     "projects": 13,
+     "by": [
+      "Android",
+      "Audacity",
+      "Discourse",
+      "Drupal",
+      "Element",
+      "Firefox",
+      "GNOME",
+      "Jellyfin",
+      "LibreOffice",
+      "Odoo",
+      "OpenStreetMap",
+      "VLC",
+      "WordPress"
+     ]
+    }
+   ]
+  },
+  {
+   "en": "Properties",
+   "group": "Files and content",
+   "projects": 10,
+   "forms": [
+    {
+     "vi": "Thuộc tính",
+     "projects": 9,
+     "by": [
+      "GIMP",
+      "GNOME",
+      "KDE",
+      "KeePassXC",
+      "LibreOffice",
+      "OBS Studio",
+      "Odoo",
+      "Transmission",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "Tính chất",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "On",
+   "group": "States and choices",
+   "projects": 16,
+   "forms": [
+    {
+     "vi": "Bật",
+     "projects": 13,
+     "by": [
+      "Bitwarden",
+      "Drupal",
+      "Element",
+      "Firefox",
+      "GNOME",
+      "LibreOffice",
+      "Mattermost",
+      "NewPipe",
+      "qBittorrent",
+      "Signal",
+      "Thunderbird for Android",
+      "VLC",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "Đang bật",
+     "projects": 1
+    },
+    {
+     "vi": "On",
+     "projects": 1,
+     "sameAsEnglish": true
+    },
+    {
+     "vi": "Trên",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Off",
+   "group": "States and choices",
+   "projects": 17,
+   "forms": [
+    {
+     "vi": "Tắt",
+     "projects": 15,
+     "by": [
+      "Audacity",
+      "Bitwarden",
+      "Drupal",
+      "Element",
+      "Firefox",
+      "GNOME",
+      "Jellyfin",
+      "LibreOffice",
+      "Mattermost",
+      "NewPipe",
+      "qBittorrent",
+      "Signal",
+      "Thunderbird for Android",
+      "VLC",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "Đang tắt",
+     "projects": 1
+    },
+    {
+     "vi": "Off",
+     "projects": 1,
+     "sameAsEnglish": true
+    }
+   ]
+  },
+  {
+   "en": "Enabled",
+   "group": "States and choices",
+   "projects": 13,
+   "forms": [
+    {
+     "vi": "Đã bật",
+     "projects": 7,
+     "by": [
+      "Audacity",
+      "Discourse",
+      "Firefox",
+      "Joplin",
+      "KeePassXC",
+      "Mattermost",
+      "Zulip"
+     ]
+    },
+    {
+     "vi": "Bật",
+     "projects": 4,
+     "by": [
+      "Drupal",
+      "GIMP",
+      "GNOME",
+      "Signal"
+     ]
+    },
+    {
+     "vi": "Đã duyệt",
+     "projects": 1
+    },
+    {
+     "vi": "Kích hoạt",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Disabled",
+   "group": "States and choices",
+   "projects": 22,
+   "forms": [
+    {
+     "vi": "Đã tắt",
+     "projects": 13,
+     "by": [
+      "Android",
+      "Audacity",
+      "Bitwarden",
+      "F-Droid",
+      "Firefox",
+      "Jellyfin",
+      "Joplin",
+      "KeePassXC",
+      "Mastodon",
+      "Mattermost",
+      "OBS Studio",
+      "qBittorrent",
+      "Thunderbird for Android"
+     ]
+    },
+    {
+     "vi": "Tắt",
+     "projects": 3,
+     "by": [
+      "AntennaPod",
+      "Drupal",
+      "Signal"
+     ]
+    },
+    {
+     "vi": "Vô hiệu hóa",
+     "projects": 2,
+     "by": [
+      "Discourse",
+      "Odoo"
+     ]
+    },
+    {
+     "vi": "Bị tắt",
+     "projects": 1
+    },
+    {
+     "vi": "Đã tắt kích hoạt",
+     "projects": 1
+    },
+    {
+     "vi": "Đã vô hiệu",
+     "projects": 1
+    },
+    {
+     "vi": "Vô hiệu",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Active",
+   "group": "States and choices",
+   "projects": 19,
+   "forms": [
+    {
+     "vi": "Hoạt động",
+     "projects": 8,
+     "by": [
+      "Discourse",
+      "Drupal",
+      "GIMP",
+      "GNOME",
+      "KeePassXC",
+      "LibreOffice",
+      "Mastodon",
+      "Mattermost"
+     ]
+    },
+    {
+     "vi": "Đang hoạt động",
+     "projects": 6,
+     "by": [
+      "Android",
+      "Firefox",
+      "Joplin",
+      "OBS Studio",
+      "Odoo",
+      "Transmission"
+     ]
+    },
+    {
+     "vi": "Kích hoạt",
+     "projects": 2,
+     "by": [
+      "Audacity",
+      "Django"
+     ]
+    },
+    {
+     "vi": "Active",
+     "projects": 1,
+     "sameAsEnglish": true
+    },
+    {
+     "vi": "Có kích hoạt",
+     "projects": 1
+    },
+    {
+     "vi": "Tích cực",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Inactive",
+   "group": "States and choices",
+   "projects": 9,
+   "forms": [
+    {
+     "vi": "Không hoạt động",
+     "projects": 8,
+     "by": [
+      "Discourse",
+      "Element",
+      "GNOME",
+      "KeePassXC",
+      "Mastodon",
+      "Mattermost",
+      "OBS Studio",
+      "Odoo"
+     ]
+    },
+    {
+     "vi": "Inactive",
+     "projects": 1,
+     "sameAsEnglish": true
+    }
+   ]
+  },
+  {
+   "en": "Loading",
+   "group": "States and choices",
+   "projects": 17,
+   "forms": [
+    {
+     "vi": "Đang tải",
+     "projects": 16,
+     "by": [
+      "Android",
+      "Bitwarden",
+      "Discourse",
+      "Element",
+      "Firefox",
+      "GIMP",
+      "GNOME",
+      "LibreOffice",
+      "Mastodon",
+      "Mattermost",
+      "Nextcloud",
+      "Odoo",
+      "OpenStreetMap",
+      "Signal",
+      "Thunderbird for Android",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "Đang nạp",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Saving",
+   "group": "States and choices",
+   "projects": 8,
+   "forms": [
+    {
+     "vi": "Đang lưu",
+     "projects": 6,
+     "by": [
+      "Discourse",
+      "Element",
+      "Firefox",
+      "Mattermost",
+      "Nextcloud",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "Lưu",
+     "projects": 1
+    },
+    {
+     "vi": "TIẾT KIỆM",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Error",
+   "group": "States and choices",
+   "projects": 26,
+   "forms": [
+    {
+     "vi": "Lỗi",
+     "projects": 25,
+     "by": [
+      "Android",
+      "AntennaPod",
+      "Audacity",
+      "Bitwarden",
+      "Discourse",
+      "Drupal",
+      "Element",
+      "F-Droid",
+      "GIMP",
+      "GNOME",
+      "Jellyfin",
+      "Joplin",
+      "KDE",
+      "LibreOffice",
+      "Mattermost",
+      "MediaWiki",
+      "NewPipe",
+      "Nextcloud",
+      "Odoo",
+      "qBittorrent",
+      "Thunderbird for Android",
+      "Transmission",
+      "VLC",
+      "WordPress",
+      "Zulip"
+     ]
+    },
+    {
+     "vi": "Error",
+     "projects": 1,
+     "sameAsEnglish": true
+    }
+   ]
+  },
+  {
+   "en": "Warning",
+   "group": "States and choices",
+   "projects": 21,
+   "forms": [
+    {
+     "vi": "Cảnh báo",
+     "projects": 21,
+     "by": [
+      "Android",
+      "Audacity",
+      "Bitwarden",
+      "Discourse",
+      "Drupal",
+      "Element",
+      "Firefox",
+      "GIMP",
+      "GNOME",
+      "Jellyfin",
+      "Joplin",
+      "KDE",
+      "LibreOffice",
+      "Mastodon",
+      "Mattermost",
+      "OBS Studio",
+      "Odoo",
+      "qBittorrent",
+      "Signal",
+      "Transmission",
+      "VLC"
+     ]
+    }
+   ]
+  },
+  {
+   "en": "Success",
+   "group": "States and choices",
+   "projects": 8,
+   "forms": [
+    {
+     "vi": "Thành công",
+     "projects": 8,
+     "by": [
+      "Audacity",
+      "Bitwarden",
+      "Discourse",
+      "Element",
+      "Jellyfin",
+      "Mattermost",
+      "Signal",
+      "Transmission"
+     ]
+    }
+   ]
+  },
+  {
+   "en": "Failed",
+   "group": "States and choices",
+   "projects": 9,
+   "forms": [
+    {
+     "vi": "Thất bại",
+     "projects": 6,
+     "by": [
+      "Audacity",
+      "Discourse",
+      "Firefox",
+      "Jellyfin",
+      "Mattermost",
+      "Zulip"
+     ]
+    },
+    {
+     "vi": "Failed",
+     "projects": 1,
+     "sameAsEnglish": true
+    },
+    {
+     "vi": "Không đạt",
+     "projects": 1
+    },
+    {
+     "vi": "Không thành công",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Unknown",
+   "group": "States and choices",
+   "projects": 24,
+   "forms": [
+    {
+     "vi": "Không rõ",
+     "projects": 10,
+     "by": [
+      "Drupal",
+      "GNOME",
+      "Jellyfin",
+      "KDE",
+      "MediaWiki",
+      "NewPipe",
+      "OBS Studio",
+      "OpenStreetMap",
+      "qBittorrent",
+      "Wikipedia app"
+     ]
+    },
+    {
+     "vi": "Không xác định",
+     "projects": 8,
+     "by": [
+      "Android",
+      "Audacity",
+      "Element",
+      "KeePassXC",
+      "LibreOffice",
+      "Mattermost",
+      "Nextcloud",
+      "Odoo"
+     ]
+    },
+    {
+     "vi": "Không biết",
+     "projects": 3,
+     "by": [
+      "Joplin",
+      "Transmission",
+      "VLC"
+     ]
+    },
+    {
+     "vi": "Chưa xác định",
+     "projects": 1
+    },
+    {
+     "vi": "Unknown",
+     "projects": 1,
+     "sameAsEnglish": true
+    },
+    {
+     "vi": "Vô danh",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "None",
+   "group": "States and choices",
+   "projects": 32,
+   "forms": [
+    {
+     "vi": "Không",
+     "projects": 13,
+     "by": [
+      "Django",
+      "GIMP",
+      "GNOME",
+      "KDE",
+      "LibreOffice",
+      "Mastodon",
+      "MediaWiki",
+      "NewPipe",
+      "OBS Studio",
+      "Odoo",
+      "Signal",
+      "VLC",
+      "Wikipedia app"
+     ]
+    },
+    {
+     "vi": "Không có",
+     "projects": 13,
+     "by": [
+      "Android",
+      "AntennaPod",
+      "Drupal",
+      "Element",
+      "F-Droid",
+      "Firefox",
+      "Jellyfin",
+      "KeePassXC",
+      "Mattermost",
+      "OpenStreetMap",
+      "qBittorrent",
+      "Transmission",
+      "Zulip"
+     ]
+    },
+    {
+     "vi": "Không có gì",
+     "projects": 2,
+     "by": [
+      "Audacity",
+      "Discourse"
+     ]
+    },
+    {
+     "vi": "Không dùng",
+     "projects": 1
+    },
+    {
+     "vi": "Không gì cả",
+     "projects": 1
+    },
+    {
+     "vi": "Không thiết đặt",
+     "projects": 1
+    },
+    {
+     "vi": "None",
+     "projects": 1,
+     "sameAsEnglish": true
+    }
+   ]
+  },
+  {
+   "en": "All",
+   "group": "States and choices",
+   "projects": 27,
+   "forms": [
+    {
+     "vi": "Tất cả",
+     "projects": 27,
+     "by": [
+      "AntennaPod",
+      "Audacity",
+      "Bitwarden",
+      "Discourse",
+      "Django",
+      "Drupal",
+      "Element",
+      "Firefox",
+      "GIMP",
+      "GNOME",
+      "Jellyfin",
+      "LibreOffice",
+      "Mastodon",
+      "Mattermost",
+      "MediaWiki",
+      "NewPipe",
+      "Nextcloud",
+      "Odoo",
+      "OpenStreetMap",
+      "qBittorrent",
+      "Signal",
+      "Thunderbird for Android",
+      "Transmission",
+      "VLC",
+      "Wikipedia app",
+      "WordPress",
+      "Zulip"
+     ]
+    }
+   ]
+  },
+  {
+   "en": "Other",
+   "group": "States and choices",
+   "projects": 21,
+   "forms": [
+    {
+     "vi": "Khác",
+     "projects": 20,
+     "by": [
+      "Android",
+      "Audacity",
+      "Bitwarden",
+      "Discourse",
+      "Drupal",
+      "Element",
+      "GNOME",
+      "Jellyfin",
+      "KDE",
+      "LibreOffice",
+      "Mastodon",
+      "Mattermost",
+      "Nextcloud",
+      "OBS Studio",
+      "Odoo",
+      "OpenStreetMap",
+      "Signal",
+      "Thunderbird for Android",
+      "VLC",
+      "Wikipedia app"
+     ]
+    },
+    {
+     "vi": "Phần mở rộng khác",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Default",
+   "group": "States and choices",
+   "projects": 23,
+   "forms": [
+    {
+     "vi": "Mặc định",
+     "projects": 23,
+     "by": [
+      "Android",
+      "Bitwarden",
+      "Discourse",
+      "Drupal",
+      "Element",
+      "Firefox",
+      "GIMP",
+      "GNOME",
+      "Jellyfin",
+      "Joplin",
+      "KDE",
+      "LibreOffice",
+      "Mastodon",
+      "Mattermost",
+      "MediaWiki",
+      "OBS Studio",
+      "Odoo",
+      "qBittorrent",
+      "Signal",
+      "Thunderbird for Android",
+      "VLC",
+      "Wikipedia app",
+      "WordPress"
+     ]
+    }
+   ]
+  },
+  {
+   "en": "Custom",
+   "group": "States and choices",
+   "projects": 21,
+   "forms": [
+    {
+     "vi": "Tùy chỉnh",
+     "projects": 11,
+     "by": [
+      "Android",
+      "Audacity",
+      "Discourse",
+      "Drupal",
+      "Firefox",
+      "KeePassXC",
+      "Mattermost",
+      "Nextcloud",
+      "Odoo",
+      "WordPress",
+      "Zulip"
+     ]
+    },
+    {
+     "vi": "Tự chọn",
+     "projects": 6,
+     "by": [
+      "GIMP",
+      "GNOME",
+      "KDE",
+      "LibreOffice",
+      "OBS Studio",
+      "VLC"
+     ]
+    },
+    {
+     "vi": "Custom",
+     "projects": 1,
+     "sameAsEnglish": true
+    },
+    {
+     "vi": "Độc đáo",
+     "projects": 1
+    },
+    {
+     "vi": "Tùy biến",
+     "projects": 1
+    },
+    {
+     "vi": "Tùy chọn",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Public",
+   "group": "States and choices",
+   "projects": 11,
+   "forms": [
+    {
+     "vi": "Công khai",
+     "projects": 7,
+     "by": [
+      "Discourse",
+      "Mastodon",
+      "Mattermost",
+      "NewPipe",
+      "OBS Studio",
+      "OpenStreetMap",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "Công cộng",
+     "projects": 3,
+     "by": [
+      "Element",
+      "GNOME",
+      "Zulip"
+     ]
+    },
+    {
+     "vi": "Chế dộ Công Khai",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Private",
+   "group": "States and choices",
+   "projects": 14,
+   "forms": [
+    {
+     "vi": "Riêng tư",
+     "projects": 13,
+     "by": [
+      "Android",
+      "Audacity",
+      "Discourse",
+      "Element",
+      "GNOME",
+      "Mastodon",
+      "Mattermost",
+      "NewPipe",
+      "Nextcloud",
+      "OBS Studio",
+      "Odoo",
+      "qBittorrent",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "RIÊNG",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Automatic",
+   "group": "States and choices",
+   "projects": 13,
+   "forms": [
+    {
+     "vi": "Tự động",
+     "projects": 12,
+     "by": [
+      "Android",
+      "Audacity",
+      "Discourse",
+      "GNOME",
+      "KeePassXC",
+      "LibreOffice",
+      "Mattermost",
+      "OBS Studio",
+      "qBittorrent",
+      "Thunderbird for Android",
+      "VLC",
+      "Zulip"
+     ]
+    },
+    {
+     "vi": "Automatic",
+     "projects": 1,
+     "sameAsEnglish": true
+    }
+   ]
+  },
+  {
+   "en": "Manual",
+   "group": "States and choices",
+   "projects": 9,
+   "forms": [
+    {
+     "vi": "Thủ công",
+     "projects": 7,
+     "by": [
+      "Audacity",
+      "GNOME",
+      "Joplin",
+      "LibreOffice",
+      "Odoo",
+      "qBittorrent",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "Hướng dẫn sử dụng",
+     "projects": 1
+    },
+    {
+     "vi": "Manual",
+     "projects": 1,
+     "sameAsEnglish": true
+    }
+   ]
+  },
+  {
+   "en": "Pending",
+   "group": "States and choices",
+   "projects": 11,
+   "forms": [
+    {
+     "vi": "Đang chờ",
+     "projects": 3,
+     "by": [
+      "GNOME",
+      "Nextcloud",
+      "Signal"
+     ]
+    },
+    {
+     "vi": "Đang chờ xử lý",
+     "projects": 3,
+     "by": [
+      "Android",
+      "Bitwarden",
+      "NewPipe"
+     ]
+    },
+    {
+     "vi": "Chờ duyệt",
+     "projects": 1
+    },
+    {
+     "vi": "Chờ xử lý",
+     "projects": 1
+    },
+    {
+     "vi": "CHƯA XỬ",
+     "projects": 1
+    },
+    {
+     "vi": "Đang treo",
+     "projects": 1
+    },
+    {
+     "vi": "Đợi duyệt",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Expired",
+   "group": "States and choices",
+   "projects": 9,
+   "forms": [
+    {
+     "vi": "Đã hết hạn",
+     "projects": 6,
+     "by": [
+      "Bitwarden",
+      "KeePassXC",
+      "Mattermost",
+      "Nextcloud",
+      "Odoo",
+      "Signal"
+     ]
+    },
+    {
+     "vi": "Hết hạn",
+     "projects": 2,
+     "by": [
+      "Discourse",
+      "Mastodon"
+     ]
+    },
+    {
+     "vi": "Quá hạn",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Read",
+   "group": "States and choices",
+   "projects": 9,
+   "forms": [
+    {
+     "vi": "Đọc",
+     "projects": 7,
+     "by": [
+      "GIMP",
+      "GNOME",
+      "KDE",
+      "MediaWiki",
+      "Nextcloud",
+      "Odoo",
+      "Wikipedia app"
+     ]
+    },
+    {
+     "vi": "Đã đọc",
+     "projects": 2,
+     "by": [
+      "Discourse",
+      "Mattermost"
+     ]
+    }
+   ]
+  },
+  {
+   "en": "Low",
+   "group": "States and choices",
+   "projects": 12,
+   "forms": [
+    {
+     "vi": "Thấp",
+     "projects": 11,
+     "by": [
+      "Android",
+      "Audacity",
+      "Discourse",
+      "Drupal",
+      "GIMP",
+      "GNOME",
+      "LibreOffice",
+      "Mattermost",
+      "OBS Studio",
+      "qBittorrent",
+      "Transmission"
+     ]
+    },
+    {
+     "vi": "Low",
+     "projects": 1,
+     "sameAsEnglish": true
+    }
+   ]
+  },
+  {
+   "en": "Medium",
+   "group": "States and choices",
+   "projects": 15,
+   "forms": [
+    {
+     "vi": "Trung bình",
+     "projects": 8,
+     "by": [
+      "Audacity",
+      "Discourse",
+      "GNOME",
+      "KeePassXC",
+      "Mattermost",
+      "qBittorrent",
+      "Thunderbird for Android",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "Vừa",
+     "projects": 6,
+     "by": [
+      "Android",
+      "Drupal",
+      "GIMP",
+      "KDE",
+      "LibreOffice",
+      "Signal"
+     ]
+    },
+    {
+     "vi": "Phương tiện",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "High",
+   "group": "States and choices",
+   "projects": 13,
+   "forms": [
+    {
+     "vi": "Cao",
+     "projects": 13,
+     "by": [
+      "Android",
+      "Audacity",
+      "Discourse",
+      "Drupal",
+      "GIMP",
+      "GNOME",
+      "Jellyfin",
+      "LibreOffice",
+      "Mastodon",
+      "Mattermost",
+      "OBS Studio",
+      "qBittorrent",
+      "Transmission"
+     ]
+    }
+   ]
+  },
+  {
+   "en": "Normal",
+   "group": "States and choices",
+   "projects": 12,
+   "forms": [
+    {
+     "vi": "Bình thường",
+     "projects": 9,
+     "by": [
+      "Discourse",
+      "GIMP",
+      "Jellyfin",
+      "KeePassXC",
+      "Odoo",
+      "qBittorrent",
+      "Transmission",
+      "VLC",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "Chuẩn",
+     "projects": 2,
+     "by": [
+      "GNOME",
+      "LibreOffice"
+     ]
+    },
+    {
+     "vi": "Thường",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Dark",
+   "group": "States and choices",
+   "projects": 19,
+   "forms": [
+    {
+     "vi": "Tối",
+     "projects": 18,
+     "by": [
+      "AntennaPod",
+      "Audacity",
+      "Bitwarden",
+      "Discourse",
+      "Element",
+      "F-Droid",
+      "Firefox",
+      "GNOME",
+      "KeePassXC",
+      "Mastodon",
+      "NewPipe",
+      "Odoo",
+      "OpenStreetMap",
+      "qBittorrent",
+      "Thunderbird for Android",
+      "VLC",
+      "Wikipedia app",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "Dark",
+     "projects": 1,
+     "sameAsEnglish": true
+    }
+   ]
+  },
+  {
+   "en": "Light",
+   "group": "States and choices",
+   "projects": 17,
+   "forms": [
+    {
+     "vi": "Sáng",
+     "projects": 14,
+     "by": [
+      "AntennaPod",
+      "Bitwarden",
+      "Discourse",
+      "Element",
+      "F-Droid",
+      "Firefox",
+      "KeePassXC",
+      "Mastodon",
+      "NewPipe",
+      "OpenStreetMap",
+      "qBittorrent",
+      "Thunderbird for Android",
+      "Wikipedia app",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "Light",
+     "projects": 2,
+     "sameAsEnglish": true,
+     "by": [
+      "Joplin",
+      "Odoo"
+     ]
+    },
+    {
+     "vi": "Nhẹ",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Never",
+   "group": "States and choices",
+   "projects": 24,
+   "forms": [
+    {
+     "vi": "Không bao giờ",
+     "projects": 21,
+     "by": [
+      "Android",
+      "AntennaPod",
+      "Bitwarden",
+      "Discourse",
+      "Firefox",
+      "GNOME",
+      "Jellyfin",
+      "KDE",
+      "KeePassXC",
+      "Mastodon",
+      "Mattermost",
+      "NewPipe",
+      "Nextcloud",
+      "Odoo",
+      "qBittorrent",
+      "Signal",
+      "Thunderbird for Android",
+      "Transmission",
+      "VLC",
+      "Wikipedia app",
+      "Zulip"
+     ]
+    },
+    {
+     "vi": "Chưa bao giờ",
+     "projects": 1
+    },
+    {
+     "vi": "Chưa từng cập nhật",
+     "projects": 1
+    },
+    {
+     "vi": "Vô hạn",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Always",
+   "group": "States and choices",
+   "projects": 17,
+   "forms": [
+    {
+     "vi": "Luôn luôn",
+     "projects": 17,
+     "by": [
+      "Android",
+      "AntennaPod",
+      "Discourse",
+      "Firefox",
+      "GNOME",
+      "Joplin",
+      "LibreOffice",
+      "Mastodon",
+      "Mattermost",
+      "NewPipe",
+      "Odoo",
+      "qBittorrent",
+      "Signal",
+      "Thunderbird for Android",
+      "VLC",
+      "WordPress",
+      "Zulip"
+     ]
+    }
+   ]
+  },
+  {
+   "en": "Untitled",
+   "group": "States and choices",
+   "projects": 11,
+   "forms": [
+    {
+     "vi": "Không tên",
+     "projects": 4,
+     "by": [
+      "GIMP",
+      "GNOME",
+      "LibreOffice",
+      "OBS Studio"
+     ]
+    },
+    {
+     "vi": "Không có tiêu đề",
+     "projects": 3,
+     "by": [
+      "Discourse",
+      "Odoo",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "Chưa có tên",
+     "projects": 2,
+     "by": [
+      "Audacity",
+      "Joplin"
+     ]
+    },
+    {
+     "vi": "Chưa đặt tên",
+     "projects": 1
+    },
+    {
+     "vi": "Chưa đặt tên cho tiêu đề",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Status",
+   "group": "States and choices",
+   "projects": 19,
+   "forms": [
+    {
+     "vi": "Trạng thái",
+     "projects": 19,
+     "by": [
+      "Android",
+      "Bitwarden",
+      "Discourse",
+      "Drupal",
+      "GNOME",
+      "Jellyfin",
+      "Joplin",
+      "KeePassXC",
+      "LibreOffice",
+      "Mastodon",
+      "Mattermost",
+      "OBS Studio",
+      "Odoo",
+      "OpenStreetMap",
+      "qBittorrent",
+      "Signal",
+      "VLC",
+      "WordPress",
+      "Zulip"
+     ]
+    }
+   ]
+  },
+  {
+   "en": "State",
+   "group": "States and choices",
+   "projects": 10,
+   "forms": [
+    {
+     "vi": "Tình trạng",
+     "projects": 3,
+     "by": [
+      "GIMP",
+      "OBS Studio",
+      "Transmission"
+     ]
+    },
+    {
+     "vi": "Bang",
+     "projects": 2,
+     "by": [
+      "Drupal",
+      "KDE"
+     ]
+    },
+    {
+     "vi": "Trạng thái",
+     "projects": 2,
+     "by": [
+      "GNOME",
+      "Mattermost"
+     ]
+    },
+    {
+     "vi": "Tỉnh",
+     "projects": 1
+    },
+    {
+     "vi": "Tỉnh/Tiểu bang",
+     "projects": 1
+    },
+    {
+     "vi": "Tỉnh/TP",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Today",
+   "group": "Time",
+   "projects": 16,
+   "forms": [
+    {
+     "vi": "Hôm nay",
+     "projects": 16,
+     "by": [
+      "AntennaPod",
+      "Bitwarden",
+      "Discourse",
+      "Django",
+      "GNOME",
+      "KDE",
+      "LibreOffice",
+      "Mastodon",
+      "Mattermost",
+      "Nextcloud",
+      "Odoo",
+      "Signal",
+      "Thunderbird for Android",
+      "Wikipedia app",
+      "WordPress",
+      "Zulip"
+     ]
+    }
+   ]
+  },
+  {
+   "en": "Yesterday",
+   "group": "Time",
+   "projects": 11,
+   "forms": [
+    {
+     "vi": "Hôm qua",
+     "projects": 10,
+     "by": [
+      "Discourse",
+      "GNOME",
+      "Jellyfin",
+      "KDE",
+      "Mattermost",
+      "Odoo",
+      "Signal",
+      "Wikipedia app",
+      "WordPress",
+      "Zulip"
+     ]
+    },
+    {
+     "vi": "Yesterday",
+     "projects": 1,
+     "sameAsEnglish": true
+    }
+   ]
+  },
+  {
+   "en": "Day",
+   "group": "Time",
+   "projects": 8,
+   "forms": [
+    {
+     "vi": "Ngày",
+     "projects": 8,
+     "by": [
+      "Android",
+      "Drupal",
+      "GNOME",
+      "LibreOffice",
+      "Mastodon",
+      "Odoo",
+      "Wikipedia app",
+      "WordPress"
+     ]
+    }
+   ]
+  },
+  {
+   "en": "Month",
+   "group": "Time",
+   "projects": 8,
+   "forms": [
+    {
+     "vi": "Tháng",
+     "projects": 7,
+     "by": [
+      "Discourse",
+      "Drupal",
+      "GNOME",
+      "LibreOffice",
+      "Odoo",
+      "Wikipedia app",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "Month",
+     "projects": 1,
+     "sameAsEnglish": true
+    }
+   ]
+  },
+  {
+   "en": "Year",
+   "group": "Time",
+   "projects": 11,
+   "forms": [
+    {
+     "vi": "Năm",
+     "projects": 10,
+     "by": [
+      "Android",
+      "Audacity",
+      "Discourse",
+      "Drupal",
+      "GNOME",
+      "Jellyfin",
+      "LibreOffice",
+      "OBS Studio",
+      "Odoo",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "Year",
+     "projects": 1,
+     "sameAsEnglish": true
+    }
+   ]
+  },
+  {
+   "en": "Days",
+   "group": "Time",
+   "projects": 13,
+   "forms": [
+    {
+     "vi": "Ngày",
+     "projects": 12,
+     "by": [
+      "Android",
+      "Audacity",
+      "Discourse",
+      "GNOME",
+      "Joplin",
+      "KeePassXC",
+      "Mattermost",
+      "MediaWiki",
+      "Odoo",
+      "qBittorrent",
+      "VLC",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "Days",
+     "projects": 1,
+     "sameAsEnglish": true
+    }
+   ]
+  },
+  {
+   "en": "Hours",
+   "group": "Time",
+   "projects": 10,
+   "forms": [
+    {
+     "vi": "Giờ",
+     "projects": 8,
+     "by": [
+      "Android",
+      "Bitwarden",
+      "GNOME",
+      "Mattermost",
+      "MediaWiki",
+      "OBS Studio",
+      "Odoo",
+      "WordPress"
+     ]
+    },
+    {
+     "vi": "Tiếng",
+     "projects": 2,
+     "by": [
+      "AntennaPod",
+      "Discourse"
+     ]
+    }
+   ]
+  },
+  {
+   "en": "Minutes",
+   "group": "Time",
+   "projects": 11,
+   "forms": [
+    {
+     "vi": "Phút",
+     "projects": 11,
+     "by": [
+      "AntennaPod",
+      "Audacity",
+      "Bitwarden",
+      "Discourse",
+      "GNOME",
+      "LibreOffice",
+      "Mattermost",
+      "MediaWiki",
+      "OBS Studio",
+      "Odoo",
+      "WordPress"
+     ]
+    }
+   ]
+  },
+  {
+   "en": "Seconds",
+   "group": "Time",
+   "projects": 8,
+   "forms": [
+    {
+     "vi": "Giây",
+     "projects": 8,
+     "by": [
+      "AntennaPod",
+      "Audacity",
+      "Discourse",
+      "Drupal",
+      "GNOME",
+      "KeePassXC",
+      "Mattermost",
+      "OBS Studio"
+     ]
+    }
+   ]
+  },
+  {
+   "en": "Monday",
+   "group": "Time",
+   "projects": 10,
+   "forms": [
+    {
+     "vi": "Thứ Hai",
+     "projects": 9,
+     "by": [
+      "Android",
+      "Discourse",
+      "Drupal",
+      "GNOME",
+      "Jellyfin",
+      "Mattermost",
+      "Odoo",
+      "WordPress",
+      "Zulip"
+     ]
+    },
+    {
+     "vi": "Thứ 2",
+     "projects": 1
+    }
+   ]
+  },
+  {
+   "en": "Sunday",
+   "group": "Time",
+   "projects": 10,
+   "forms": [
+    {
+     "vi": "Chủ Nhật",
+     "projects": 10,
+     "by": [
+      "Android",
+      "Discourse",
+      "Django",
+      "Drupal",
+      "GNOME",
+      "Jellyfin",
+      "Mattermost",
+      "Odoo",
+      "WordPress",
+      "Zulip"
+     ]
+    }
+   ]
+  }
+ ]
+}

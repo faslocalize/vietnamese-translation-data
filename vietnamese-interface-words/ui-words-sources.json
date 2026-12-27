@@ -1,0 +1,78 @@
+{
+ "projects": [
+  { "name": "Android", "url": "https://github.com/aosp-mirror/platform_frameworks_base", "licence": "Apache-2.0", "kind": "android", "files": [
+   ["aosp-mirror/platform_frameworks_base/HEAD/core/res/res/values/strings.xml", "aosp-mirror/platform_frameworks_base/HEAD/core/res/res/values-vi/strings.xml"],
+   ["aosp-mirror/platform_packages_apps_settings/HEAD/res/values/strings.xml", "aosp-mirror/platform_packages_apps_settings/HEAD/res/values-vi/strings.xml"],
+   ["aosp-mirror/platform_frameworks_base/HEAD/packages/SystemUI/res/values/strings.xml", "aosp-mirror/platform_frameworks_base/HEAD/packages/SystemUI/res/values-vi/strings.xml"] ] },
+  { "name": "AntennaPod", "url": "https://github.com/AntennaPod/AntennaPod", "licence": "GPL-3.0", "kind": "android", "files": [
+   ["AntennaPod/AntennaPod/HEAD/ui/i18n/src/main/res/values/strings.xml", "AntennaPod/AntennaPod/HEAD/ui/i18n/src/main/res/values-vi/strings.xml"] ] },
+  { "name": "Audacity", "url": "https://github.com/audacity/audacity", "licence": "GPL-3.0", "kind": "po", "files": [["audacity/audacity/HEAD/au3/locale/vi.po"]] },
+  { "name": "Bitwarden", "url": "https://github.com/bitwarden/clients", "licence": "GPL-3.0", "kind": "json", "files": [
+   ["bitwarden/clients/HEAD/apps/web/src/locales/en/messages.json", "bitwarden/clients/HEAD/apps/web/src/locales/vi/messages.json"],
+   ["bitwarden/clients/HEAD/apps/browser/src/_locales/en/messages.json", "bitwarden/clients/HEAD/apps/browser/src/_locales/vi/messages.json"] ] },
+  { "name": "Discourse", "url": "https://github.com/discourse/discourse", "licence": "GPL-2.0", "kind": "yaml", "files": [
+   ["discourse/discourse/HEAD/config/locales/client.en.yml", "discourse/discourse/HEAD/config/locales/client.vi.yml"] ] },
+  { "name": "Django", "url": "https://github.com/django/django", "licence": "BSD-3-Clause", "kind": "po", "files": [
+   ["django/django/HEAD/django/conf/locale/vi/LC_MESSAGES/django.po"], ["django/django/HEAD/django/contrib/admin/locale/vi/LC_MESSAGES/django.po"], ["django/django/HEAD/django/contrib/auth/locale/vi/LC_MESSAGES/django.po"] ] },
+  { "name": "Drupal", "url": "https://localize.drupal.org/translate/languages/vi", "licence": "GPL-2.0", "kind": "po", "files": [["https://ftp.drupal.org/files/translations/all/drupal/drupal-11.0.0.vi.po"]] },
+  { "name": "Element", "url": "https://github.com/element-hq/element-web", "licence": "AGPL-3.0", "kind": "json", "files": [
+   ["element-hq/element-web/HEAD/apps/web/src/i18n/strings/en_EN.json", "element-hq/element-web/HEAD/apps/web/src/i18n/strings/vi.json"] ] },
+  { "name": "F-Droid", "url": "https://gitlab.com/fdroid/fdroidclient", "licence": "GPL-3.0", "kind": "android", "files": [
+   ["https://gitlab.com/fdroid/fdroidclient/-/raw/master/app/src/main/res/values/strings.xml", "https://gitlab.com/fdroid/fdroidclient/-/raw/master/app/src/main/res/values-vi/strings.xml"] ] },
+  { "name": "Firefox", "url": "https://github.com/mozilla-l10n/firefox-l10n", "licence": "MPL-2.0", "kind": "fluent", "files": [
+   ["mozilla-l10n/firefox-l10n-source/HEAD/browser/browser/menubar.ftl", "mozilla-l10n/firefox-l10n/HEAD/vi/browser/browser/menubar.ftl"],
+   ["mozilla-l10n/firefox-l10n-source/HEAD/browser/browser/preferences/preferences.ftl", "mozilla-l10n/firefox-l10n/HEAD/vi/browser/browser/preferences/preferences.ftl"],
+   ["mozilla-l10n/firefox-l10n-source/HEAD/browser/browser/browser.ftl", "mozilla-l10n/firefox-l10n/HEAD/vi/browser/browser/browser.ftl"],
+   ["mozilla-l10n/firefox-l10n-source/HEAD/browser/browser/browserContext.ftl", "mozilla-l10n/firefox-l10n/HEAD/vi/browser/browser/browserContext.ftl"],
+   ["mozilla-l10n/firefox-l10n-source/HEAD/browser/browser/downloads.ftl", "mozilla-l10n/firefox-l10n/HEAD/vi/browser/browser/downloads.ftl"],
+   ["mozilla-l10n/firefox-l10n-source/HEAD/browser/browser/places.ftl", "mozilla-l10n/firefox-l10n/HEAD/vi/browser/browser/places.ftl"],
+   ["mozilla-l10n/firefox-l10n-source/HEAD/browser/browser/appmenu.ftl", "mozilla-l10n/firefox-l10n/HEAD/vi/browser/browser/appmenu.ftl"],
+   ["mozilla-l10n/firefox-l10n-source/HEAD/toolkit/toolkit/global/textActions.ftl", "mozilla-l10n/firefox-l10n/HEAD/vi/toolkit/toolkit/global/textActions.ftl"],
+   ["mozilla-l10n/firefox-l10n-source/HEAD/toolkit/toolkit/about/aboutAddons.ftl", "mozilla-l10n/firefox-l10n/HEAD/vi/toolkit/toolkit/about/aboutAddons.ftl"],
+   ["mozilla-l10n/firefox-l10n-source/HEAD/toolkit/toolkit/printing/printUI.ftl", "mozilla-l10n/firefox-l10n/HEAD/vi/toolkit/toolkit/printing/printUI.ftl"] ] },
+  { "name": "GIMP", "url": "https://gitlab.gnome.org/GNOME/gimp", "licence": "GPL-3.0", "kind": "po", "files": [["GNOME/gimp/HEAD/po/vi.po"]] },
+  { "name": "GNOME", "url": "https://gitlab.gnome.org/GNOME", "licence": "GPL and LGPL", "kind": "po", "files": [
+   ["GNOME/gtk/HEAD/po/vi.po"], ["GNOME/nautilus/HEAD/po/vi.po"], ["GNOME/gnome-control-center/HEAD/po/vi.po"],
+   ["GNOME/gnome-shell/HEAD/po/vi.po"], ["GNOME/evolution/HEAD/po/vi.po"], ["GNOME/epiphany/HEAD/po/vi.po"] ] },
+  { "name": "Jellyfin", "url": "https://github.com/jellyfin/jellyfin-web", "licence": "GPL-2.0", "kind": "json", "files": [
+   ["jellyfin/jellyfin-web/HEAD/src/strings/en-us.json", "jellyfin/jellyfin-web/HEAD/src/strings/vi.json"] ] },
+  { "name": "Joplin", "url": "https://github.com/laurent22/joplin", "licence": "AGPL-3.0", "kind": "po", "files": [["laurent22/joplin/HEAD/packages/tools/locales/vi.po"]] },
+  { "name": "KDE", "url": "https://invent.kde.org/", "licence": "GPL and LGPL", "kind": "po", "files": [
+   ["KDE/kio/HEAD/po/vi/kio6.po"], ["KDE/kxmlgui/HEAD/po/vi/kxmlgui6.po"], ["KDE/kconfigwidgets/HEAD/po/vi/kconfigwidgets6.po"], ["KDE/dolphin/HEAD/po/vi/dolphin.po"], ["KDE/kate/HEAD/po/vi/kate.po"],
+   ["KDE/okular/HEAD/po/vi/okular.po"], ["KDE/plasma-desktop/HEAD/po/vi/plasma_shell_org.kde.plasma.desktop.po"], ["KDE/systemsettings/HEAD/po/vi/systemsettings.po"] ] },
+  { "name": "KeePassXC", "url": "https://github.com/keepassxreboot/keepassxc", "licence": "GPL-2.0 or GPL-3.0", "kind": "qt", "files": [["keepassxreboot/keepassxc/HEAD/share/translations/keepassxc_vi.ts"]] },
+  { "name": "LibreOffice", "url": "https://github.com/LibreOffice/translations", "licence": "MPL-2.0", "kind": "po", "files": [
+   ["LibreOffice/translations/HEAD/source/vi/cui/messages.po"], ["LibreOffice/translations/HEAD/source/vi/vcl/messages.po"], ["LibreOffice/translations/HEAD/source/vi/sfx2/messages.po"], ["LibreOffice/translations/HEAD/source/vi/sw/messages.po"],
+   ["LibreOffice/translations/HEAD/source/vi/officecfg/registry/data/org/openoffice/Office/UI.po"] ] },
+  { "name": "Mastodon", "url": "https://github.com/mastodon/mastodon", "licence": "AGPL-3.0", "kind": "json", "files": [
+   ["mastodon/mastodon/HEAD/app/javascript/mastodon/locales/en.json", "mastodon/mastodon/HEAD/app/javascript/mastodon/locales/vi.json"] ] },
+  { "name": "Mastodon", "url": "https://github.com/mastodon/mastodon", "licence": "AGPL-3.0", "kind": "yaml", "files": [
+   ["mastodon/mastodon/HEAD/config/locales/en.yml", "mastodon/mastodon/HEAD/config/locales/vi.yml"] ] },
+  { "name": "Mattermost", "url": "https://github.com/mattermost/mattermost", "licence": "Apache-2.0", "kind": "json", "files": [
+   ["mattermost/mattermost/HEAD/webapp/channels/src/i18n/en.json", "mattermost/mattermost/HEAD/webapp/channels/src/i18n/vi.json"] ] },
+  { "name": "MediaWiki", "url": "https://github.com/wikimedia/mediawiki", "licence": "GPL-2.0", "kind": "json", "files": [
+   ["wikimedia/mediawiki/HEAD/languages/i18n/en.json", "wikimedia/mediawiki/HEAD/languages/i18n/vi.json"] ] },
+  { "name": "NewPipe", "url": "https://github.com/TeamNewPipe/NewPipe", "licence": "GPL-3.0", "kind": "android", "files": [
+   ["TeamNewPipe/NewPipe/HEAD/app/src/main/res/values/strings.xml", "TeamNewPipe/NewPipe/HEAD/app/src/main/res/values-vi/strings.xml"] ] },
+  { "name": "Nextcloud", "url": "https://github.com/nextcloud/server", "licence": "AGPL-3.0", "kind": "nextcloud", "files": [
+   ["nextcloud/server/HEAD/core/l10n/vi.json"], ["nextcloud/server/HEAD/apps/files/l10n/vi.json"], ["nextcloud/server/HEAD/apps/settings/l10n/vi.json"], ["nextcloud/server/HEAD/apps/files_sharing/l10n/vi.json"] ] },
+  { "name": "OBS Studio", "url": "https://github.com/obsproject/obs-studio", "licence": "GPL-2.0", "kind": "ini", "files": [
+   ["obsproject/obs-studio/HEAD/frontend/data/locale/en-US.ini", "obsproject/obs-studio/HEAD/frontend/data/locale/vi-VN.ini"] ] },
+  { "name": "Odoo", "url": "https://github.com/odoo/odoo", "licence": "LGPL-3.0", "kind": "po", "files": [
+   ["odoo/odoo/HEAD/addons/web/i18n/vi.po"], ["odoo/odoo/HEAD/odoo/addons/base/i18n/vi.po"], ["odoo/odoo/HEAD/addons/website_sale/i18n/vi.po"], ["odoo/odoo/HEAD/addons/mail/i18n/vi.po"], ["odoo/odoo/HEAD/addons/sale/i18n/vi.po"], ["odoo/odoo/HEAD/addons/account/i18n/vi.po"] ] },
+  { "name": "OpenStreetMap", "url": "https://github.com/openstreetmap/openstreetmap-website", "licence": "GPL-2.0", "kind": "yaml", "files": [
+   ["openstreetmap/openstreetmap-website/HEAD/config/locales/en.yml", "openstreetmap/openstreetmap-website/HEAD/config/locales/vi.yml"] ] },
+  { "name": "qBittorrent", "url": "https://github.com/qbittorrent/qBittorrent", "licence": "GPL-2.0", "kind": "qt", "files": [["qbittorrent/qBittorrent/HEAD/src/lang/qbittorrent_vi.ts"]] },
+  { "name": "Signal", "url": "https://github.com/signalapp/Signal-Android", "licence": "AGPL-3.0", "kind": "android", "files": [
+   ["signalapp/Signal-Android/HEAD/app/src/main/res/values/strings.xml", "signalapp/Signal-Android/HEAD/app/src/main/res/values-vi/strings.xml"] ] },
+  { "name": "Thunderbird for Android", "url": "https://github.com/thunderbird/thunderbird-android", "licence": "Apache-2.0", "kind": "android", "files": [
+   ["thunderbird/thunderbird-android/HEAD/legacy/ui/legacy/src/main/res/values/strings.xml", "thunderbird/thunderbird-android/HEAD/legacy/ui/legacy/src/main/res/values-vi/strings.xml"] ] },
+  { "name": "Transmission", "url": "https://github.com/transmission/transmission", "licence": "GPL-2.0 or GPL-3.0", "kind": "po", "files": [["transmission/transmission/HEAD/po/vi.po"]] },
+  { "name": "VLC", "url": "https://github.com/videolan/vlc", "licence": "GPL-2.0", "kind": "po", "files": [["videolan/vlc/HEAD/po/vi.po"]] },
+  { "name": "Wikipedia app", "url": "https://github.com/wikimedia/apps-android-wikipedia", "licence": "Apache-2.0", "kind": "android", "files": [
+   ["wikimedia/apps-android-wikipedia/HEAD/app/src/main/res/values/strings.xml", "wikimedia/apps-android-wikipedia/HEAD/app/src/main/res/values-vi/strings.xml"] ] },
+  { "name": "WordPress", "url": "https://translate.wordpress.org/locale/vi/default/wp/", "licence": "GPL-2.0", "kind": "po", "files": [["https://translate.wordpress.org/projects/wp/dev/vi/default/export-translations/?format=po"]] },
+  { "name": "Zulip", "url": "https://github.com/zulip/zulip", "licence": "Apache-2.0", "kind": "map", "files": [["zulip/zulip/HEAD/locale/vi/translations.json"]] },
+  { "name": "Zulip", "url": "https://github.com/zulip/zulip", "licence": "Apache-2.0", "kind": "po", "files": [["zulip/zulip/HEAD/locale/vi/LC_MESSAGES/django.po"]] }
+ ]
+}

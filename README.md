@@ -10,6 +10,10 @@ Everything here was made on public corpora, on rows written for the purpose, or 
 | [`vietnamese-dates`](vietnamese-dates/) | How published Vietnamese writes the day and the month of a date: with or without a leading zero. Counts on ten public English–Vietnamese corpora, and the script that made them | https://faslocalize.com/data/vietnamese-date-leading-zero |
 | [`term-check-public-documents`](term-check-public-documents/) | A terminology check on 270 rows of three public US documents translated into Vietnamese: the 27 places where an agreed term was missing from the row, what stood there instead, and the one row that changed | https://faslocalize.com/data/term-check-public-documents |
 | [`translation-api-prices`](translation-api-prices/) | List prices of six translation APIs (Google, DeepL, Microsoft, Amazon, Lara, FAS) in one unit, what a file costs, what each API sends back, and the page every line was read on | https://faslocalize.com/data/translation-api-prices |
+| [`placeholder-test-set`](placeholder-test-set/) | 100 short strings with placeholders, tags and plurals in 20 formats, each with a right and a broken Vietnamese translation, and a script that scores your own translations into any language | https://faslocalize.com/data/placeholder-test-set |
+| [`vietnamese-number-format`](vietnamese-number-format/) | How published translations write decimals, thousands, percent and money in Vietnamese: counts on public corpora, 48 amounts written right and wrong, and a script that finds leftover English numbers in a file | https://faslocalize.com/data/vietnamese-number-format |
+| [`english-vietnamese-text-length`](english-vietnamese-text-length/) | How much longer Vietnamese is than English, and how much room a label needs for every English length | https://faslocalize.com/data/english-vietnamese-text-length |
+| [`vietnamese-interface-words`](vietnamese-interface-words/) | What 33 open-source programs call Save, Cancel, Settings and 227 other interface words in Vietnamese, one vote for each program | https://faslocalize.com/data/vietnamese-interface-words |
 
 ## scale-word-pairs
 
@@ -77,8 +81,55 @@ List prices in US dollars before tax, read on each vendor's own page on 2026-12-
 
 Limits: list prices only, without volume discounts, taxes or regional prices. DeepL shows different prices by country: these are the ones for the United States. Vendors change prices without notice, so follow the source before you decide. FAS is one of the six and sells the most expensive of them per word: its price includes the check of every line.
 
+## placeholder-test-set
+
+- `placeholder-test-set.json`: 100 rows with `id`, `kind` (one of 20 formats, such as ICU plurals, `%1$s`, HTML tags), `source`, `keep` (the marks that must come back letter by letter), `right`, `wrong` and `fault` (one of 12 kinds, such as "the name inside was translated"), and the names of the kinds and faults.
+- `placeholder-test-set.csv`: the same rows as a table; the columns are `id, kind, english, keep, right, wrong, fault`.
+- `score-placeholders.mjs`: tells which marks your translations lost. Node.js 20 or later, no dependency, no network.
+
+```
+node placeholder-test-set/score-placeholders.mjs my-translations.json
+node placeholder-test-set/score-placeholders.mjs --sample
+```
+
+It compares the marks, not the words, so it works for every target language, and it ends with code 1 when a mark is broken.
+
+Limits: the strings are short sentences written for the set, and the broken versions were made by hand. The set shows what a check can see, not how often a translation breaks something. The right Vietnamese is one good version of several. Three faults leave every mark in place and only change its position: no comparison finds them.
+
+## vietnamese-number-format
+
+- `vietnamese-numbers.json`: the counts, corpus by corpus and in total, counted on 2026-12-27.
+- `vietnamese-amounts.csv`: 48 amounts, with the columns `kind, english, vietnamese, wrong, why`.
+- `find-english-numbers.mjs`: lists the numbers of a Vietnamese file that still look English, with the Vietnamese way to write each. Ends with code 1 when it found something.
+- `count-vi-numbers.mjs`: the counting script.
+
+Result: 53,135 numbers of English texts were looked up in their published Vietnamese translations. 37.1% of the decimals keep the English point, and 34.6% of the thousands keep the English comma.
+
+Limits: most of the numbers stand in translated encyclopedia articles, so look at the shares by corpus before you quote the total. The count says how common a way of writing is, not that it is right.
+
+## english-vietnamese-text-length
+
+- `label-room.csv`: for every length of an English label, the room in which half, nine of ten and nineteen of twenty Vietnamese labels fit. Columns: `english_characters, pairs, half_fit_in, nine_of_ten_fit_in, nineteen_of_twenty_fit_in`.
+- `english-vietnamese-text-length.json`: all counts, corpus by corpus, in characters, words and bytes, counted on 2026-12-27.
+- `count-text-length.mjs`: the counting script.
+
+Result: over 1,032,568 pairs of sentences the Vietnamese has 0.99 times the characters of the English. Labels of up to 10 characters become 1.33 times as long in the middle case. With 10 more characters than the English, nine Vietnamese labels in ten fit.
+
+Limits: the labels come from desktop programs and wikis; an app for phones may use shorter words. Characters are not pixels.
+
+## vietnamese-interface-words
+
+- `vietnamese-interface-words.csv`: 230 English words with their Vietnamese names and votes. Columns: `english, group, projects, vietnamese, used_by, other_names`.
+- `vietnamese-interface-words.json`: the same with the programs behind each name.
+- `ui-words-sources.json`: the 33 programs, the files that were read and their licences.
+- `count-ui-words.mjs`: the counting script. It downloads the files of the list when the folder does not hold them yet.
+
+Result on 2026-12-27: for 85 of the 230 words at least nine programs in ten use the same name; 51 words have two names in wide use, such as "Hủy" and "Hủy bỏ" for Cancel.
+
+Limits: open-source programs are translated by volunteers. The count says what is common, not what is best. The texts themselves are not in this repository; each program keeps its own licence.
+
 ## Licence
 
-The data files are under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): reuse them with a link to the page of the set. The script is under the MIT licence. See [LICENSE.md](LICENSE.md).
+The data files are under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): reuse them with a link to the page of the set. The scripts are under the MIT licence. See [LICENSE.md](LICENSE.md).
 
 Questions or a mistake in a row: open an issue, or write to business@faslocalize.com.

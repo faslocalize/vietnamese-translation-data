@@ -1,0 +1,49 @@
+kind,english,vietnamese,wrong,why
+Decimals,The average is 7.5.,"Điểm trung bình là 7,5.",Điểm trung bình là 7.5.,A comma stands before the decimals
+Decimals,The film scored 4.8 out of 5.,"Bộ phim được 4,8/5 điểm.",Bộ phim được 4.8/5 điểm.,A comma stands before the decimals
+Decimals,The lens is 0.5 mm thick.,"Thấu kính dày 0,5 mm.",Thấu kính dày 0.5 mm.,A comma stands before the decimals
+Decimals,The limit is 0.001 grams.,"Giới hạn là 0,001 gam.",Giới hạn là 0.001 gam.,A comma stands before the decimals
+Decimals,The sample weighs 1.234 kg.,"Mẫu nặng 1,234 kg.",Mẫu nặng 1.234 kg.,Read as one thousand two hundred thirty-four kilograms
+Decimals,It grew by .5 points.,"Chỉ số tăng 0,5 điểm.","Chỉ số tăng ,5 điểm.",The zero before the comma is always written
+Decimals,A distance of 12.75 km,"Quãng đường 12,75 km",Quãng đường 12.75 km,A comma stands before the decimals
+Thousands,"The plan has 1,000 seats.",Gói này có 1.000 chỗ.,"Gói này có 1,000 chỗ.",Read as exactly one
+Thousands,"25,000 people came.",Có 25.000 người đến dự.,"Có 25,000 người đến dự.",Read as twenty-five
+Thousands,"More than 10,000 steps a day",Hơn 10.000 bước mỗi ngày,"Hơn 10,000 bước mỗi ngày",A dot stands between the thousands
+Thousands,"The city has 1,234,567 inhabitants.",Thành phố có 1.234.567 dân.,"Thành phố có 1,234,567 dân.",A dot stands between the thousands
+Thousands,"The file has 48,210 rows.",Tệp có 48.210 dòng.,"Tệp có 48,210 dòng.",A dot stands between the thousands
+Thousands,"A battery of 5,000 mAh",Pin 5.000 mAh,"Pin 5,000 mAh",A dot stands between the thousands
+Thousands and decimals,"The total is 1,234.56.","Tổng cộng là 1.234,56.","Tổng cộng là 1,234.56.",Dot and comma change places
+Thousands and decimals,"The balance is 98,765.40.","Số dư là 98.765,40.",Số dư là 98.765.40.,Only one of the two marks was changed
+Thousands and decimals,"An area of 3,287.5 square kilometres","Diện tích 3.287,5 kilômét vuông","Diện tích 3,287.5 kilômét vuông",Dot and comma change places
+"Million, billion, trillion",3.5 million users,"3,5 triệu người dùng",3.5 triệu người dùng,A comma stands before the decimals
+"Million, billion, trillion",A market of 1.2 billion people,"Thị trường 1,2 tỷ người",Thị trường 1.2 tỷ người,A comma stands before the decimals
+"Million, billion, trillion",The debt is 4.5 trillion dollars.,"Khoản nợ là 4,5 nghìn tỷ đô la.",Khoản nợ là 4.5 nghìn tỷ đô la.,A comma stands before the decimals
+"Million, billion, trillion",The app has 2.4 million downloads.,"Ứng dụng có 2,4 triệu lượt tải.",Ứng dụng có 2.4 triệu lượt tải.,A comma stands before the decimals
+Percent,Prices rose by 2.75%.,"Giá tăng 2,75%.",Giá tăng 2.75%.,A comma stands before the decimals
+Percent,15 percent of the users,15% người dùng,15 % người dùng,No space before the percent sign
+Percent,Available 99.9% of the time,"Hoạt động 99,9% thời gian",Hoạt động 99.9% thời gian,A comma stands before the decimals
+Percent,The rate rose by 0.25 percentage points.,"Lãi suất tăng 0,25 điểm phần trăm.","Lãi suất tăng 0,25%.",A percentage point is not a percent
+Money,The ticket costs $3.50.,"Vé có giá 3,50 đô la.",Vé có giá $3.50.,"The amount stands before the currency, with a comma"
+Money,"The laptop costs $1,299.99.","Máy tính có giá 1.299,99 đô la.","Máy tính có giá 1,299.99 đô la.",Dot and comma change places
+Money,"The fee is VND 250,000.",Phí là 250.000 đồng.,"Phí là 250,000 đồng.",Read as two hundred fifty dong
+Money,"The deposit is ₫1,250,000.",Tiền đặt cọc là 1.250.000 ₫.,"Tiền đặt cọc là ₫1,250,000.",The sign ₫ stands after the amount
+Money,The project costs US$2.5 million.,"Dự án có chi phí 2,5 triệu USD.",Dự án có chi phí 2.5 triệu USD.,A comma stands before the decimals
+Money,A coffee is €4.20.,"Một ly cà phê giá 4,20 euro.",Một ly cà phê giá 4.20 euro.,A comma stands before the decimals
+Money,"One dollar is 25,963 dong.",Một đô la là 25.963 đồng.,"Một đô la là 25,963 đồng.",Read as about twenty-six dong
+Units and measures,Normal body temperature is 36.6°C.,"Nhiệt độ cơ thể bình thường là 36,6°C.",Nhiệt độ cơ thể bình thường là 36.6°C.,A comma stands before the decimals
+Units and measures,It was -4.2°C at night.,"Ban đêm nhiệt độ là -4,2°C.",Ban đêm nhiệt độ là -4.2°C.,A comma stands before the decimals
+Units and measures,The table is 1.6 metres long.,"Chiếc bàn dài 1,6 mét.",Chiếc bàn dài 1.6 mét.,A comma stands before the decimals
+Units and measures,The flight takes 2.5 hours.,"Chuyến bay kéo dài 2,5 giờ.",Chuyến bay kéo dài 2.5 giờ.,A comma stands before the decimals
+Units and measures,A screen of 6.1 inches,"Màn hình 6,1 inch",Màn hình 6.1 inch,A comma stands before the decimals
+Lists and ranges,"Texts of 1,500–2,000 words",Bài viết 1.500–2.000 từ,"Bài viết 1,500–2,000 từ",A dot stands between the thousands
+Lists and ranges,Between 3.5 and 4.5 stars,"Từ 3,5 đến 4,5 sao",Từ 3.5 đến 4.5 sao,A comma stands before the decimals
+Lists and ranges,"The sizes are 1.5, 2.5 and 3.5 litres.","Các dung tích là 1,5 lít; 2,5 lít và 3,5 lít.","Các dung tích là 1.5, 2.5 và 3.5 lít.","With decimal commas, a semicolon separates the items"
+Not an amount: it stays,Version 14.2 is out.,Đã có phiên bản 14.2.,"Đã có phiên bản 14,2.","This is a name or a code, not an amount"
+Not an amount: it stays,See section 4.1.,Xem mục 4.1.,"Xem mục 4,1.","This is a name or a code, not an amount"
+Not an amount: it stays,The address is 192.168.0.1.,Địa chỉ là 192.168.0.1.,"Địa chỉ là 192,168,0,1.","This is a name or a code, not an amount"
+Not an amount: it stays,Certified to ISO 9001:2015,Đạt chứng nhận ISO 9001:2015,Đạt chứng nhận ISO 9.001:2015,"This is a name or a code, not an amount"
+Not an amount: it stays,You are in room 1205.,Bạn ở phòng 1205.,Bạn ở phòng 1.205.,"This is a name or a code, not an amount"
+Not an amount: it stays,Founded in 2018,Thành lập năm 2018,Thành lập năm 2.018,A year has no dot
+Not an amount: it stays,The postcode is 50000.,Mã bưu chính là 50000.,Mã bưu chính là 50.000.,"This is a name or a code, not an amount"
+Not an amount: it stays,"Send {""price"": 3.5} to the server.","Gửi {""price"": 3.5} đến máy chủ.","Gửi {""price"": 3,5} đến máy chủ.",Data for a program keeps its point
+Not an amount: it stays,The match starts at 19:30.,Trận đấu bắt đầu lúc 19:30.,"Trận đấu bắt đầu lúc 19,30.",A time has no comma
