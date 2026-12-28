@@ -88,13 +88,25 @@
       "source": "https://www.deepl.com/en/pro#api"
     },
     {
+      "id": "fas-credit",
+      "company": "FAS",
+      "product": "FAS Vietnamese API",
+      "plan": "Pay as you go",
+      "perMillionCharacters": 166.6667,
+      "monthlyFee": 0,
+      "charactersInFee": 0,
+      "freeCharactersPerMonth": 0,
+      "free": "checks of 5,000 words a month, no translation",
+      "source": "https://faslocalize.com/pricing"
+    },
+    {
       "id": "fas-starter",
       "company": "FAS",
       "product": "FAS Vietnamese API",
       "plan": "Starter",
       "perMillionCharacters": null,
       "monthlyFee": 49,
-      "charactersInFee": 300000,
+      "charactersInFee": 450000,
       "freeCharactersPerMonth": 0,
       "free": "checks of 5,000 words a month, no translation",
       "source": "https://faslocalize.com/pricing"

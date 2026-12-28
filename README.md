@@ -72,9 +72,9 @@ Source pages (works of the US government, public domain in the United States): u
 
 ## translation-api-prices
 
-List prices in US dollars before tax, read on each vendor's own page on 2026-12-27. 1,000 words are counted as 6,000 characters, spaces included.
+List prices in US dollars before tax, read on each vendor's own page on 2026-12-27 (FAS: 2026-12-28, the day its prices changed). 1,000 words are counted as 6,000 characters, spaces included.
 
-- `translation-api-prices.csv`: one row per plan, 10 rows. Columns: `company`, `product`, `plan`, `usd_per_million_characters` (empty where a plan has no price per character), `monthly_fee_usd`, `characters_in_the_fee`, `free`, `usd_per_1000_words`, `source`, `read_on`.
+- `translation-api-prices.csv`: one row per plan, 11 rows. Columns: `company`, `product`, `plan`, `usd_per_million_characters` (empty where a plan has no price per character), `monthly_fee_usd`, `characters_in_the_fee`, `free`, `usd_per_1000_words`, `source`, `read_on`.
 - `translation-api-prices.json`: the same plans, plus `documents` (what each vendor asks for a whole file), `answers` (what each API sends back with a translation, and whether it says which lines need a person) and `counting` (what counts as a character). Every entry has the address it was read on.
 
 `usd_per_1000_words`: where the monthly fee includes characters (DeepL, FAS) it is the fee divided by those characters, so it holds when they are used up, and a month with less text costs more per word. Everywhere else it is the price per character. Lara's monthly fee includes none and comes on top of it.
